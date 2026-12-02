@@ -50,6 +50,13 @@ interface AttendanceRow {
 
 interface EmployeeOption { value: string; label: string; employerId?: number | null }
 
+/** Who is near the Labour Codes' 144-hour overtime cap for the calendar quarter of the month being looked at (services/payroll.service.ts: listAttendance). */
+interface OvertimeCapInfo {
+  label: string;
+  cap: number;
+  workers: { employee_id: number; employee_name: string; employee_number: string; hours: number; remaining: number; over: number; status: 'within' | 'near' | 'over' }[];
+}
+
 const STATUS_TONES: Record<string, 'default' | 'success' | 'danger' | 'warning' | 'info'> = {
   Present: 'success',
   'On Duty': 'success',
@@ -91,6 +98,7 @@ export function AttendanceMonitor({
   });
 
   const stats = (list.extra.stats ?? {}) as Record<string, number>;
+  const overtimeCap = (list.extra.stats as { overtimeCap?: OvertimeCapInfo } | undefined)?.overtimeCap;
 
   const loadEmployees = async () => {
     const endpoint = panel === 'admin' ? '/api/admin/employees?limit=200&status=active' : '/api/employer/employees?limit=200&status=active';
@@ -181,9 +189,27 @@ export function AttendanceMonitor({
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard label="Marked days" value={formatNumber(stats.total ?? 0)} hint={`${formatNumber(stats.present ?? 0)} present · ${formatNumber(stats.absent ?? 0)} absent`} />
         <StatCard label="Leave days" value={formatNumber(stats.leaveDays ?? 0)} hint={`${formatNumber(stats.holidays ?? 0)} holidays · ${formatNumber(stats.weeklyOffs ?? 0)} weekly offs`} />
-        <StatCard label="Overtime hours" value={formatNumber(stats.overtimeHours ?? 0)} hint="Paid at twice the ordinary rate" />
+        <StatCard label="Overtime hours" value={formatNumber(stats.overtimeHours ?? 0)} hint="Paid at twice the ordinary rate; 144 hours a quarter at most" />
         <StatCard label="Half days" value={formatNumber(stats.halfDays ?? 0)} hint={`${formatNumber(stats.workedHours ?? 0)} hour(s) worked in total`} />
       </div>
+
+      {overtimeCap && overtimeCap.workers.length > 0 ? (
+        <div role="status" className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+          <p className="font-semibold">Overtime cap, {overtimeCap.label}: {overtimeCap.workers.length} {overtimeCap.workers.length === 1 ? 'worker is' : 'workers are'} near or over {overtimeCap.cap} hours</p>
+          <p className="mt-0.5 text-xs">Overtime is limited to {overtimeCap.cap} hours in a calendar quarter (a state may set less) and needs the worker&apos;s consent. Stop scheduling overtime for the workers below.</p>
+          <ul className="mt-2 grid gap-1 sm:grid-cols-2">
+            {overtimeCap.workers.map((worker) => (
+              <li key={worker.employee_id} className="flex items-center justify-between gap-3 rounded-md bg-white/70 px-3 py-1.5">
+                <span>{worker.employee_name} <span className="text-xs text-amber-700">{worker.employee_number}</span></span>
+                <span className="flex items-center gap-2 tabular-nums">
+                  {formatNumber(worker.hours)} h
+                  <Badge tone={worker.status === 'over' ? 'danger' : 'warning'}>{worker.status === 'over' ? `${formatNumber(worker.over)} h over` : `${formatNumber(worker.remaining)} h left`}</Badge>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
 
       <Card className="overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3">
@@ -257,7 +283,7 @@ export function AttendanceMonitor({
             <Input label="In time" type="time" value={form.in_time} onChange={(event) => setForm({ ...form, in_time: event.target.value })} />
             <Input label="Out time" type="time" value={form.out_time} onChange={(event) => setForm({ ...form, out_time: event.target.value })} />
             <Input label="Worked hours" type="number" value={form.worked_hours} onChange={(event) => setForm({ ...form, worked_hours: event.target.value })} />
-            <Input label="Overtime hours" type="number" value={form.overtime_hours} onChange={(event) => setForm({ ...form, overtime_hours: event.target.value })} helper="Paid at twice the ordinary rate (÷26 days ÷ 8 hours)" />
+            <Input label="Overtime hours" type="number" value={form.overtime_hours} onChange={(event) => setForm({ ...form, overtime_hours: event.target.value })} helper="Paid at twice the ordinary rate (÷26 days ÷ 8 hours). Needs the worker's consent; 144 hours a quarter at most" />
             <Input label="Remarks" value={form.remarks} onChange={(event) => setForm({ ...form, remarks: event.target.value })} className="sm:col-span-2" />
           </div>
         </Modal>

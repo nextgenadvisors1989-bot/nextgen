@@ -6,7 +6,7 @@ validation, audit trails, PDFs and notifications are produced exactly as in use.
 Safe to re-run: records are looked up by their natural key before being created.
 
 Usage:  python scripts/seed-demo.py [stage ...]      (default: all stages)
-Stages: people, documents, audits, compliance, modules, capar, water, payroll, workday, billing, site, designations, evidence, calendar, cms
+Stages: people, documents, audits, compliance, modules, capar, water, waterreport, payroll, workday, billing, site, designations, evidence, calendar, cms
 Needs:  migrations + seeds loaded, the app running on SEED_BASE (default http://localhost:3001).
 
 Demo logins (password in brackets):
@@ -251,8 +251,8 @@ def stage_people():
 
 
 STAGE_MODULES = {"documents": "stages_ops", "compliance": "stages_ops", "audits": "stages_ops", "forms": "stages_forms", "library": "stages_library",
-                 "modules": "stages_more", "payroll": "stages_more", "calendar": "stages_more", "cms": "stages_more", "capar": "stages_capar", "water": "stages_water", "workday": "stages_workday", "billing": "stages_billing", "site": "stages_site", "designations": "stages_designations", "evidence": "stages_evidence"}
-ORDER = ["people", "documents", "compliance", "audits", "forms", "modules", "capar", "water", "payroll", "workday", "billing", "site", "designations", "evidence", "calendar", "cms", "library"]
+                 "modules": "stages_more", "payroll": "stages_more", "calendar": "stages_more", "cms": "stages_more", "capar": "stages_capar", "water": "stages_water", "waterreport": "stages_water", "workday": "stages_workday", "billing": "stages_billing", "site": "stages_site", "designations": "stages_designations", "evidence": "stages_evidence"}
+ORDER = ["people", "documents", "compliance", "audits", "forms", "modules", "capar", "water", "waterreport", "payroll", "workday", "billing", "site", "designations", "evidence", "calendar", "cms", "library"]
 
 
 if __name__ == "__main__":

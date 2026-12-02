@@ -3,9 +3,10 @@
 /** The "Safety & Environmental Calculation" hub, with the payroll calculators beside it. Nothing is stored or sent: it all runs in the browser. */
 import { useMemo, useState } from 'react';
 import {
-  afr, asr, bonus, electricalPower, emissions, epf, esi, extinguishersFor, flammability, gratuity, incidentRate, ltifr, manHours, NOISE_TABLE, overtime, oxygenStatus, permissibleNoiseHours,
+  afr, asr, electricalPower, emissions, extinguishersFor, flammability, incidentRate, ltifr, manHours, NOISE_TABLE, oxygenStatus, permissibleNoiseHours,
   pollutantLoadKgPerDay, pressure, riskMatrix, riskScore, safeWorkingLoad, safetyRates, scaffoldLoad, trir, waterBalance,
 } from '@/lib/calculators';
+import { BonusCalculator, EpfCalculator, EsiTool, GratuityCalculator, OvertimeTool } from '@/components/public/payroll-calculators';
 
 const GROUPS = [
   { key: 'chart', label: 'Safety officer', tools: [['ltifr', 'LTIFR'], ['trir', 'TRIR'], ['afr', 'AFR'], ['asr', 'ASR'], ['incident', 'Incident rate'], ['manhours', 'Man-hours'], ['extinguisher', 'Fire extinguisher'],
@@ -109,58 +110,6 @@ function Water() {
       inputs={<><Field label="Fresh water (KLD)" value={v.fresh} onChange={set('fresh')} /><Field label="Recycled water (KLD)" value={v.recycled} onChange={set('recycled')} />
         <Field label="Wastewater discharged (KLD)" value={v.discharged} onChange={set('discharged')} /><Field label="Output per day (units)" value={v.units} onChange={set('units')} /></>}
       results={<><Result label="Water per unit (KL)" value={String(w.intensity)} strong /><Result label="Recycled share" value={`${w.recycledShare}%`} strong /><Result label="In, less discharged (evaporation, product, unaccounted)" value={`${w.lossOrUnaccounted} KLD`} /></>} />
-  );
-}
-
-function Epf() {
-  const [v, set] = useFields({ wage: '20000' });
-  const r = epf(num(v.wage));
-  return (
-    <Panel title="EPF contribution" note="12 % of basic + DA, normally on wages up to the ceiling of 15,000 a month. The employer's 12 % is split into pension (8.33 %) and provident fund."
-      inputs={<Field label="Monthly basic + DA" value={v.wage} onChange={set('wage')} />}
-      results={<><Result label="Wages considered" value={inr(r.wagesConsidered)} /><Result label="Employee 12%" value={inr(r.employee)} strong /><Result label="Employer: pension (EPS)" value={inr(r.employerEps)} /><Result label="Employer: provident fund" value={inr(r.employerEpf)} /><Result label="Employer total" value={inr(r.employerTotal)} strong /></>} />
-  );
-}
-
-function Esi() {
-  const [v, set] = useFields({ gross: '15000' });
-  const r = esi(num(v.gross));
-  return (
-    <Panel title="ESI contribution" note="Employee 0.75 % and employer 3.25 % of gross wages, for employees earning up to 21,000 a month. Each amount is rounded up to the next rupee."
-      inputs={<Field label="Monthly gross wages" value={v.gross} onChange={set('gross')} />}
-      results={r.covered ? <><Result label="Employee 0.75%" value={inr(r.employee)} strong /><Result label="Employer 3.25%" value={inr(r.employer)} strong /><Result label="Total" value={inr(r.total)} /></> : <p className="text-sm text-ink-soft">Gross wages above 21,000 a month are outside ESI coverage.</p>} />
-  );
-}
-
-function Gratuity() {
-  const [v, set] = useFields({ pay: '30000', years: '10', months: '0' });
-  const r = gratuity(num(v.pay), num(v.years), num(v.months));
-  return (
-    <Panel title="Gratuity" note="Last drawn basic + DA x 15 / 26 x years of service (a part year above six months counts as a full year), after five years of continuous service, up to the statutory cap."
-      inputs={<><Field label="Last drawn basic + DA (monthly)" value={v.pay} onChange={set('pay')} /><Field label="Completed years" value={v.years} onChange={set('years')} step="1" /><Field label="Extra months" value={v.months} onChange={set('months')} step="1" /></>}
-      results={<><Result label="Years counted" value={String(r.yearsCounted)} /><Result label="Eligible" value={r.eligible ? 'Yes' : 'No (under five years)'} /><Result label="Gratuity" value={inr(r.amount)} strong />{r.capped && <p className="pt-2 text-xs text-ink-muted">Limited to the statutory cap.</p>}</>} />
-  );
-}
-
-function Bonus() {
-  const [v, set] = useFields({ wage: '20000', months: '12', ceiling: '7000', percent: '8.33' });
-  const r = bonus(num(v.wage), num(v.months), { ceiling: num(v.ceiling), percent: num(v.percent) });
-  return (
-    <Panel title="Statutory bonus" note="Worked on the monthly wage up to the calculation ceiling (or the minimum wage, if higher), at 8.33 % to 20 %, for the months worked in the year."
-      inputs={<><Field label="Monthly wage (basic + DA)" value={v.wage} onChange={set('wage')} /><Field label="Months worked" value={v.months} onChange={set('months')} step="1" />
-        <Field label="Calculation ceiling" value={v.ceiling} onChange={set('ceiling')} hint="7,000 or the minimum wage, whichever is higher" /><Field label="Bonus percentage" value={v.percent} onChange={set('percent')} hint="8.33 to 20" /></>}
-      results={<><Result label="Wage used" value={inr(r.wageUsed)} /><Result label="Bonus for a full year" value={inr(r.annual)} /><Result label="Bonus payable" value={inr(r.payable)} strong /></>} />
-  );
-}
-
-function Overtime() {
-  const [v, set] = useFields({ wage: '26000', hours: '4', days: '26', shift: '8', multiple: '2' });
-  const r = overtime(num(v.wage), num(v.hours), { workingDays: num(v.days), shiftHours: num(v.shift), multiple: num(v.multiple) });
-  return (
-    <Panel title="Overtime" note="Hourly rate = monthly wage / working days / shift hours, paid at double wages for overtime hours."
-      inputs={<><Field label="Monthly wage" value={v.wage} onChange={set('wage')} /><Field label="Overtime hours" value={v.hours} onChange={set('hours')} /><Field label="Working days a month" value={v.days} onChange={set('days')} />
-        <Field label="Shift hours" value={v.shift} onChange={set('shift')} /><Field label="Rate multiple" value={v.multiple} onChange={set('multiple')} /></>}
-      results={<><Result label="Normal hourly rate" value={inr(r.hourly)} /><Result label="Overtime rate per hour" value={inr(r.rate)} /><Result label="Overtime pay" value={inr(r.amount)} strong /></>} />
   );
 }
 
@@ -296,16 +245,19 @@ function Matrix() {
   );
 }
 
-const VIEWS: Record<string, () => React.JSX.Element> = { ltifr: Ltifr, trir: Trir, afr: Afr, asr: Asr, incident: IncidentRate, manhours: ManHours, extinguisher: Extinguisher, noise: Noise, oxygen: Oxygen, lel: Lel, scaffold: Scaffold, power: Power, pressure: PressureTool, swl: Swl, matrix: Matrix, rates: Rates, risk: Risk, emissions: Emissions, load: Load, water: Water, epf: Epf, esi: Esi, gratuity: Gratuity, bonus: Bonus, overtime: Overtime };
+const VIEWS: Record<string, () => React.JSX.Element> = { ltifr: Ltifr, trir: Trir, afr: Afr, asr: Asr, incident: IncidentRate, manhours: ManHours, extinguisher: Extinguisher, noise: Noise, oxygen: Oxygen, lel: Lel, scaffold: Scaffold, power: Power, pressure: PressureTool, swl: Swl, matrix: Matrix, rates: Rates, risk: Risk, emissions: Emissions, load: Load, water: Water, epf: EpfCalculator, esi: EsiTool, gratuity: GratuityCalculator, bonus: BonusCalculator, overtime: OvertimeTool };
 
-export function Calculators({ initial = 'ltifr' }: { initial?: string }) {
-  const [tool, setTool] = useState(VIEWS[initial] ? initial : 'ltifr');
+/** `groups` limits the hub to some of its groups (the Employee portal shows only 'payroll'); the tool asked for must be one of them. */
+export function Calculators({ initial = 'ltifr', groups }: { initial?: string; groups?: string[] }) {
+  const shownGroups = useMemo(() => GROUPS.filter((g) => !groups || groups.includes(g.key)), [groups]);
+  const allowed = (key: string) => Boolean(VIEWS[key]) && shownGroups.some((g) => g.tools.some(([tool]) => tool === key));
+  const [tool, setTool] = useState(allowed(initial) ? initial : shownGroups[0].tools[0][0]);
   const View = VIEWS[tool];
-  const group = useMemo(() => GROUPS.find((g) => g.tools.some(([key]) => key === tool)), [tool]);
+  const group = useMemo(() => shownGroups.find((g) => g.tools.some(([key]) => key === tool)), [tool, shownGroups]);
   return (
     <div className="space-y-6">
       <div className="space-y-3">
-        {GROUPS.map((g) => (
+        {shownGroups.map((g) => (
           <div key={g.key} className="flex flex-wrap items-center gap-2">
             <span className={`w-28 text-xs font-bold uppercase tracking-wide ${group?.key === g.key ? 'text-brand-600' : 'text-ink-muted'}`}>{g.label}</span>
             {g.tools.map(([key, label]) => (

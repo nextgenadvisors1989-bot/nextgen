@@ -766,6 +766,26 @@ def main():
     check("the employee's own absence is visible to them",
           any(row.get("status") == "Absent" for row in (body.get("data") or [])), f"{status}")
 
+    # the Labour Codes' 144-hour quarterly overtime cap: the attendance screen lists the workers who are near it or over it
+    own_cap = ((body.get("stats") or {}).get("overtimeCap")) or {}
+    check("the attendance list carries the quarter's overtime cap (144 hours) and names no one who is far from it",
+          own_cap.get("cap") == 144 and own_cap.get("workers") == [] and bool(own_cap.get("label")), own_cap)
+    cap_employee = FIXTURE.get("other_employee_id")
+    cap_employer = FIXTURE.get("other_employer_id")
+    if cap_employee and cap_employer:
+        for dom in range(1, 7):
+            admin.request("POST", "/api/admin/payroll/attendance", {"employee_id": cap_employee, "attendance_date": day(dom), "status": "Present", "overtime_hours": 22})
+        status, body = admin.request("GET", f"/api/admin/payroll/attendance?employer_id={cap_employer}&month={MONTH}&year={YEAR}&limit=5")
+        cap = ((body.get("stats") or {}).get("overtimeCap")) or {}
+        named = [w for w in (cap.get("workers") or []) if w.get("employee_id") == int(cap_employee)]
+        check("6 days of 22 overtime hours (132 in the quarter) put the worker near the 144-hour cap, 12 hours left",
+              len(named) == 1 and named[0].get("status") == "near" and named[0].get("hours") == 132 and named[0].get("remaining") == 12, cap)
+        admin.request("POST", "/api/admin/payroll/attendance", {"employee_id": cap_employee, "attendance_date": day(7), "status": "Present", "overtime_hours": 22})
+        status, body = admin.request("GET", f"/api/admin/payroll/attendance?employer_id={cap_employer}&month={MONTH}&year={YEAR}&limit=5")
+        named = [w for w in ((((body.get("stats") or {}).get("overtimeCap")) or {}).get("workers") or []) if w.get("employee_id") == int(cap_employee)]
+        check("one more day (154 hours) puts the worker over the cap by 10 hours",
+              len(named) == 1 and named[0].get("status") == "over" and named[0].get("over") == 10, named)
+
     # ── 5. leave ─────────────────────────────────────────────────────────
     print("5. leave")
     status, body = employer.request("POST", "/api/employer/leave/types",

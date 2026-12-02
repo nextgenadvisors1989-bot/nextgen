@@ -652,6 +652,24 @@ export async function attendanceStats(filters: AttendanceListFilters = {}) {
   };
 }
 
+/**
+ * Each worker's overtime in a calendar quarter, for the workers at or above `minHours` (the Labour Codes limit overtime to 144 hours a quarter, so the screen
+ * lists who is near the cap or over it). The scope is the one of the list it sits beside (company, unit, department, employee); the month, status and date filters are not.
+ */
+export function overtimeInQuarter(filters: AttendanceListFilters, year: number, months: number[], minHours: number) {
+  const params: SqlValue[] = [];
+  const whereSql = attendanceWhere({ ...filters, status: 'all', month: null, year, fromDate: null, toDate: null, search: null }, params);
+  return query<PayrollRow>(
+    `SELECT emp.id AS employee_id, emp.name AS employee_name, emp.employee_number, ROUND(SUM(a.overtime_hours), 2) AS hours
+       ${ATTENDANCE_JOINS} ${whereSql} AND a.month IN (${months.map(() => '?').join(', ')})
+      GROUP BY emp.id, emp.name, emp.employee_number
+     HAVING SUM(a.overtime_hours) >= ?
+      ORDER BY hours DESC, emp.employee_number ASC
+      LIMIT 25`,
+    [...params, ...months, minHours]
+  );
+}
+
 /** Day-level upsert: re-importing a month corrects days rather than repeating them. */
 export function upsertAttendance(values: Record<string, SqlValue>, tx?: TxClient) {
   const columns = Object.keys(values);

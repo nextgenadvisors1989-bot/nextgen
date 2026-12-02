@@ -115,13 +115,13 @@ export default async function HomePage() {
 
           {!spotlight.hidden && (
             <figure className="relative order-first mx-auto mb-4 w-full max-w-[13.5rem] sm:max-w-xs lg:order-none lg:col-span-5 lg:mb-0 lg:max-w-md">
-              <span aria-hidden="true" className="absolute -right-5 top-8 h-[92%] w-[92%] rounded-t-[999px] rounded-b-[2rem] bg-[#0B1E36]" />
+              <span aria-hidden="true" className="absolute left-4 top-4 aspect-square w-full rounded-full bg-[#0B1E36]" />
               <span aria-hidden="true" className="absolute -left-4 bottom-10 h-20 w-20 rounded-full bg-[#C59B27]" />
               {spotlight.imageUrl ? (
                 // eslint-disable-next-line @next/next/no-img-element
-                <img src={spotlight.imageUrl} alt={photoAlt} width={640} height={800} fetchPriority="high" decoding="async" className="relative aspect-[4/5] w-full rounded-t-[999px] rounded-b-[2rem] bg-[#E9E4D6] object-cover object-top" />
+                <img src={spotlight.imageUrl} alt={photoAlt} width={640} height={800} fetchPriority="high" decoding="async" className="relative aspect-square w-full rounded-full bg-[#E9E4D6] object-cover object-top ring-4 ring-white" />
               ) : (
-                <div role="img" aria-label={`${principalName} — photo to be added`} className="relative flex aspect-[4/5] w-full items-center justify-center rounded-t-[999px] rounded-b-[2rem] bg-[#0B1E36]">
+                <div role="img" aria-label={`${principalName} — photo to be added`} className="relative flex aspect-square w-full items-center justify-center rounded-full bg-[#0B1E36] ring-4 ring-white">
                   <span className="font-display text-[8rem] font-semibold leading-none text-[#C59B27]">{initial}</span>
                 </div>
               )}

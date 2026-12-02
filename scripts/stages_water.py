@@ -103,3 +103,33 @@ def stage_water():
                 if water.call("POST", f"/api/water-noc/{nid}/meters/{meter['data']['id']}/readings", {"reading_date": iso(offset), "reading_value": value}, what="reading"):
                     total_readings += 1
         print(f"  + {spec['number']}: {len(conditions)} conditions, {len(spec['meters'])} meters, {total_readings} readings")
+
+
+# ── The Water Audit Report, filled for the sample unit ───────────────────────
+
+REPORT_TITLE = "Water Audit Report - Sample Knitting Private Limited, Tiruppur"
+
+
+def stage_waterreport():
+    """One Water Audit Report filled with the client's sample unit (scripts/water_audit_sample.py), left as a draft with the lead auditor, so the one-page dashboard that opens
+    the PDF can be shown: Audit and Assessment, Water Audit Report, open the report, Download PDF. Skipped when the form is not installed (scripts/install-aa-forms.py) or when
+    the report is already there."""
+    from water_audit_sample import TABLES, VALUES
+
+    section("Water Audit Report for the sample unit (front page of the PDF)")
+    form_id = q1("SELECT f.id FROM dynamic_forms f JOIN dynamic_modules m ON m.id = f.module_id WHERE m.name = 'Water Audit Report' AND f.deleted_at IS NULL ORDER BY f.id DESC LIMIT 1")
+    if not form_id:
+        print("  ! the Water Audit Report form is not installed: run scripts/install-aa-forms.py first")
+        return
+    if q1(f"SELECT id FROM dynamic_form_submissions WHERE title = {sql_text(REPORT_TITLE)} AND deleted_at IS NULL"):
+        print("  = already there")
+        return
+    auditor = login_as("priya.auditor@demo.complianceos.local", "auditor")
+    if not auditor:
+        return
+    started = auditor.call("POST", "/api/auditor/submissions", {"form_id": int(form_id), "title": REPORT_TITLE}, what="start Water Audit Report")
+    if not started:
+        return
+    submission_id = int(started["submissionId"])
+    saved = auditor.call("PUT", f"/api/auditor/submissions/{submission_id}", {"values": VALUES, "table_rows": TABLES}, what="fill Water Audit Report")
+    print(f"  + {REPORT_TITLE} (submission {submission_id}{'' if saved else ', not saved'})")

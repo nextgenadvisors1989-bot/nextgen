@@ -429,8 +429,12 @@ export async function generatePayslipPdf(payslipId: number, context: PayslipPdfC
 
   /* ------------------------------------------------------------ declaration */
   sectionHeading(doc, 'Declaration', { titleTa: 'உறுதிமொழி' });
+  const overtimeHours = number(slip.overtime_hours);
   bullets(doc, [
     'This payslip is issued under the employer\u2019s statutory wage registers and shows the wages paid for the period stated above.',
+    ...(overtimeHours > 0
+      ? [`Overtime: ${overtimeHours.toFixed(2)} hour(s) paid ${formatCurrency(number(slip.overtime_amount))}, at twice the ordinary hourly rate of wages (basic + DA \u00f7 26 days \u00f7 8 hours) \u2014 ${formatCurrency(number(slip.overtime_amount) / overtimeHours)} an hour. Overtime is worked with the employee\u2019s consent and is limited to 144 hours in a calendar quarter; it is not counted in provident fund wages.`]
+      : []),
     'Professional tax and labour welfare fund are remitted to the State Government; provident fund and ESI contributions are remitted to the respective statutory authorities.',
     'Income tax shown is a provisional recovery. The final liability is determined on the employee\u2019s tax declaration and the year-end computation.',
     `Computer generated on ${formatDate(now)} by ${context.generatedByName} (${context.generatedByRole}). Any manual alteration of this document is void.`,

@@ -49,7 +49,7 @@ import {
 } from '@/lib/validations/payroll.validation';
 import {
   STATUTORY_RATES, professionalTax, labourWelfareFund, provisionalMonthlyTds,
-  gratuityAmount, statutoryBonus, tallyAttendance, prorate, pfWages,
+  gratuityAmount, statutoryBonus, tallyAttendance, prorate, pfWages, calendarQuarter, overtimeCapStatus,
 } from '@/lib/payroll/statutory';
 import { writeActivityLog } from '@/lib/logger/activity-log';
 import { notifyMany, usersWithRole } from '@/lib/notifications/notification-service';
@@ -1258,10 +1258,24 @@ export async function deleteStructure(structureId: number, actor: ActorContext, 
 /* ═══════════════════════════ attendance register ═══════════════════════ */
 
 export async function listAttendance(filters: repo.AttendanceListFilters) {
-  const [result, stats] = await Promise.all([repo.findAttendance(filters), repo.attendanceStats(filters)]);
+  // the calendar quarter of the month being looked at (this month when no month is chosen): who is near the 144-hour overtime cap, or over it
+  const today = new Date();
+  const year = Number(filters.year) || today.getFullYear();
+  const quarter = calendarQuarter(year, Number(filters.month) || today.getMonth() + 1);
+  const cap = STATUTORY_RATES.overtime.quarterlyCapHours;
+  const [result, stats, nearCap] = await Promise.all([
+    repo.findAttendance(filters),
+    repo.attendanceStats(filters),
+    repo.overtimeInQuarter(filters, year, quarter.months, cap * STATUTORY_RATES.overtime.warnShare),
+  ]);
+  const overtimeCap = {
+    label: quarter.label,
+    cap,
+    workers: nearCap.map((row) => ({ employee_id: Number(row.employee_id), employee_name: String(row.employee_name), employee_number: String(row.employee_number), ...overtimeCapStatus(Number(row.hours), cap) })),
+  };
   return {
     ...result,
-    stats,
+    stats: { ...stats, overtimeCap },
     data: result.data.map((row) => Object.assign(row, { id: Number(row.id), month: Number(row.month), year: Number(row.year) })),
   };
 }

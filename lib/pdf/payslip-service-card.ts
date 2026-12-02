@@ -238,6 +238,13 @@ export async function generateServiceCardPayslip(payslipId: number, context: { g
   doc.fillColor(COLORS.muted).text(
     `${String(slip.payslip_number)}  |  ${String(slip.run_number)}  |  Computer generated on ${formatDate(context.generatedAt ?? new Date())} by ${context.generatedByName} (${context.generatedByRole}).`,
     M, y + 6, { width: W, align: 'center', lineBreak: false });
+  // under the frame, so the prescribed form itself is untouched: what the overtime on this card is worked on
+  const overtimeHours = n(slip.overtime_hours);
+  if (overtimeHours > 0) {
+    doc.fillColor(COLORS.muted).text(
+      `Overtime: ${overtimeHours.toFixed(2)} h at twice the ordinary hourly rate (basic + DA / 26 days / 8 hours) = ${money(n(slip.overtime_amount) / overtimeHours)} an hour; with the worker's consent, up to 144 h in a calendar quarter.`,
+      M, y + 16, { width: W, align: 'center', lineBreak: false, ellipsis: true });
+  }
 
   return renderPdf(doc);
 }

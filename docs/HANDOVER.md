@@ -101,6 +101,74 @@ installers, with `LIVE_ADMIN_EMAIL`, `LIVE_ADMIN_PASSWORD` and `DEMO_PASSWORD` e
 It is safe to run again. The demo logins are listed by the Go-live Checklist; deactivate them before real clients are given theirs.
 The site photographs are in `scripts/fixtures/demo-photos` (made with a local image model; empty scenes, no people).
 
+## 4c. The client's Acts, Rules and Codes (2026-11-29 batch)
+
+The client's WhatsApp batch (109 PDFs, 8,595 pages) is read into the Act builder, so every Act, Rule, Regulation, Code and notification opens in the same reader (public
+**Acts & Compliance**, the auditor panel and the administrator's **Acts & Rules**) with its chapters, sections, sub sections, schedules, forms and amendment notes.
+Held after the import: 109 documents (the whole batch, the four books in full), 18,751 entries - 544 chapters, 6,984 sections/rules, 10,284 sub sections and notes, 939 schedules,
+annexures and forms (772 of them forms), 1,687 tables, 3,607 amendment notes; the list with the numbers of every document is `docs/ACT-LIBRARY.md`.
+
+* `scripts/act_library_catalog.py` says which file is which (the client's own captions; a PDF that carries two instruments, such as the Minimum Wages Act with the Minimum Wages
+  (Central) Rules, 1950, is split by pages), and lists what the client's chat names but the zip did not contain.
+* `scripts/build-act-library.py <folder with the PDFs>` reads them: text layer with `pdftotext`, Windows OCR for scans and for pages whose own text layer is garbled
+  (`scripts/ocr_windows.py`), the English version of a Gazette (the Hindi version printed with it is left out), two-column pages, margin headings of the Parliament Acts
+  (`scripts/act_margin.py`), the structure (`scripts/act_parser_generic.py`) and a **word-by-word coverage check**. The result is `scripts/data/act-library/*.json.gz`
+  (kept in the repository, the PDFs are not) and `report.json` (per document: pages, sections found, the share of the letters and numbers of the pages that are in the result).
+* `scripts/import-act-library.py` loads them through the admin API (an Act already in the register keeps its name and its details; only an empty summary is filled), safe to run
+  again; `scripts/verify-act-library.py` checks the counts, a section of each and the public page.
+* Scanned documents are OCR text (a letter or a figure may be misread) and say so in their summary; the original PDF is not stored in the Act. A scanned page that was fed upside
+  down is turned and read again (`ocr_windows.fix_rotation`).
+* **The four books** (`scripts/build-act-books.py`, run after `build-act-library.py`; parts in `act_books.py`, `act_book_tu.py`, `act_book_pcls.py`, `act_book_misc.py`) are read in
+  full, each as one Act whose chapters are the instruments of the book in the order of the book: the Trade Unions commentary (442 pages: the Act section by section with its
+  notes and the case-law footnotes, the 2001 Amendment, the Central Regulations 1938 and the regulations of the eleven States with their forms, the Table of Cases, the Subject
+  Index), the CPCB's Pollution Control Law Series (1,270 pages: 38 instruments, notifications cut one by one), the POSH handbook and IS 14489:2018 (clauses, Annexes A, B, C).
+  Not law and left out (listed in each JSON): covers, advertisements, the contents pages (the tree is the contents), a library card.
+* **Forms and schedules keep their look** (`scripts/act_layout.py`): a form's lines stay on their lines, centred and right-hand parts stay centred and right, indents stay, a table keeps
+  its columns and rows (a cell that runs over printed lines is one cell), the column headings of a register stay as printed (a preformatted block), a Symbol-font bullet is a bullet,
+  and the diagonal watermark of a PDF is not text (`pdftotext -nodiag`). What the editor allows is `data-indent` 0-6, `data-align`, tables and `pre`.
+* **Original PDF of every Act** (exact pages, letters and alignment): `python scripts/import-act-library.py --pdf-dir "<folder with the client's PDFs>"` (add `--pdfs-only` to send only the
+  PDFs) stores each PDF in pieces of 3 MB through `PUT /api/admin/compliance/acts/<id>/source-pdf` into `storage/act-pdfs/act-<id>.pdf` (not in git; `ACT_PDF_PATH` moves it); the Act
+  page then has an **Original PDF** button (`GET /api/public/acts/<id>/pdf`, byte ranges, so `#page=12` opens at once). Run it from a computer that has the PDFs, against the live site
+  (`SEED_BASE=https://... LIVE_ADMIN_EMAIL=... LIVE_ADMIN_PASSWORD=...`); about 290 MB in all.
+* Checks while reading (dev tools only, not part of the site): `ocr_fix.py` corrects scanner misreadings that are one edit away from a word the text-layer documents use (needs
+  `pyspellchecker`, MIT, so that a real word is never changed; the list of changes is in each document's notes), `act_tables.py` reads the ruled tables of text-layer PDFs from the lines they
+  draw (needs `pdfplumber`, MIT; a table is used only when its words are the words `pdftotext` reads in the same place), and every document's `report.json` row lists the `weak_pages`
+  (pages whose words, two at a time, are not all in the Act). Install the two libraries with `pip install --target <folder> pdfplumber pyspellchecker` and set `ACT_PLUMBER` / `ACT_PYLIBS`.
+* `python scripts/act-library-inventory.py --md docs/ACT-LIBRARY.md` lists every Act with its pages, sections, forms, tables and how well it was read.
+* IS 14489:2018 ("Safety Audit"): the elements of its Annex A and the records of its Annex B are options in the Safety Audit Report form
+  (`python scripts/install-aa-forms.py --refresh "Safety Audit Report"` rebuilds a form nobody has filled in).
+
+## 4d. Water Audit Report front page
+
+The first page of the Water Audit Report PDF is the client's one-page dashboard (`lib/pdf/water-audit-front-page.ts`), worked out from the tables of the form (water sources,
+trend by financial year, water balance, treatment units and reuse, recommendations, implementation plan). New fields for it: cost of water, process steps, treatment units, reuse,
+"Water used (KLD)" in the sources table, and the value of each saving (payback is calculated). `python scripts/install-aa-forms.py --refresh "Water Audit Report"` adds them to a form
+nobody has filled in; a form that already has reports keeps its old fields and the page simply shows "not entered" for what is missing.
+`python scripts/verify-water-audit-front-page.py` checks it. The Word copy of the report does not carry the dashboard.
+
+## 4e. Payroll calculators, overtime structure and ESI notes (2026-12-01)
+
+The client sent two articles (Kredily on overtime, HRTailor on the ESIC wage ceiling) and a PF calculator as the model of how a calculator should look. What changed:
+
+* **Calculators** (`components/public/payroll-calculators.tsx`, maths in `lib/calculators/index.ts`, notes in `lib/calculators/guides.ts`): PF, ESI, gratuity, bonus and overtime are laid out as an
+  "Enter ..." card with a Calculate button and a "... Breakdown" card. PF: wage ceiling chosen from 25,000 (shown first), 15,000 (earlier) or the actual wage; EPF 3.67 %, EPS 8.33 %, EDLI 0.5 %
+  and admin charges 0.5 %, each rounded to the rupee, total employer cost. ESI: Code wages (basic + DA + fixed allowances count; HRA, conveyance, overtime, commission, bonus do not; the 50 % rule adds
+  back the excess), ceiling 21,000 or 25,000 for a person with a disability, the contribution period. Overtime: monthly, 48-hour week, or daily-rated (8-hour day), double rate, and a 144-hour
+  quarterly cap check. Gratuity prints the formula (last drawn basic + DA) x 15 x years / 26. Under the Overtime and ESI tools there is a structure-and-notes section with worked examples and a "Note"
+  box that says the text summarises the two guides, not the law. The worked figures are asserted in `npm run test:calculators`.
+* **Where**: public `/calculators` and, new, the Employee portal `/employee/calculators` (menu "Payroll Calculators" under Attendance & Pay; `groups={['payroll']}`).
+* **Attendance register** (employer, admin, employee scope): a banner lists the workers at 90 % of the 144-hour quarterly cap or over it (`overtimeCap` in the attendance `stats`, rates in
+  `STATUTORY_RATES.overtime`, helpers `calendarQuarter`, `overtimeCapStatus`, `esiContributionPeriod` in `lib/payroll/statutory.ts`). A payslip with overtime carries a note on how it was worked out
+  (standard layout: in the Declaration; service card: one line under the frame).
+* **Demo data for all of this** (`python scripts/seed-demo.py payroll waterreport`, safe to re-run; `stages_more._overtime_demo`, `stages_water.stage_waterreport`): at Sri Balaji Textiles the first
+  three employees get overtime in October and November 2026: EMP/2026/000001 (the demo employee login) 160 hours = 16 over the cap, EMP/2026/000002 136 hours = near it, EMP/2026/000003 10 hours;
+  the October 2026 payroll is run, approved and published, so their payslips carry overtime pay and the overtime note; one Water Audit Report filled with the client's sample unit
+  (`scripts/water_audit_sample.py`, shared with `verify-water-audit-front-page.py`) is left as a draft with the lead auditor Priya. The cap banner shows for the quarter Oct - Dec 2026 only
+  (the seeder's dates are fixed, like its September ones).
+* **NOT changed, needs a decision**: the payroll engine still takes the PF wage ceiling as 15,000 (`STATUTORY_RATES.pf.ceiling`, or the structure's own ceiling) and works ESI on the month's
+  gross earnings including overtime (`services/payroll.service.ts`); the calculators now follow the client's 25,000 PF ceiling and the Code wage definition. Moving the engine needs an effective date
+  (wage periods before it keep 15,000) and a check of the ESI wage base against the notified text; the articles are vendor summaries, not the law.
+
 ## 5. Open items
 
 * **Form 5** of the Environmental Audit is named in the client's list but no file was sent; "Environmental Risk Assessment" is shown as the Environmental Aspects and Impacts Register and

@@ -173,6 +173,44 @@ def stage_modules():
 
 # ── Payroll, attendance and leave ───────────────────────────────────────────
 
+def _overtime_demo(emp):
+    """Overtime for the Labour Codes' 144-hour cap (OSH Code: overtime at most 144 hours in a calendar quarter, with the worker's consent), at Sri Balaji Textiles.
+
+    The first three active employees get overtime on their working days of October and November 2026, so the attendance screen of the quarter October - December has workers to
+    flag: the first (the demo employee login) is over the cap (20 days of 4 hours in each month = 160 hours), the second near it (17 days of 4 hours = 136 hours), the third has a
+    little (5 days of 2 hours in October = 10 hours) and is not flagged. Then the October payroll is run, so that real payslips carry overtime pay and the overtime note.
+    Dates are fixed, like the September ones above. Safe to re-run: a worker who already has overtime in the quarter, and a month that already has a run, are skipped."""
+    employer_id = emp.get("SBT")
+    if not employer_id:
+        return
+    section("Overtime: near and over the 144-hour cap, and the October payroll with overtime")
+    if int(q1(f"SELECT COUNT(*) FROM attendance WHERE employer_id={employer_id} AND month=11 AND year=2026", 0)) == 0:
+        admin.call("PUT", "/api/admin/payroll/attendance", {"employer_id": employer_id, "month": 11, "year": 2026, "default_status": "Present"}, what="attendance Nov SBT")
+    people = db(f"SELECT id, employee_number, name FROM employees WHERE employer_id={employer_id} AND status='active' AND deleted_at IS NULL ORDER BY id LIMIT 3")
+    plan = [(20, 4, (10, 11)), (17, 4, (10, 11)), (5, 2, (10,))]       # working days with overtime, hours a day, months
+    for (employee_id, number, name), (days, hours, months) in zip(people, plan):
+        if float(q1(f"SELECT COALESCE(SUM(overtime_hours), 0) FROM attendance WHERE employee_id={employee_id} AND year=2026 AND month IN (10, 11, 12) AND deleted_at IS NULL", 0) or 0) > 0:
+            continue
+        marked = 0
+        for month in months:
+            for (day,) in db(f"SELECT attendance_date FROM attendance WHERE employee_id={employee_id} AND year=2026 AND month={month} AND status='Present' AND deleted_at IS NULL "
+                             f"ORDER BY attendance_date LIMIT {days}"):
+                if admin.call("POST", "/api/admin/payroll/attendance", {"employee_id": int(employee_id), "attendance_date": str(day)[:10], "status": "Present", "overtime_hours": hours},
+                              what="overtime day"):
+                    marked += 1
+        print(f"  + {number} {name}: {marked} days of {hours} overtime hours")
+
+    if not q1(f"SELECT id FROM payroll_runs WHERE employer_id={employer_id} AND month=10 AND year=2026 AND deleted_at IS NULL"):
+        run = admin.call("POST", "/api/admin/payroll", {"employer_id": employer_id, "month": 10, "year": 2026, "calculation_notes": "October 2026 payroll, with overtime"}, what="run SBT Oct")
+        if run:
+            run_id = run["id"]
+            admin.call("POST", f"/api/admin/payroll/{run_id}/calculate", {}, what="calculate")
+            admin.call("POST", f"/api/admin/payroll/{run_id}/status", {"status": "Approved", "note": "Checked and approved"}, what="approve run")
+            admin.call("POST", f"/api/admin/payroll/{run_id}/generate", {}, what="generate payslips")
+            admin.call("POST", f"/api/admin/payroll/{run_id}/publish", {}, what="publish")
+            print("  + payroll run SBT 10/2026 (calculated, approved, payslips generated and published)")
+
+
 def stage_payroll():
     section("Salary structures, attendance, leave, payroll runs")
     emp = employers_map()
@@ -217,6 +255,8 @@ def stage_payroll():
                     if code == "SBT":
                         admin.call("POST", f"/api/admin/payroll/{run_id}/publish", {}, what="publish")
                 print(f"  + payroll run {code} {month}/{year}")
+
+    _overtime_demo(emp)
 
     section("Leave applications")
     for email in db("SELECT u.email FROM users u JOIN employees e ON e.user_id=u.id WHERE u.email LIKE '%@emp.demo.complianceos.local' ORDER BY e.id LIMIT 8"):

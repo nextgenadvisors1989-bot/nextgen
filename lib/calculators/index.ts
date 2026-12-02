@@ -3,26 +3,61 @@
  * `npx tsx scripts/test-calculators.ts`. Every statutory ceiling and rate is an argument with the usual value as its default, because they
  * are revised by notification: the page shows them as editable inputs and says so, and the results are estimates, not legal advice.
  */
+import { overtimeCapStatus, STATUTORY_RATES, type OvertimeCapStatus } from '../payroll/statutory';
+
 const round2 = (value: number) => Math.round((value + Number.EPSILON) * 100) / 100;
 
 /* ───────────────────────────── payroll ───────────────────────────── */
 
-export interface EpfResult { wagesConsidered: number; employee: number; employerEpf: number; employerEps: number; employerTotal: number }
+export interface EpfResult {
+  wagesConsidered: number; employee: number; employerEpf: number; employerEps: number;
+  /** The employer's 12 %: provident fund (3.67 %) + pension (8.33 %). */
+  employerTotal: number;
+  /** EDLI (employees' deposit-linked insurance) and the administrative charges, which the employer pays on top of the 12 %. */
+  employerEdli: number; employerAdmin: number;
+  /** Everything the employer pays: the 12 %, EDLI and the administrative charges. */
+  employerCost: number;
+}
 
-/** Employee 12 %; employer 12 % split 8.33 % pension (EPS, on at most the ceiling) and the rest provident fund. */
-export function epf(wages: number, options: { ceiling?: number; onActualWage?: boolean; rate?: number } = {}): EpfResult {
+/**
+ * Employee 12 %; employer 12 % split 8.33 % pension (EPS, on at most the ceiling) and the rest provident fund; on top of that the employer pays EDLI and the
+ * administrative charges (0.5 % each, the platform's payroll rates). Each amount is rounded to the nearest rupee, as the EPFO challan is.
+ */
+export function epf(wages: number, options: { ceiling?: number; onActualWage?: boolean; rate?: number; edliRate?: number; adminRate?: number } = {}): EpfResult {
   const ceiling = options.ceiling ?? 15000;
   const rate = options.rate ?? 12;
   const considered = options.onActualWage ? wages : Math.min(wages, ceiling);
   const employee = Math.round((considered * rate) / 100);
   const eps = Math.round((Math.min(wages, ceiling) * 8.33) / 100);
   const employerEpf = Math.max(0, Math.round((considered * rate) / 100) - eps);
-  return { wagesConsidered: considered, employee, employerEpf, employerEps: eps, employerTotal: employerEpf + eps };
+  const employerEdli = Math.round((Math.min(wages, ceiling) * (options.edliRate ?? STATUTORY_RATES.pf.edliPercent)) / 100);
+  const employerAdmin = Math.round((considered * (options.adminRate ?? STATUTORY_RATES.pf.adminPercent)) / 100);
+  const employerTotal = employerEpf + eps;
+  return { wagesConsidered: considered, employee, employerEpf, employerEps: eps, employerTotal, employerEdli, employerAdmin, employerCost: employerTotal + employerEdli + employerAdmin };
 }
 
 export interface EsiResult { covered: boolean; employee: number; employer: number; total: number }
 
-/** ESI applies up to a gross wage ceiling; each contribution is rounded up to the next rupee. */
+/** The ESI wage ceiling: 21,000 a month, 25,000 for a person with a disability. */
+export const esiCeilingFor = (disability: boolean) => (disability ? STATUTORY_RATES.esi.disabilityCeiling : STATUTORY_RATES.esi.ceiling);
+
+export interface CodeWages { total: number; counted: number; excluded: number; addBack: number; wages: number }
+
+/**
+ * Wages as the Code on Social Security, 2020 defines them (s. 2(88)), the base of ESI: basic pay, dearness allowance, retaining allowance and the other
+ * fixed allowances count; house rent allowance, conveyance, overtime, commission, bonus and the employer's provident fund share do not. When those excluded
+ * payments are more than half of the total pay, the part above half is added back, so that no one can take wages out of the base by renaming them.
+ */
+export function codeWages(input: { basicDa: number; otherFixed?: number; excluded?: number }): CodeWages {
+  const basicDa = Math.max(0, input.basicDa || 0);
+  const otherFixed = Math.max(0, input.otherFixed || 0);
+  const excluded = Math.max(0, input.excluded || 0);
+  const total = basicDa + otherFixed + excluded;
+  const addBack = Math.max(0, excluded - total / 2);
+  return { total: round2(total), counted: round2(basicDa + otherFixed), excluded: round2(excluded), addBack: round2(addBack), wages: round2(basicDa + otherFixed + addBack) };
+}
+
+/** ESI applies up to a wage ceiling; each contribution is rounded up to the next rupee. */
 export function esi(gross: number, options: { ceiling?: number; employeeRate?: number; employerRate?: number } = {}): EsiResult {
   const ceiling = options.ceiling ?? 21000;
   if (!(gross > 0) || gross > ceiling) return { covered: false, employee: 0, employer: 0, total: 0 };
@@ -59,6 +94,30 @@ export function overtime(monthlyWage: number, hours: number, options: { workingD
   const hourly = monthlyWage / (options.workingDays ?? 26) / (options.shiftHours ?? 8);
   const rate = hourly * (options.multiple ?? 2);
   return { hourly: round2(hourly), rate: round2(rate), amount: round2(rate * hours) };
+}
+
+export interface DailyRatedOvertime { hourly: number; overtimeHours: number; rate: number; amount: number; dayTotal: number }
+
+/** A daily-rated worker's normal day is 8 hours: every hour over it is overtime, at twice the ordinary hourly rate (daily wage / normal hours). */
+export function overtimeDailyRated(dailyWage: number, hoursWorked: number, options: { normalHours?: number; multiple?: number } = {}): DailyRatedOvertime {
+  const normal = options.normalHours && options.normalHours > 0 ? options.normalHours : STATUTORY_RATES.overtime.hoursPerDay;
+  const hourly = dailyWage / normal;
+  const overtimeHours = Math.max(0, hoursWorked - normal);
+  const rate = hourly * (options.multiple ?? STATUTORY_RATES.overtime.multiplier);
+  const amount = rate * overtimeHours;
+  return { hourly: round2(hourly), overtimeHours: round2(overtimeHours), rate: round2(rate), amount: round2(amount), dayTotal: round2(dailyWage + amount) };
+}
+
+/** The normal week is 48 hours: the hours worked beyond it in a week are overtime (for a worker who is not daily-rated). */
+export const overtimeHoursInWeek = (hoursWorked: number, weeklyLimit: number = STATUTORY_RATES.overtime.weeklyHours) => round2(Math.max(0, hoursWorked - weeklyLimit));
+
+export interface OvertimeQuarter { months: number[]; total: number; cap: number; remaining: number; over: number; status: OvertimeCapStatus }
+
+/** Overtime is limited to 144 hours in a calendar quarter (a state may set less): the three months added up and set against the cap. */
+export function overtimeQuarter(monthHours: number[], cap: number = STATUTORY_RATES.overtime.quarterlyCapHours): OvertimeQuarter {
+  const months = monthHours.map((hours) => Math.max(0, Number.isFinite(hours) ? hours : 0));
+  const status = overtimeCapStatus(months.reduce((sum, hours) => sum + hours, 0), cap);
+  return { months, total: status.hours, cap, remaining: status.remaining, over: status.over, status: status.status };
 }
 
 /* ───────────────────────────── safety ───────────────────────────── */

@@ -89,6 +89,18 @@ print("== calculators")
 status, calc = get("/calculators")
 check("the calculators page loads with the safety officer's tools", status == 200 and all(label in calc for label in ["LTIFR", "TRIR", "AFR", "ASR", "Incident rate", "Man-hours", "Fire extinguisher", "Noise dose", "Safe oxygen", "LEL &amp; UEL", "Scaffold load", "Electrical power", "Pressure", "Lifting SWL", "Risk matrix"]))
 
+status, ot = get("/calculators?tool=overtime")
+check("the overtime tool shows the calculator, the quarterly cap check and the overtime structure notes",
+      status == 200 and all(text in ot for text in ["Overtime Breakdown", "Quarterly Cap Check", "Overtime structure under the Labour Codes", "144 hours", "twice the ordinary rate", "Note:", "kredily.com"]))
+status, esi_page = get("/calculators?tool=esi")
+check("the ESI tool shows the Code wages, both ceilings (21,000 and 25,000), the 15th due date and the note",
+      status == 200 and all(text in esi_page for text in ["ESI Breakdown", "21,000", "25,000", "15th of the next month", "ESI wage ceiling and contribution", "hrtailor.com"]))
+status, pf_page = get("/calculators?tool=epf")
+check("the PF tool is laid out as an Enter / Breakdown pair with EDLI and admin charges and the 25,000 wage ceiling",
+      status == 200 and all(text in pf_page for text in ["Enter Basic Salary", "PF Breakdown", "Calculate PF", "EDLI (0.5%)", "Admin Charges (0.5%)", "Total Employer:", "25,000"]))
+status, gr_page = get("/calculators?tool=gratuity")
+check("the gratuity tool states the formula", status == 200 and "(Last drawn basic salary + DA) × 15 × years of service ÷ 26" in gr_page.replace("&#x27;", "'"))
+
 print("== signatures on the forms")
 without = db("SELECT COUNT(*) FROM dynamic_forms f JOIN dynamic_modules m ON m.id = f.module_id WHERE f.deleted_at IS NULL AND m.deleted_at IS NULL "
              "AND m.module_type IN ('AUDIT','ASSESSMENT','RISK','STUDY','INSPECTION','WORK_PERMIT') AND f.status = 'published' "

@@ -48,12 +48,25 @@ export interface StatutoryRates {
     employeePercent: number;
     employerPercent: number;
     ceiling: number;
+    /** The ceiling for a person with a disability. */
+    disabilityCeiling: number;
+    /** Both shares are paid by this day of the next month, on one challan. */
+    dueDay: number;
   };
   /** Payment of Bonus Act: eligibility and calculation ceiling. */
   bonus: { eligibilityCeiling: number; calculationCeiling: number; percent: number; minPercent: number; maxPercent: number };
   gratuity: { daysPerYear: number; divisor: number; maxExempt: number };
-  /** Overtime is paid at twice the ordinary rate of wages (Factories Act). */
-  overtime: { multiplier: number; monthlyDivisor: number; hoursPerDay: number };
+  /**
+   * Overtime is paid at twice the ordinary rate of wages (Factories Act; Code on Wages, 2019). The Occupational Safety, Health and Working Conditions
+   * Code limits the normal week to 48 hours, a daily-rated worker's normal day to 8 hours, the spread-over to 12 hours and overtime to 144 hours in a
+   * calendar quarter, with the worker's consent. A state may set a lower cap, which is why the cap is a value here and not a rule in the code.
+   */
+  overtime: {
+    multiplier: number; monthlyDivisor: number; hoursPerDay: number;
+    weeklyHours: number; spreadOverHours: number; quarterlyCapHours: number;
+    /** A worker is flagged "near the cap" from this share of the cap onwards. */
+    warnShare: number;
+  };
 }
 
 export const STATUTORY_RATES: StatutoryRates = {
@@ -65,11 +78,43 @@ export const STATUTORY_RATES: StatutoryRates = {
     edliPercent: 0.5,
     adminPercent: 0.5,
   },
-  esi: { employeePercent: 0.75, employerPercent: 3.25, ceiling: 21000 },
+  esi: { employeePercent: 0.75, employerPercent: 3.25, ceiling: 21000, disabilityCeiling: 25000, dueDay: 15 },
   bonus: { eligibilityCeiling: 21000, calculationCeiling: 7000, percent: 8.33, minPercent: 8.33, maxPercent: 20 },
   gratuity: { daysPerYear: 15, divisor: 26, maxExempt: 2000000 },
-  overtime: { multiplier: 2, monthlyDivisor: 26, hoursPerDay: 8 },
+  overtime: { multiplier: 2, monthlyDivisor: 26, hoursPerDay: 8, weeklyHours: 48, spreadOverHours: 12, quarterlyCapHours: 144, warnShare: 0.9 },
 };
+
+/* ───────────────────── overtime cap and the ESI contribution period ───────────────────── */
+
+export interface CalendarQuarter { quarter: 1 | 2 | 3 | 4; months: [number, number, number]; label: string }
+
+const MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+/** The calendar quarter (Jan-Mar, Apr-Jun, Jul-Sep, Oct-Dec) a month falls in: the 144-hour overtime cap is counted over it. */
+export function calendarQuarter(year: number, month: number): CalendarQuarter {
+  const q = (Math.floor((Math.min(12, Math.max(1, month)) - 1) / 3) + 1) as 1 | 2 | 3 | 4;
+  const first = (q - 1) * 3 + 1;
+  return { quarter: q, months: [first, first + 1, first + 2], label: `${MONTH_SHORT[first - 1]} - ${MONTH_SHORT[first + 1]} ${year}` };
+}
+
+export type OvertimeCapStatus = 'within' | 'near' | 'over';
+
+/** Where a worker's overtime for the quarter stands against the cap: within it, near it (from `warnShare` of it), or over it. */
+export function overtimeCapStatus(hours: number, cap: number = STATUTORY_RATES.overtime.quarterlyCapHours, warnShare: number = STATUTORY_RATES.overtime.warnShare): { hours: number; cap: number; remaining: number; over: number; status: OvertimeCapStatus } {
+  const total = Math.round(Math.max(0, hours) * 100) / 100;
+  const status: OvertimeCapStatus = total > cap ? 'over' : total >= cap * warnShare ? 'near' : 'within';
+  return { hours: total, cap, remaining: Math.round(Math.max(0, cap - total) * 100) / 100, over: Math.round(Math.max(0, total - cap) * 100) / 100, status };
+}
+
+/**
+ * The ESI contribution period a month belongs to: 1 April - 30 September or 1 October - 31 March. An employee whose wages cross the ceiling in the
+ * middle of a period stays covered to the end of that period, and leaves ESI from the start of the next one.
+ */
+export function esiContributionPeriod(year: number, month: number): { from: string; to: string; label: string } {
+  if (month >= 4 && month <= 9) return { from: `${year}-04-01`, to: `${year}-09-30`, label: `Apr - Sep ${year}` };
+  const startYear = month >= 10 ? year : year - 1;
+  return { from: `${startYear}-10-01`, to: `${startYear + 1}-03-31`, label: `Oct ${startYear} - Mar ${startYear + 1}` };
+}
 
 /* ────────────────────────── professional tax ───────────────────────────── */
 

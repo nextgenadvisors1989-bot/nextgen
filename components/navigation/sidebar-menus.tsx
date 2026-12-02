@@ -341,6 +341,7 @@ export function employeeMenu(options: { dataManagement?: boolean } = {}): MenuSe
           ],
         },
         { label: 'Payslips', href: '/employee/payslips', icon: icon('rupee') },
+        { label: 'Payroll Calculators', href: '/employee/calculators', icon: icon('rupee') },
         { label: 'Documents', href: '/employee/documents', icon: icon('folder') },
         { label: 'Calendar', href: '/employee/calendar', icon: icon('calendar') },
       ],
