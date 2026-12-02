@@ -53,7 +53,7 @@ export interface ReaderData {
   act: {
     id: number; act_name: string; short_name: string | null; subtitle: string | null; act_number: string | null; act_year: number | null;
     jurisdiction: string; state_name: string | null; ministry: string | null; department: string | null; effective_date: string | null;
-    last_amended_date: string | null; summary: string | null; official_source_url: string | null;
+    last_amended_date: string | null; summary: string | null; official_source_url: string | null; source_pdf_bytes: number | null;
   };
   parts: ReaderPart[];
   /** `intro` is the text of the chapter or schedule itself (a schedule is mostly its own text, with no sections under it). */

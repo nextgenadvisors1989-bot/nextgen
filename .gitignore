@@ -20,6 +20,7 @@ dist/
 # never source. Both directories are recreated automatically.
 storage/uploads/
 storage/backups/
+storage/act-pdfs/
 storage/tmp/
 
 # Logs

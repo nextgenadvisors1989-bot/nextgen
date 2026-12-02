@@ -5,7 +5,7 @@
 import Link from 'next/link';
 import type { ReaderData, ReaderPart, ReaderProvision } from '@/types/acts';
 
-const partLabel = (part: ReaderPart) => (part.kind === 'Act' ? part.title : [part.kind === 'Chapter' ? `CHAPTER ${part.number ?? ''}`.trim() : part.number, part.title].filter(Boolean).join(' - '));
+const partLabel = (part: ReaderPart) => (part.kind === 'Act' ? part.title : [part.kind === 'Chapter' ? (part.number ? `CHAPTER ${part.number}` : '') : part.number, part.title].filter(Boolean).join(' - '));
 const sectionLabel = (s: { number: string | null; title: string }) => `${s.number ? `${s.number}. ` : ''}${s.title}`;
 
 function Body({ p }: { p: ReaderProvision }) {
@@ -98,6 +98,10 @@ export function ActReader({ data, basePath, view = 'part' }: { data: ReaderData;
           <Link href={view === 'arrangement' ? basePath : `${basePath}?view=arrangement`} className="rounded-lg border border-line px-3 py-1.5 text-sm font-semibold text-ink-soft transition-colors hover:bg-surface-muted">
             {view === 'arrangement' ? (unit === 'rules' ? 'Read the Rules' : 'Read the Act') : (unit === 'rules' ? 'Arrangement of Rules' : 'Arrangement of Sections')}
           </Link>
+          {act.source_pdf_bytes ? (
+            <a href={`/api/public/acts/${act.id}/pdf`} target="_blank" rel="noreferrer" title={`The printed pages this ${unit === 'rules' ? 'set of Rules' : 'Act'} was read from (${(act.source_pdf_bytes / 1048576).toFixed(1)} MB)`}
+              className="rounded-lg border border-line px-3 py-1.5 text-sm font-semibold text-brand-600 transition-colors hover:bg-surface-muted">Original PDF</a>
+          ) : null}
           {act.official_source_url && (
             <a href={act.official_source_url} target="_blank" rel="noreferrer" className="rounded-lg border border-line px-3 py-1.5 text-sm font-semibold text-brand-600 transition-colors hover:bg-surface-muted">Official source</a>
           )}
@@ -134,7 +138,7 @@ export function ActReader({ data, basePath, view = 'part' }: { data: ReaderData;
             {data.parts.map((part) => (
               <div key={part.id}>
                 <h3 className="text-center text-sm font-bold uppercase tracking-wide text-ink">
-                  {part.kind === 'Act' ? 'Sections' : part.kind === 'Chapter' ? `Chapter ${part.number ?? ''}` : part.number}
+                  {part.kind === 'Act' ? 'Sections' : part.kind === 'Chapter' ? (part.number ? `Chapter ${part.number}` : '') : part.number}
                   {part.kind !== 'Act' && <span className="mt-0.5 block font-semibold text-ink-soft">{part.title}</span>}
                 </h3>
                 <ol className="mt-2 space-y-1 text-sm">
@@ -162,7 +166,7 @@ export function ActReader({ data, basePath, view = 'part' }: { data: ReaderData;
             {selected ? (
               <>
                 <header className="mb-2 text-center">
-                  {selected.part.kind !== 'Act' && <p className="text-sm font-semibold uppercase tracking-widest text-ink-muted">{selected.part.kind === 'Chapter' ? `Chapter ${selected.part.number ?? ''}` : selected.part.number}</p>}
+                  {selected.part.kind !== 'Act' && (selected.part.kind !== 'Chapter' || selected.part.number) && <p className="text-sm font-semibold uppercase tracking-widest text-ink-muted">{selected.part.kind === 'Chapter' ? `Chapter ${selected.part.number}` : selected.part.number}</p>}
                   <h2 className="mt-1 text-xl font-bold uppercase tracking-wide text-ink">{selected.part.kind === 'Act' ? act.act_name : selected.part.title}</h2>
                 </header>
                 {selected.intro && (

@@ -5,6 +5,7 @@
  */
 import { query, queryOne, type RowDataPacket } from '@/lib/db/mysql';
 import { htmlToPlain } from '@/lib/utils/sanitize-html';
+import { actPdfSizeSync } from '@/lib/files/act-pdf';
 import type { ActAudience, LibraryAct, ReaderAmendment, ReaderData, ReaderHit, ReaderPart, ReaderProvision } from '@/types/acts';
 
 const VISIBLE = (audience: ActAudience, alias = 'a') =>
@@ -147,7 +148,7 @@ export async function readAct(actId: number, audience: ActAudience, options: { p
       id: Number(act.id), act_name: String(act.act_name), short_name: act.short_name ?? null, subtitle: act.subtitle ?? null, act_number: act.act_number ?? null,
       act_year: act.act_year === null ? null : Number(act.act_year), jurisdiction: String(act.jurisdiction), state_name: act.state_name ?? null, ministry: act.ministry ?? null,
       department: act.department ?? null, effective_date: date(act.effective_date), last_amended_date: date(act.last_amended_date), summary: act.summary ?? null,
-      official_source_url: act.official_source_url ?? null,
+      official_source_url: act.official_source_url ?? null, source_pdf_bytes: actPdfSizeSync(Number(act.id)),
     },
     parts,
     selected: part ? { part, intro: options.outline ? null : await partIntro(actId, part), provisions: options.outline ? [] : await provisionsOf(actId, part), previous: index > 0 ? parts[index - 1].id : null, next: index < parts.length - 1 ? parts[index + 1].id : null } : null,

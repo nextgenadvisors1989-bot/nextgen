@@ -1,0 +1,7021 @@
+[
+ {
+  "name": "The Industrial Relations Code, 2020",
+  "file": "682a44b5426bff2c1f4943ee1b2fd566 (1).pdf",
+  "kind": "Code",
+  "slug": "the-industrial-relations-code-2020",
+  "status": "ok",
+  "pages": 56,
+  "structure": "sections found",
+  "sections": 102,
+  "chapters": 13,
+  "schedules": 3,
+  "subsections": 284,
+  "nodes": 402,
+  "letters_pct": 99.9,
+  "numbers_pct": 99.908,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 56,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "clause",
+    1
+   ],
+   [
+    "directly",
+    1
+   ],
+   [
+    "way",
+    1
+   ],
+   [
+    "disciplinary",
+    1
+   ],
+   [
+    "jurisdiction",
+    1
+   ],
+   [
+    "books",
+    1
+   ],
+   [
+    "class",
+    1
+   ],
+   [
+    "formed",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Code on Social Security, 2020",
+  "file": "THE CODE ON SOCIAL SECURITY 2020.pdf",
+  "kind": "Code",
+  "slug": "the-code-on-social-security-2020",
+  "status": "ok",
+  "pages": 116,
+  "structure": "sections found",
+  "sections": 157,
+  "chapters": 14,
+  "schedules": 7,
+  "subsections": 470,
+  "nodes": 648,
+  "letters_pct": 99.833,
+  "numbers_pct": 99.903,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 116,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "compounds",
+    7
+   ],
+   [
+    "toxic",
+    6
+   ],
+   [
+    "serial",
+    4
+   ],
+   [
+    "affairs",
+    2
+   ],
+   [
+    "kind",
+    2
+   ],
+   [
+    "homologues",
+    2
+   ],
+   [
+    "thereto",
+    1
+   ],
+   [
+    "requires",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    108,
+    92.4,
+    [
+     "100",
+     "loss",
+     "essential",
+     "very",
+     "disfigurement",
+     "absolute",
+     "olecranon",
+     "60"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Occupational Safety, Health and Working Conditions Code, 2020",
+  "file": "e0971b414d2951d58dd958ecec9c8c09.pdf",
+  "kind": "Code",
+  "slug": "the-occupational-safety-health-and-working-conditions-code-2020",
+  "status": "ok",
+  "pages": 86,
+  "structure": "sections found",
+  "sections": 140,
+  "chapters": 12,
+  "schedules": 3,
+  "subsections": 250,
+  "nodes": 406,
+  "letters_pct": 99.782,
+  "numbers_pct": 99.924,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 86,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    11
+   ],
+   [
+    "non",
+    3
+   ],
+   [
+    "clause",
+    2
+   ],
+   [
+    "mines",
+    2
+   ],
+   [
+    "powers",
+    2
+   ],
+   [
+    "general",
+    1
+   ],
+   [
+    "provision",
+    1
+   ],
+   [
+    "regulation",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Industrial Relations Code (Amendment) Act, 2026",
+  "file": "91ef39e2096112f8b798e6c45c732e2f.pdf",
+  "kind": "Act",
+  "slug": "the-industrial-relations-code-amendment-act-2026",
+  "status": "ok",
+  "pages": 2,
+  "structure": "none found: whole text kept in one block",
+  "sections": 1,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 2,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Industrial Relations (Central) Rules, 2025",
+  "file": "The Industrial Relations Central Rules 2025.pdf",
+  "kind": "Rules",
+  "slug": "the-industrial-relations-central-rules-2025",
+  "status": "ok",
+  "pages": 92,
+  "structure": "sections found",
+  "sections": 50,
+  "chapters": 13,
+  "schedules": 25,
+  "subsections": 152,
+  "nodes": 240,
+  "letters_pct": 99.929,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 73,
+   "ocr": 2,
+   "skipped": 17
+  },
+  "page_notes": [
+   "Hindi pages left out: 17 (1-17)",
+   "2 pages with a garbled text layer read by OCR: [75, 89]"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    12
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Code on Wages (Central) Rules, 2025",
+  "file": "the Code on Wages CentralRules 2025.pdf",
+  "kind": "Rules",
+  "slug": "the-code-on-wages-central-rules-2025",
+  "status": "ok",
+  "pages": 69,
+  "structure": "sections found",
+  "sections": 54,
+  "chapters": 8,
+  "schedules": 13,
+  "subsections": 71,
+  "nodes": 146,
+  "letters_pct": 99.937,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 62,
+   "ocr": 4,
+   "skipped": 3
+  },
+  "page_notes": [
+   "Hindi pages left out: 3 (1-3)",
+   "4 pages with a garbled text layer read by OCR: [56, 57, 61, 68]",
+   "12 misread words corrected from the vocabulary of the documents that have a text layer (e.g. paymen -> payment (1); ature -> nature (1); ddress -> address (1); vertime -> overtime (1); orked -> worked (1); utside -> outside (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    7
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Social Security (Central) Rules, 2025",
+  "file": "the Social Security Central Rules 2025.pdf",
+  "kind": "Rules",
+  "slug": "the-social-security-central-rules-2025",
+  "status": "ok",
+  "pages": 259,
+  "structure": "sections found",
+  "sections": 69,
+  "chapters": 14,
+  "schedules": 35,
+  "subsections": 211,
+  "nodes": 329,
+  "letters_pct": 99.982,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 207,
+   "ocr": 15,
+   "skipped": 37
+  },
+  "page_notes": [
+   "Hindi pages left out: 37 (1-37)",
+   "15 pages with a garbled text layer read by OCR: [227, 233, 235, 236, 237, 238, 241, 242, 243, 247, 248, 250, 253, 255, 256]",
+   "36 misread words corrected from the vocabulary of the documents that have a text layer (e.g. ature -> nature (2); ndergone -> undergone (2); principa -> principal (2); ayable -> payable (1); pplies -> applies (1); orkers -> workers (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ],
+   [
+    "self",
+    1
+   ],
+   [
+    "represented",
+    1
+   ],
+   [
+    "mis",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    237,
+    96.1,
+    [
+     "meter",
+     "for",
+     "per",
+     "produced",
+     "development",
+     "slope",
+     "mines",
+     "individual"
+    ]
+   ],
+   [
+    238,
+    95.5,
+    [
+     "mines",
+     "16",
+     "under",
+     "for",
+     "down",
+     "gas",
+     "mmes",
+     "menu"
+    ]
+   ],
+   [
+    253,
+    96.0,
+    [
+     "if",
+     "disability",
+     "other",
+     "differe",
+     "11",
+     "percentage",
+     "below"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Occupational Safety, Health and Working Conditions (Central) Rules, 2026",
+  "file": "Occupational Safety Health and Working Conditions Code 2020.pdf",
+  "kind": "Rules",
+  "slug": "the-occupational-safety-health-and-working-conditions-central-rules-2026",
+  "status": "ok",
+  "pages": 318,
+  "structure": "sections found",
+  "sections": 186,
+  "chapters": 14,
+  "schedules": 35,
+  "subsections": 344,
+  "nodes": 579,
+  "letters_pct": 99.965,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 223,
+   "ocr": 34,
+   "skipped": 61
+  },
+  "page_notes": [
+   "Hindi pages left out: 61 (1-61)",
+   "34 pages with a garbled text layer read by OCR: [76, 206, 242, 243, 245, 246, 249, 251, 253, 260, 261, 262, 270, 272, 281, 283, 284, 286, 287, 288, 289, 290, 291, 292, 293, 294, 297, 298, 299, 301, 304, 305, 307, 309]",
+   "4 misread words corrected from the vocabulary of the documents that have a text layer (e.g. taluq -> taluk (1); tumour -> tumor (1); highlys -> highly (1); shuvidha -> suvidha (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    11
+   ],
+   [
+    "audio",
+    3
+   ],
+   [
+    "visual",
+    3
+   ]
+  ],
+  "weak_pages": [
+   [
+    262,
+    94.1,
+    [
+     "person",
+     "wnl",
+     "abnormal",
+     "during",
+     "pme",
+     "4",
+     "trait",
+     "to"
+    ]
+   ],
+   [
+    272,
+    96.4,
+    [
+     "7",
+     "hemoglobin",
+     "reports",
+     "17",
+     "18",
+     "ilo",
+     "radiograph",
+     "19"
+    ]
+   ],
+   [
+    293,
+    95.9,
+    [
+     "9",
+     "overall",
+     "slope",
+     "for",
+     "mines",
+     "individual",
+     "pit",
+     "io"
+    ]
+   ],
+   [
+    294,
+    96.1,
+    [
+     "3",
+     "22",
+     "kgs",
+     "for",
+     "mine",
+     "23",
+     "na",
+     "mines"
+    ]
+   ]
+  ],
+  "weak_page_count": 4
+ },
+ {
+  "name": "The Code on Wages (Tamil Nadu) Rules, 2022",
+  "file": "CODE ON WAGES TAMIL NADU RULES 2022.pdf",
+  "kind": "Rules",
+  "slug": "the-code-on-wages-tamil-nadu-rules-2022",
+  "status": "ok",
+  "pages": 52,
+  "structure": "sections found",
+  "sections": 50,
+  "chapters": 8,
+  "schedules": 8,
+  "subsections": 51,
+  "nodes": 118,
+  "letters_pct": 99.991,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 45,
+   "ocr": 7,
+   "skipped": 0
+  },
+  "page_notes": [
+   "7 pages with a garbled text layer read by OCR: [1, 2, 18, 23, 30, 38, 48]",
+   "8 misread words corrected from the vocabulary of the documents that have a text layer (e.g. weigher -> weighed (2); orden -> order (1); bamming -> jamming (1); bearders -> bearers (1); bundler -> bundle (1); analysist -> analysis (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Industrial Relations (Tamil Nadu) Rules, 2022",
+  "file": "Industrial Relations (Tamil Nadu) Rules, 2022.pdf",
+  "kind": "Rules",
+  "slug": "the-industrial-relations-tamil-nadu-rules-2022",
+  "status": "skipped: the same instrument is in INDUSTRIAL RELATIONS (TAMIL NADU)RULES, 2022.pdf"
+ },
+ {
+  "name": "The Occupational Safety, Health and Working Conditions (Tamil Nadu) Rules, 2022",
+  "file": "Occupational Safety, Health and Working Condition (Tamil Nadu) Rules, 2022.pdf",
+  "kind": "Rules",
+  "slug": "the-occupational-safety-health-and-working-conditions-tamil-nadu-rules-2022",
+  "status": "ok",
+  "pages": 240,
+  "structure": "sections found",
+  "sections": 160,
+  "chapters": 17,
+  "schedules": 67,
+  "subsections": 434,
+  "nodes": 678,
+  "letters_pct": 99.979,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 210,
+   "ocr": 30,
+   "skipped": 0
+  },
+  "page_notes": [
+   "30 pages with a garbled text layer read by OCR: [24, 164, 165, 169, 170, 171, 172, 173, 174, 175, 176, 178, 180, 184, 185, 193, 197, 199, 201, 202, 203, 205, 216, 217, 220, 221, 222, 225, 232, 237]",
+   "25 misread words corrected from the vocabulary of the documents that have a text layer (e.g. lncrease -> increase (2); ermissible -> permissible (1); hreshold -> threshold (1); mergency -> emergency (1); anilline -> aniline (1); nephthalene -> naphthalene (1))"
+  ],
+  "top_missing": [
+   [
+    "paragraph",
+    4
+   ],
+   [
+    "nuts",
+    2
+   ],
+   [
+    "twenty",
+    1
+   ],
+   [
+    "pass",
+    1
+   ],
+   [
+    "cashew",
+    1
+   ],
+   [
+    "borne",
+    1
+   ],
+   [
+    "nine",
+    1
+   ],
+   [
+    "running",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    193,
+    96.9,
+    [
+     "person",
+     "worked",
+     "period",
+     "1"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Tamil Nadu Safety Officer (Duties and Responsibilities) Rules (Amendment), 2023",
+  "file": "TN safety officer rules amendment.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-safety-officer-duties-and-responsibilities-rules-amendment-2023",
+  "status": "ok",
+  "pages": 2,
+  "structure": "none found: whole text kept in one block",
+  "sections": 0,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 1,
+   "ocr": 1,
+   "skipped": 0
+  },
+  "page_notes": [
+   "1 pages with a garbled text layer read by OCR: [1]"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Minimum Wages Act, 1948",
+  "file": "THE MINIMUM WAGES ACT 1948.pdf",
+  "kind": "Act",
+  "slug": "the-minimum-wages-act-1948",
+  "status": "ok",
+  "pages": 19,
+  "structure": "sections found",
+  "sections": 38,
+  "chapters": 0,
+  "schedules": 2,
+  "subsections": 43,
+  "nodes": 84,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 67,
+  "unmarked_notes": 39,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 19,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [
+   "pages 1-19 of the PDF"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Minimum Wages (Central) Rules, 1950",
+  "file": "THE MINIMUM WAGES ACT 1948.pdf",
+  "kind": "Rules",
+  "slug": "the-minimum-wages-central-rules-1950",
+  "status": "ok",
+  "pages": 30,
+  "structure": "sections found",
+  "sections": 36,
+  "chapters": 6,
+  "schedules": 12,
+  "subsections": 49,
+  "nodes": 103,
+  "letters_pct": 99.911,
+  "numbers_pct": 100.0,
+  "notes": 36,
+  "unmarked_notes": 16,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 30,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [
+   "pages 20-49 of the PDF"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ],
+   [
+    "before",
+    1
+   ],
+   [
+    "practitioner",
+    1
+   ],
+   [
+    "acting",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    34,
+    93.3,
+    [
+     "1",
+     "with",
+     "date",
+     "name",
+     "6",
+     "cause",
+     "amount",
+     "if"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Payment of Wages Act, 1936",
+  "file": "THE PAYMENT OF WAGES ACT,1936.pdf",
+  "kind": "Act",
+  "slug": "the-payment-of-wages-act-1936",
+  "status": "ok",
+  "pages": 28,
+  "structure": "sections found",
+  "sections": 32,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 52,
+  "nodes": 85,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 99,
+  "unmarked_notes": 15,
+  "without_text": 0,
+  "toc_expected": 32,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 28,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Payment of Wages (Amendment) Act, 2017",
+  "file": "THE PAYMENT OF WAGES (AMENDMENT) ACT, 2017.pdf",
+  "kind": "Act",
+  "slug": "the-payment-of-wages-amendment-act-2017",
+  "status": "ok",
+  "pages": 2,
+  "structure": "sections found",
+  "sections": 3,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 2,
+  "nodes": 6,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 2,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Payment of Bonus Act, 1965",
+  "file": "THE PAYMENT OF BONUS ACT, 1965.pdf",
+  "kind": "Act",
+  "slug": "the-payment-of-bonus-act-1965",
+  "status": "ok",
+  "pages": 31,
+  "structure": "sections found",
+  "sections": 41,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 64,
+  "nodes": 106,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 49,
+  "unmarked_notes": 15,
+  "without_text": 0,
+  "toc_expected": 41,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 31,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    30,
+    94.9,
+    [
+     "nil",
+     "of",
+     "000",
+     "30",
+     "3",
+     "on",
+     "set",
+     "2"
+    ]
+   ],
+   [
+    31,
+    96.9,
+    [
+     "167",
+     "52",
+     "9",
+     "from"
+    ]
+   ]
+  ],
+  "weak_page_count": 2
+ },
+ {
+  "name": "The Payment of Gratuity Act, 1972",
+  "file": "THE EQUAL REMUNERATION (AMENDMENT) ACT 1987.pdf",
+  "kind": "Act",
+  "slug": "the-payment-of-gratuity-act-1972",
+  "status": "ok",
+  "pages": 11,
+  "structure": "sections found",
+  "sections": 19,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 43,
+  "nodes": 63,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 30,
+  "unmarked_notes": 4,
+  "without_text": 0,
+  "toc_expected": 19,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 11,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Payment of Gratuity (Central) Rules, 1972",
+  "file": "261fb00f35711ebaf15076c0a67c2be4.pdf",
+  "kind": "Rules",
+  "slug": "the-payment-of-gratuity-central-rules-1972",
+  "status": "ok",
+  "pages": 30,
+  "structure": "sections found",
+  "sections": 14,
+  "chapters": 0,
+  "schedules": 3,
+  "subsections": 11,
+  "nodes": 29,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 1,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 15,
+   "ocr": 15,
+   "skipped": 0
+  },
+  "page_notes": [
+   "15 pages with a garbled text layer read by OCR: [6, 7, 13, 16, 17, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29]",
+   "128 misread words corrected from the vocabulary of the documents that have a text layer (e.g. inay -> may (2); heirl -> heirs (2); placel -> place (2); arnount -> amount (2); ernployer -> employer (2); disablernent -> disablement (2))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Equal Remuneration Act, 1976",
+  "file": "Equal Remuneration Act, 1976.pdf",
+  "kind": "Act",
+  "slug": "the-equal-remuneration-act-1976",
+  "status": "ok",
+  "pages": 34,
+  "structure": "sections found",
+  "sections": 17,
+  "chapters": 1,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 18,
+  "letters_pct": 99.99,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 34,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 34 pages read by OCR (scanned document)",
+   "67 misread words corrected from the vocabulary of the documents that have a text layer (e.g. uhich -> which (2); ueaving -> leaving (2); inay -> may (2); cornpounded -> compounded (2); chapi -> chaps (1); lantations -> plantations (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    3,
+    95.9,
+    [
+     "1931",
+     "so",
+     "applies",
+     "dated",
+     "1975",
+     "local",
+     "authorities",
+     "197"
+    ]
+   ],
+   [
+    5,
+    94.9,
+    [
+     "establishment",
+     "datc",
+     "authority",
+     "4",
+     "repairing",
+     "5",
+     "group",
+     "6"
+    ]
+   ],
+   [
+    14,
+    90.1,
+    [
+     "authority",
+     "45",
+     "jewellery",
+     "marts",
+     "46",
+     "footwear",
+     "shops",
+     "47"
+    ]
+   ],
+   [
+    16,
+    95.3,
+    [
+     "telegraphic",
+     "wireless",
+     "signal",
+     "communications",
+     "6",
+     "of",
+     "26",
+     "1978"
+    ]
+   ],
+   [
+    17,
+    90.3,
+    [
+     "no",
+     "establi",
+     "authority",
+     "schedule",
+     "real",
+     "ices",
+     "purchase",
+     "basis"
+    ]
+   ],
+   [
+    23,
+    95.0,
+    [
+     "india",
+     "central",
+     "delhi",
+     "2",
+     "rajasthan",
+     "region",
+     "3",
+     "4"
+    ]
+   ],
+   [
+    29,
+    96.4,
+    [
+     "50",
+     "1500",
+     "6000",
+     "and",
+     "3",
+     "51",
+     "100",
+     "3000"
+    ]
+   ]
+  ],
+  "weak_page_count": 7
+ },
+ {
+  "name": "The Employees' Provident Funds and Miscellaneous Provisions Act, 1952",
+  "file": "employees-provident-fund-act-1952.pdf",
+  "kind": "Act",
+  "slug": "the-employees-provident-funds-and-miscellaneous-provisions-act-1952",
+  "status": "ok",
+  "pages": 248,
+  "structure": "sections found",
+  "sections": 140,
+  "chapters": 10,
+  "schedules": 79,
+  "subsections": 259,
+  "nodes": 489,
+  "letters_pct": 99.987,
+  "numbers_pct": 99.982,
+  "notes": 998,
+  "unmarked_notes": 412,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 248,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    8
+   ],
+   [
+    "book",
+    1
+   ],
+   [
+    "paper",
+    1
+   ],
+   [
+    "64",
+    1
+   ],
+   [
+    "521",
+    1
+   ],
+   [
+    "cum",
+    1
+   ],
+   [
+    "indemnity",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    46,
+    95.2,
+    [
+     "of",
+     "commissioners",
+     "headquarters",
+     "yaman",
+     "pondicherry",
+     "bihar",
+     "regional",
+     "fund"
+    ]
+   ],
+   [
+    47,
+    92.1,
+    [
+     "and",
+     "47",
+     "miscellaneous",
+     "1",
+     "which",
+     "karnataka",
+     "commissioners",
+     "kerala"
+    ]
+   ],
+   [
+    48,
+    88.8,
+    [
+     "1",
+     "which",
+     "2",
+     "20",
+     "exercised",
+     "regional",
+     "22",
+     "and"
+    ]
+   ],
+   [
+    132,
+    95.4,
+    [
+     "re",
+     "break",
+     "member",
+     "marks",
+     "vance",
+     "ship",
+     "rs",
+     "reckon"
+    ]
+   ],
+   [
+    188,
+    96.3,
+    [
+     "on",
+     "april",
+     "administration",
+     "administrative",
+     "revenue",
+     "charges",
+     "from",
+     "expenditure"
+    ]
+   ],
+   [
+    232,
+    95.8,
+    [
+     "232",
+     "the",
+     "claimant",
+     "pin",
+     "code",
+     "1",
+     "2",
+     "savings"
+    ]
+   ]
+  ],
+  "weak_page_count": 6
+ },
+ {
+  "name": "The Employees' State Insurance Act, 1948",
+  "file": "employees-state-insurance-act-1948.pdf",
+  "kind": "Act",
+  "slug": "the-employees-state-insurance-act-1948",
+  "status": "ok",
+  "pages": 197,
+  "structure": "sections found",
+  "sections": 157,
+  "chapters": 8,
+  "schedules": 12,
+  "subsections": 183,
+  "nodes": 360,
+  "letters_pct": 99.983,
+  "numbers_pct": 100.0,
+  "notes": 597,
+  "unmarked_notes": 68,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 197,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    7
+   ],
+   [
+    "rule",
+    3
+   ],
+   [
+    "co",
+    1
+   ],
+   [
+    "operative",
+    1
+   ],
+   [
+    "superannua",
+    1
+   ],
+   [
+    "tion",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    53,
+    89.4,
+    [
+     "16",
+     "render",
+     "100",
+     "the",
+     "disfigurement",
+     "absolute",
+     "deafness",
+     "part"
+    ]
+   ],
+   [
+    54,
+    91.9,
+    [
+     "74",
+     "the",
+     "no",
+     "description",
+     "1",
+     "earning",
+     "capacity",
+     "2"
+    ]
+   ],
+   [
+    55,
+    90.7,
+    [
+     "1948",
+     "75",
+     "sl",
+     "no",
+     "description",
+     "capacity",
+     "1",
+     "4"
+    ]
+   ],
+   [
+    58,
+    96.9,
+    [
+     "78",
+     "the",
+     "date",
+     "provisions",
+     "area",
+     "1",
+     "himachal",
+     "pradesh"
+    ]
+   ],
+   [
+    59,
+    89.6,
+    [
+     "1948",
+     "79",
+     "date",
+     "provisions",
+     "area",
+     "1",
+     "kashmir",
+     "45"
+    ]
+   ],
+   [
+    79,
+    96.2,
+    [
+     "99",
+     "rules",
+     "1950",
+     "sl",
+     "average",
+     "rate",
+     "no",
+     "in"
+    ]
+   ],
+   [
+    149,
+    90.9,
+    [
+     "general",
+     "169",
+     "regulations",
+     "balance",
+     "sl",
+     "amount",
+     "6",
+     "3"
+    ]
+   ]
+  ],
+  "weak_page_count": 7
+ },
+ {
+  "name": "The Employees' State Insurance (General) Regulations, 1950",
+  "file": "THE EMPLOYEES STATE INSURANCE (GENERAL) REGULATIONS 1950.pdf",
+  "kind": "Regulations",
+  "slug": "the-employees-state-insurance-general-regulations-1950",
+  "status": "ok",
+  "pages": 34,
+  "structure": "sections found",
+  "sections": 129,
+  "chapters": 4,
+  "schedules": 1,
+  "subsections": 73,
+  "nodes": 207,
+  "letters_pct": 99.983,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 34,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    3
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Employees' Compensation Act, 1923",
+  "file": "THE EMPLOYEE S COMPENSATION ACT 1923.pdf",
+  "kind": "Act",
+  "slug": "the-employees-compensation-act-1923",
+  "status": "ok",
+  "pages": 30,
+  "structure": "sections found",
+  "sections": 45,
+  "chapters": 0,
+  "schedules": 4,
+  "subsections": 102,
+  "nodes": 152,
+  "letters_pct": 99.987,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 23,
+   "ocr": 7,
+   "skipped": 0
+  },
+  "page_notes": [
+   "7 pages with a garbled text layer read by OCR: [20, 21, 22, 26, 27, 28, 29]",
+   "3 misread words corrected from the vocabulary of the documents that have a text layer (e.g. exoosure -> exposure (1); mneral -> mineral (1); silicoses -> silicosis (1))"
+  ],
+  "top_missing": [
+   [
+    "bore",
+    1
+   ],
+   [
+    "cum",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    20,
+    94.8,
+    [
+     "foot",
+     "100",
+     "double",
+     "or",
+     "3",
+     "joint",
+     "90",
+     "amputation"
+    ]
+   ],
+   [
+    21,
+    82.2,
+    [
+     "bearing",
+     "11",
+     "90",
+     "stumps",
+     "the",
+     "12",
+     "80",
+     "metatarsophalangeal"
+    ]
+   ],
+   [
+    22,
+    94.1,
+    [
+     "bone",
+     "2",
+     "toes",
+     "toe",
+     "39",
+     "41",
+     "1",
+     "two"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Maternity Benefit Act, 1961",
+  "file": "MATERNITY BENEFIT ACT 1961.pdf",
+  "kind": "Act",
+  "slug": "the-maternity-benefit-act-1961",
+  "status": "ok",
+  "pages": 11,
+  "structure": "sections found",
+  "sections": 32,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 32,
+  "nodes": 65,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 11,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Maternity Benefit for Women in the Unorganised Sector Bill, 2023",
+  "file": "_BillsTexts_RSBillTexts_Asintroduced_06_Maternity benefit_KRsuresh-E29202470731PM.pdf",
+  "kind": "Bill",
+  "slug": "the-maternity-benefit-for-women-in-the-unorganised-sector-bill-2023",
+  "status": "ok",
+  "pages": 14,
+  "structure": "sections found",
+  "sections": 6,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 6,
+  "nodes": 13,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 14,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Unorganised Workers' Social Security Rules, 2009",
+  "file": "Unorganised Workers Social Security Rules 2009.pdf",
+  "kind": "Rules",
+  "slug": "the-unorganised-workers-social-security-rules-2009",
+  "status": "ok",
+  "pages": 4,
+  "structure": "sections found",
+  "sections": 11,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 12,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 4,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 4 pages read by OCR (scanned document)",
+   "3 misread words corrected from the vocabulary of the documents that have a text layer (e.g. offcio -> officio (1); meqtings -> meetings (1); absehce -> absence (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Industrial Disputes Act, 1947",
+  "file": "THE INDUSTRIAL DISPUTES ACT, 1947.pdf",
+  "kind": "Act",
+  "slug": "the-industrial-disputes-act-1947",
+  "status": "ok",
+  "pages": 92,
+  "structure": "sections found",
+  "sections": 72,
+  "chapters": 8,
+  "schedules": 5,
+  "subsections": 138,
+  "nodes": 223,
+  "letters_pct": 99.997,
+  "numbers_pct": 100.0,
+  "notes": 82,
+  "unmarked_notes": 40,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 92,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    88,
+    96.8,
+    [
+     "oilfield",
+     "18",
+     "industry",
+     "20",
+     "hishangabad",
+     "22",
+     "dewas",
+     "23"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Tamil Nadu Industrial Disputes Rules, 1958",
+  "file": "The TamilNadu Industrial Disputes Rules1958.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-industrial-disputes-rules-1958",
+  "status": "ok",
+  "pages": 80,
+  "structure": "sections found",
+  "sections": 81,
+  "chapters": 0,
+  "schedules": 28,
+  "subsections": 109,
+  "nodes": 219,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 76,
+  "unmarked_notes": 46,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 80,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Trade Unions Act, 1926",
+  "file": "THE TRADE UNIONS ACT,1926.pdf",
+  "kind": "Act",
+  "slug": "the-trade-unions-act-1926",
+  "status": "ok",
+  "pages": 17,
+  "structure": "sections found",
+  "sections": 34,
+  "chapters": 5,
+  "schedules": 0,
+  "subsections": 45,
+  "nodes": 84,
+  "letters_pct": 99.907,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 17,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [
+   "only the part of the PDF up to the line 'Title and Application.{0,6}\\(1\\) These r'"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    5
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Central Trade Union Regulations, 1938",
+  "file": "THE TRADE UNIONS ACT,1926.pdf",
+  "kind": "Regulations",
+  "slug": "the-central-trade-union-regulations-1938",
+  "status": "ok",
+  "pages": 14,
+  "structure": "sections found",
+  "sections": 17,
+  "chapters": 0,
+  "schedules": 6,
+  "subsections": 15,
+  "nodes": 38,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 14,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [
+   "only the part of the PDF from the line 'Title and Application.{0,6}\\(1\\) These r'"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    9,
+    94.8,
+    [
+     "office",
+     "pf",
+     "with",
+     "addition",
+     "date",
+     "number"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Tamil Nadu Regulations under the Trade Unions Act",
+  "file": "THE TAMIL NADU REGULATIONS UNDER THE TRADE UNIONS ACT.pdf",
+  "kind": "Regulations",
+  "slug": "the-tamil-nadu-regulations-under-the-trade-unions-act",
+  "status": "ok",
+  "pages": 26,
+  "structure": "sections found",
+  "sections": 25,
+  "chapters": 0,
+  "schedules": 9,
+  "subsections": 22,
+  "nodes": 57,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 4,
+  "unmarked_notes": 4,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 23,
+   "ocr": 3,
+   "skipped": 0
+  },
+  "page_notes": [
+   "3 pages with a garbled text layer read by OCR: [9, 15, 16]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. lncome -> income (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    15,
+    95.4,
+    [
+     "allowances",
+     "and",
+     "of",
+     "establishments",
+     "auditor",
+     "funeral",
+     "old",
+     "sickness"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Industrial Employment (Standing Orders) Act, 1946",
+  "file": "Industrial Employment (Standing Orders) Act, 1946.pdf",
+  "kind": "Act",
+  "slug": "the-industrial-employment-standing-orders-act-1946",
+  "status": "ok",
+  "pages": 35,
+  "structure": "sections found",
+  "sections": 16,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 17,
+  "letters_pct": 99.994,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 35,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 35 pages read by OCR (scanned document)",
+   "74 misread words corrected from the vocabulary of the documents that have a text layer (e.g. shetty -> shitty (2); concemed -> concerned (2); suffcient -> sufficient (2); bythe -> bathe (2); ivide -> divide (2); forthe -> forth (2))"
+  ],
+  "top_missing": [
+   [
+    "section",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Industrial Employment (Standing Orders) Central Rules, 1946",
+  "file": "INDUSTRIAL EMPLOYMENT (STANDING ORDERS) CENTRAL RULES,1946.pdf",
+  "kind": "Rules",
+  "slug": "the-industrial-employment-standing-orders-central-rules-1946",
+  "status": "ok",
+  "pages": 20,
+  "structure": "sections found",
+  "sections": 23,
+  "chapters": 0,
+  "schedules": 5,
+  "subsections": 35,
+  "nodes": 64,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 4,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 20,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Shops and Establishments Act, 1947",
+  "file": "The TamilNadu Shops And Establishments Act 1947.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-shops-and-establishments-act-1947",
+  "status": "ok",
+  "pages": 22,
+  "structure": "sections found",
+  "sections": 55,
+  "chapters": 10,
+  "schedules": 0,
+  "subsections": 87,
+  "nodes": 153,
+  "letters_pct": 99.865,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 2,
+  "toc_expected": 56,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 22,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    10
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Shops and Establishments (Amendment) Act, 2025",
+  "file": "TamilNadu Shops and Establishments Amendment Act 2025.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-shops-and-establishments-amendment-act-2025",
+  "status": "ok",
+  "pages": 3,
+  "structure": "sections found",
+  "sections": 5,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 8,
+  "nodes": 14,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 3,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 3 pages read by OCR (scanned document)",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. ashall -> shall (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Shops and Establishments Rules, 1948",
+  "file": "THETAMILNADU SHOPS AND ESTABLISHMENTS RULES 1948.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-shops-and-establishments-rules-1948",
+  "status": "ok",
+  "pages": 19,
+  "structure": "sections found",
+  "sections": 22,
+  "chapters": 0,
+  "schedules": 2,
+  "subsections": 23,
+  "nodes": 48,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 29,
+  "unmarked_notes": 6,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 14,
+   "ocr": 5,
+   "skipped": 0
+  },
+  "page_notes": [
+   "5 pages with a garbled text layer read by OCR: [15, 16, 17, 18, 19]",
+   "6 misread words corrected from the vocabulary of the documents that have a text layer (e.g. stablishments -> establishments (1); apprqved -> approved (1); occuring -> occurring (1); agains -> against (1); manging -> managing (1); authorjsed -> authorised (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    19,
+    95.0,
+    [
+     "deductions",
+     "basic",
+     "employees",
+     "fund",
+     "dearness",
+     "allowance",
+     "ii",
+     "insurance"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Weekly Holidays Act, 1942",
+  "file": "Weekly Holiday Act GOI.pdf",
+  "kind": "Act",
+  "slug": "the-weekly-holidays-act-1942",
+  "status": "ok",
+  "pages": 4,
+  "structure": "sections found",
+  "sections": 11,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 15,
+  "nodes": 27,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 1,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 11,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 4,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Lifts Act, 1997",
+  "file": "The Tamil Nadu Lifts Act, 1997.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-lifts-act-1997",
+  "status": "ok",
+  "pages": 15,
+  "structure": "sections found",
+  "sections": 17,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 11,
+  "nodes": 29,
+  "letters_pct": 99.071,
+  "numbers_pct": 98.006,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 13,
+   "ocr": 2,
+   "skipped": 0
+  },
+  "page_notes": [
+   "2 pages with a garbled text layer read by OCR: [2, 7]",
+   "25 misread words corrected from the vocabulary of the documents that have a text layer (e.g. macl -> mad (1); pparatus -> apparatus (1); incia -> india (1); exteot -> extent (1); goyernment -> government (1); vettical -> vertical (1))"
+  ],
+  "top_missing": [
+   [
+    "of",
+    5
+   ],
+   [
+    "to",
+    4
+   ],
+   [
+    "addition",
+    2
+   ],
+   [
+    "new",
+    2
+   ],
+   [
+    "making",
+    2
+   ],
+   [
+    "substituted",
+    2
+   ],
+   [
+    "substitution",
+    2
+   ],
+   [
+    "omission",
+    2
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Tax on Professions, Trades, Callings and Employments Act, 1992",
+  "file": "1992TN24.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-tax-on-professions-trades-callings-and-employments-act-1992",
+  "status": "ok",
+  "pages": 23,
+  "structure": "sections found",
+  "sections": 27,
+  "chapters": 0,
+  "schedules": 1,
+  "subsections": 50,
+  "nodes": 79,
+  "letters_pct": 99.119,
+  "numbers_pct": 98.501,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 8,
+   "ocr": 15,
+   "skipped": 0
+  },
+  "page_notes": [
+   "15 pages with a garbled text layer read by OCR: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 17, 19, 21]",
+   "209 misread words corrected from the vocabulary of the documents that have a text layer (e.g. bhavani -> bhavan (2); perspn -> person (2); apthority -> authority (2); undcr -> under (2); certifi -> certify (2); offce -> office (2))"
+  ],
+  "top_missing": [
+   [
+    "act",
+    11
+   ],
+   [
+    "nadu",
+    9
+   ],
+   [
+    "nil",
+    4
+   ],
+   [
+    "il",
+    4
+   ],
+   [
+    "1920",
+    3
+   ],
+   [
+    "penalty",
+    3
+   ],
+   [
+    "1958",
+    2
+   ],
+   [
+    "1954",
+    2
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Village Panchayats (Collection of Tax on Profession, Trade, Calling and Employment) Rules, 2000",
+  "file": "Panchayat_Profession_Tax.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-village-panchayats-collection-of-tax-on-profession-trade-calling-and-employment-rules-2000",
+  "status": "ok",
+  "pages": 8,
+  "structure": "sections found",
+  "sections": 15,
+  "chapters": 0,
+  "schedules": 4,
+  "subsections": 15,
+  "nodes": 35,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 4,
+   "ocr": 4,
+   "skipped": 0
+  },
+  "page_notes": [
+   "4 pages with a garbled text layer read by OCR: [5, 6, 7, 8]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. centrai -> central (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    8,
+    96.5,
+    [
+     "other",
+     "the",
+     "entry",
+     "details",
+     "along"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Textiles Committee Act, 1963",
+  "file": "THE TEXTILES COMMITTEE ACT,1963.pdf",
+  "kind": "Act",
+  "slug": "the-textiles-committee-act-1963",
+  "status": "ok",
+  "pages": 26,
+  "structure": "sections found",
+  "sections": 28,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 29,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 18,
+  "unmarked_notes": 18,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 26,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Contract Labour (Regulation and Abolition) Central Rules, 1971",
+  "file": "Contract_Labour_Central_Rules-1971.pdf",
+  "kind": "Rules",
+  "slug": "the-contract-labour-regulation-and-abolition-central-rules-1971",
+  "status": "ok",
+  "pages": 52,
+  "structure": "sections found",
+  "sections": 72,
+  "chapters": 6,
+  "schedules": 30,
+  "subsections": 103,
+  "nodes": 211,
+  "letters_pct": 99.936,
+  "numbers_pct": 100.0,
+  "notes": 54,
+  "unmarked_notes": 33,
+  "without_text": 3,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 52,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    3
+   ],
+   [
+    "chapteri",
+    1
+   ],
+   [
+    "chapteriii",
+    1
+   ],
+   [
+    "children",
+    1
+   ],
+   [
+    "chapteriv",
+    1
+   ],
+   [
+    "formiii",
+    1
+   ],
+   [
+    "forrecordingtheresultofmedicalexaminationofchildren",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Contract Labour (Regulation and Abolition) Central Rules, 1971 (G.S.R. 190 as notified)",
+  "file": "8753816f61f0c4e552591579c2b5daa2.pdf",
+  "kind": "Rules",
+  "slug": "the-contract-labour-regulation-and-abolition-central-rules-1971-g-s-r-190-as-notified",
+  "status": "skipped: the same instrument is in Contract_Labour_Central_Rules-1971.pdf"
+ },
+ {
+  "name": "The Tamil Nadu Contract Labour (Regulation and Abolition) Rules, 1975",
+  "file": "THE-TAMIL-NADU-CONTRACT-LABOUR-REGULATION-AND-ABOLITION-RULES-1975-.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-contract-labour-regulation-and-abolition-rules-1975",
+  "status": "ok",
+  "pages": 27,
+  "structure": "sections found",
+  "sections": 82,
+  "chapters": 7,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 90,
+  "letters_pct": 99.94,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 1,
+  "toc_expected": 84,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 27,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Contract Labour (Regulation and Abolition) Rules, 1975 - Amendment in Registers",
+  "file": "AMENDMENT IN REGISTERS.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-contract-labour-regulation-and-abolition-rules-1975-amendment-in-registers",
+  "status": "ok",
+  "pages": 4,
+  "structure": "none found: whole text kept in one block",
+  "sections": 0,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 4,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 4 pages read by OCR (scanned document)",
+   "11 misread words corrected from the vocabulary of the documents that have a text layer (e.g. gazeite -> gazette (1); govemment -> government (1); govemor -> governor (1); xxviu -> xxvii (1); marginai -> marginal (1); shatl -> shall (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Central Rules, 1980",
+  "file": "The Inter State Migrant Workmen-(RE&CS)Central-Rules-1980.pdf",
+  "kind": "Rules",
+  "slug": "the-inter-state-migrant-workmen-regulation-of-employment-and-conditions-of-service-central-rules-1980",
+  "status": "ok",
+  "pages": 102,
+  "structure": "sections found",
+  "sections": 55,
+  "chapters": 7,
+  "schedules": 48,
+  "subsections": 51,
+  "nodes": 161,
+  "letters_pct": 99.975,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 102,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 102 pages read by OCR (scanned document)",
+   "76 misread words corrected from the vocabulary of the documents that have a text layer (e.g. camed -> named (2); commencemcnt -> commencement (1); nsing -> using (1); govemment -> government (1); pecified -> specified (1); estgblishment -> establishment (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    5
+   ],
+   [
+    "store",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Bonded Labour System (Abolition) Act, 1976",
+  "file": "The-Bonded-Labour-System-Abolition-Act-1976.pdf",
+  "kind": "Act",
+  "slug": "the-bonded-labour-system-abolition-act-1976",
+  "status": "ok",
+  "pages": 11,
+  "structure": "sections found",
+  "sections": 27,
+  "chapters": 7,
+  "schedules": 0,
+  "subsections": 38,
+  "nodes": 72,
+  "letters_pct": 99.827,
+  "numbers_pct": 100.0,
+  "notes": 1,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 11,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    7
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Child Labour (Prohibition and Regulation) Act, 1986",
+  "file": "65005a6a8ca345.05636959.pdf",
+  "kind": "Act",
+  "slug": "the-child-labour-prohibition-and-regulation-act-1986",
+  "status": "ok",
+  "pages": 12,
+  "structure": "sections found",
+  "sections": 19,
+  "chapters": 4,
+  "schedules": 0,
+  "subsections": 17,
+  "nodes": 40,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 5,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 12,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986",
+  "file": "Child-Labour-Act-Book.pdf",
+  "kind": "Act",
+  "slug": "the-child-and-adolescent-labour-prohibition-and-regulation-act-1986",
+  "status": "ok",
+  "pages": 38,
+  "structure": "sections found",
+  "sections": 26,
+  "chapters": 2,
+  "schedules": 2,
+  "subsections": 102,
+  "nodes": 133,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 21,
+  "unmarked_notes": 15,
+  "without_text": 0,
+  "toc_expected": 57,
+  "tried_reading": true,
+  "page_sources": {
+   "layer": 38,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Apprentices Act, 1961",
+  "file": "The-Apprentices-Act-1961-1.pdf",
+  "kind": "Act",
+  "slug": "the-apprentices-act-1961",
+  "status": "ok",
+  "pages": 18,
+  "structure": "sections found",
+  "sections": 42,
+  "chapters": 3,
+  "schedules": 1,
+  "subsections": 77,
+  "nodes": 123,
+  "letters_pct": 99.961,
+  "numbers_pct": 100.0,
+  "notes": 98,
+  "unmarked_notes": 10,
+  "without_text": 0,
+  "toc_expected": 42,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 18,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    3
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Apprenticeship Rules, 1992",
+  "file": "apprenticeship-rules-1992-updated-2015-amendment2422.pdf",
+  "kind": "Rules",
+  "slug": "the-apprenticeship-rules-1992",
+  "status": "ok",
+  "pages": 131,
+  "structure": "sections found",
+  "sections": 50,
+  "chapters": 0,
+  "schedules": 10,
+  "subsections": 36,
+  "nodes": 97,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 15,
+  "unmarked_notes": 14,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 96,
+   "ocr": 35,
+   "skipped": 0
+  },
+  "page_notes": [
+   "35 pages with a garbled text layer read by OCR: [20, 21, 29, 33, 34, 40, 41, 45, 49, 50, 52, 57, 63, 64, 65, 66, 68, 69, 72, 73, 74, 76, 77, 78, 79, 80, 87, 89, 90, 96, 98, 104, 115, 117, 118]",
+   "11 misread words corrected from the vocabulary of the documents that have a text layer (e.g. trainin -> training (2); draughtsm -> draughts (2); maths -> baths (1); weldin -> welding (1); conditionin -> conditioning (1); itali -> italy (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    20,
+    85.6,
+    [
+     "code",
+     "relevant",
+     "essential",
+     "period",
+     "of",
+     "no",
+     "in",
+     "desirable"
+    ]
+   ],
+   [
+    21,
+    93.0,
+    [
+     "structural",
+     "1",
+     "year",
+     "7",
+     "attendant",
+     "8",
+     "body",
+     "builder"
+    ]
+   ],
+   [
+    24,
+    95.3,
+    [
+     "class",
+     "3",
+     "electrician",
+     "1",
+     "electronics",
+     "mechanic",
+     "under",
+     "with"
+    ]
+   ],
+   [
+    29,
+    89.3,
+    [
+     "dairy",
+     "845",
+     "passed",
+     "maintenance",
+     "air",
+     "1",
+     "82",
+     "machine"
+    ]
+   ],
+   [
+    33,
+    93.8,
+    [
+     "passed",
+     "moving",
+     "examination",
+     "machinery",
+     "under",
+     "14",
+     "3",
+     "diesel"
+    ]
+   ],
+   [
+    34,
+    90.7,
+    [
+     "60",
+     "three",
+     "wheeler",
+     "8",
+     "construction",
+     "843",
+     "40",
+     "machinery"
+    ]
+   ],
+   [
+    35,
+    94.9,
+    [
+     "draughtsman",
+     "030",
+     "2",
+     "mechanical",
+     "system",
+     "surveyor",
+     "mathematics",
+     "037"
+    ]
+   ],
+   [
+    36,
+    95.3,
+    [
+     "th",
+     "auxiliary",
+     "class",
+     "operator",
+     "examination",
+     "50",
+     "steam",
+     "attendant"
+    ]
+   ],
+   [
+    39,
+    93.7,
+    [
+     "food",
+     "1",
+     "general",
+     "10",
+     "of",
+     "production",
+     "vegetarian",
+     "education"
+    ]
+   ],
+   [
+    40,
+    87.8,
+    [
+     "passed",
+     "confectioner",
+     "class",
+     "10",
+     "years",
+     "th",
+     "cum",
+     "accommodation"
+    ]
+   ],
+   [
+    41,
+    90.2,
+    [
+     "passed",
+     "domestic",
+     "class",
+     "35",
+     "one",
+     "and",
+     "hospital",
+     "12"
+    ]
+   ],
+   [
+    44,
+    87.5,
+    [
+     "10",
+     "for",
+     "th",
+     "722",
+     "plant",
+     "under",
+     "2",
+     "chemical"
+    ]
+   ],
+   [
+    46,
+    85.6,
+    [
+     "maths",
+     "as",
+     "its",
+     "chemical",
+     "pass",
+     "passed",
+     "sc",
+     "1"
+    ]
+   ],
+   [
+    47,
+    91.0,
+    [
+     "tailoring",
+     "1",
+     "or",
+     "class",
+     "months",
+     "year",
+     "sewing",
+     "examination"
+    ]
+   ],
+   [
+    48,
+    97.0,
+    [
+     "class",
+     "776",
+     "60",
+     "examination",
+     "90",
+     "under"
+    ]
+   ],
+   [
+    49,
+    92.9,
+    [
+     "57",
+     "2",
+     "th",
+     "cum",
+     "mechanic",
+     "class",
+     "12",
+     "landscaper"
+    ]
+   ],
+   [
+    50,
+    95.8,
+    [
+     "00",
+     "2",
+     "8",
+     "maker",
+     "examination",
+     "for",
+     "under",
+     "machinery"
+    ]
+   ],
+   [
+    54,
+    96.5,
+    [
+     "of",
+     "7244",
+     "20",
+     "electronic",
+     "its",
+     "maintenance",
+     "equivalent",
+     "operator"
+    ]
+   ],
+   [
+    56,
+    90.5,
+    [
+     "55",
+     "under",
+     "2",
+     "8121",
+     "with",
+     "8122",
+     "50",
+     "physics"
+    ]
+   ],
+   [
+    57,
+    80.0,
+    [
+     "operator",
+     "coal",
+     "40",
+     "handling",
+     "equipment",
+     "11",
+     "8162",
+     "50"
+    ]
+   ],
+   [
+    63,
+    87.2,
+    [
+     "65",
+     "2",
+     "essential",
+     "publishing",
+     "passed",
+     "class",
+     "operator",
+     "xii"
+    ]
+   ],
+   [
+    64,
+    88.5,
+    [
+     "information",
+     "7243",
+     "10",
+     "technology",
+     "computer",
+     "4112",
+     "20",
+     "operator"
+    ]
+   ],
+   [
+    65,
+    96.1,
+    [
+     "mechanic",
+     "852",
+     "20",
+     "industrial",
+     "13",
+     "advanced",
+     "845",
+     "machine"
+    ]
+   ],
+   [
+    66,
+    93.8,
+    [
+     "operator",
+     "835",
+     "15",
+     "advanced",
+     "30",
+     "machine",
+     "10",
+     "consumer"
+    ]
+   ],
+   [
+    67,
+    78.6,
+    [
+     "th",
+     "precious",
+     "metal",
+     "including",
+     "class",
+     "worker",
+     "one",
+     "examination"
+    ]
+   ],
+   [
+    68,
+    74.7,
+    [
+     "20",
+     "6",
+     "passed",
+     "dresser",
+     "including",
+     "class",
+     "one",
+     "examination"
+    ]
+   ],
+   [
+    69,
+    65.6,
+    [
+     "including",
+     "class",
+     "one",
+     "examination",
+     "week",
+     "basic",
+     "under",
+     "2"
+    ]
+   ],
+   [
+    70,
+    83.7,
+    [
+     "trg",
+     "system",
+     "months",
+     "education",
+     "with",
+     "including",
+     "physics",
+     "chem"
+    ]
+   ],
+   [
+    71,
+    88.3,
+    [
+     "48",
+     "one",
+     "class",
+     "7423",
+     "two",
+     "examination",
+     "years",
+     "2"
+    ]
+   ],
+   [
+    72,
+    89.8,
+    [
+     "electrical",
+     "auto",
+     "education",
+     "its",
+     "electronics",
+     "conditioning",
+     "equivalent",
+     "in"
+    ]
+   ],
+   [
+    73,
+    90.2,
+    [
+     "chemical",
+     "3111",
+     "passed",
+     "laboratory",
+     "years",
+     "exam",
+     "assistant",
+     "of"
+    ]
+   ],
+   [
+    74,
+    94.0,
+    [
+     "13",
+     "quality",
+     "its",
+     "engineering",
+     "equivalent",
+     "14",
+     "cnc",
+     "machinin"
+    ]
+   ],
+   [
+    75,
+    96.9,
+    [
+     "its",
+     "equipments",
+     "lt",
+     "equivalent",
+     "substation",
+     "jointing",
+     "18",
+     "mechanic"
+    ]
+   ],
+   [
+    76,
+    92.9,
+    [
+     "in",
+     "domestic",
+     "commercial",
+     "equivalent",
+     "refrigeration",
+     "conditioning",
+     "23",
+     "plant"
+    ]
+   ],
+   [
+    77,
+    93.2,
+    [
+     "26",
+     "fashion",
+     "shirts",
+     "system",
+     "trousers",
+     "education",
+     "equivalent",
+     "28"
+    ]
+   ],
+   [
+    78,
+    95.6,
+    [
+     "process",
+     "education",
+     "uivalent",
+     "31",
+     "its",
+     "equivalent",
+     "32",
+     "blow"
+    ]
+   ],
+   [
+    79,
+    93.7,
+    [
+     "cookery",
+     "education",
+     "service",
+     "its",
+     "stewardshi",
+     "uivalent",
+     "37",
+     "computer"
+    ]
+   ],
+   [
+    80,
+    95.9,
+    [
+     "its",
+     "chemical",
+     "uivalent",
+     "41",
+     "utility",
+     "equivalent",
+     "boiler",
+     "turbine"
+    ]
+   ],
+   [
+    81,
+    93.6,
+    [
+     "equivalent",
+     "maintenance",
+     "plant",
+     "45",
+     "technician",
+     "its",
+     "and",
+     "scheme"
+    ]
+   ],
+   [
+    82,
+    94.0,
+    [
+     "equivalent",
+     "50",
+     "electrical",
+     "education",
+     "its",
+     "maintenance",
+     "51",
+     "plc"
+    ]
+   ],
+   [
+    86,
+    92.6,
+    [
+     "years",
+     "engineering",
+     "technician",
+     "vehicle",
+     "year",
+     "bakery",
+     "cookery",
+     "die"
+    ]
+   ],
+   [
+    87,
+    92.0,
+    [
+     "5",
+     "refrigeration",
+     "mechanic",
+     "21",
+     "heat",
+     "years",
+     "treater",
+     "diesel"
+    ]
+   ],
+   [
+    88,
+    95.1,
+    [
+     "test",
+     "sc",
+     "pass",
+     "grinder",
+     "conditioning",
+     "10",
+     "refrigeration",
+     "civil"
+    ]
+   ]
+  ],
+  "weak_page_count": 43
+ },
+ {
+  "name": "The Apprenticeship (Amendment) Rules, 2025",
+  "file": "Apprenticeship(Amendment)Rules 2025.pdf",
+  "kind": "Rules",
+  "slug": "the-apprenticeship-amendment-rules-2025",
+  "status": "ok",
+  "pages": 18,
+  "structure": "sections found",
+  "sections": 16,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 2,
+  "nodes": 19,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 9,
+   "ocr": 0,
+   "skipped": 9
+  },
+  "page_notes": [
+   "Hindi pages left out: 9 (1-9)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Dock Workers (Safety, Health and Welfare) Act, 1986",
+  "file": "Dock_Workers_1986.pdf",
+  "kind": "Act",
+  "slug": "the-dock-workers-safety-health-and-welfare-act-1986",
+  "status": "ok",
+  "pages": 9,
+  "structure": "sections found",
+  "sections": 25,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 40,
+  "nodes": 66,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 25,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 9,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Dock Workers (Safety, Health and Welfare) Rules, 1990",
+  "file": "DOCK WORKERS (SAFETY, HEALTH AND WELFARE) RULES, 1990.pdf",
+  "kind": "Rules",
+  "slug": "the-dock-workers-safety-health-and-welfare-rules-1990",
+  "status": "ok",
+  "pages": 47,
+  "structure": "sections found",
+  "sections": 115,
+  "chapters": 2,
+  "schedules": 0,
+  "subsections": 335,
+  "nodes": 453,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 47,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Dock Workers (Safety, Health and Welfare) Regulations, 1990",
+  "file": "Dock Workers (Safety, Health & Welfare) Regulations, 1990.pdf",
+  "kind": "Regulations",
+  "slug": "the-dock-workers-safety-health-and-welfare-regulations-1990",
+  "status": "ok",
+  "pages": 86,
+  "structure": "sections found",
+  "sections": 116,
+  "chapters": 6,
+  "schedules": 26,
+  "subsections": 362,
+  "nodes": 510,
+  "letters_pct": 99.995,
+  "numbers_pct": 100.0,
+  "notes": 3,
+  "unmarked_notes": 3,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 86,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "clause",
+    2
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Building and Other Construction Workers' Welfare Cess Act, 1996",
+  "file": "THE_BUILDING_AND_OTHER_CONSTRUCTION_WORKERS_WELFARE_CESS_ACT_1996.pdf",
+  "kind": "Act",
+  "slug": "the-building-and-other-construction-workers-welfare-cess-act-1996",
+  "status": "ok",
+  "pages": 5,
+  "structure": "sections found",
+  "sections": 15,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 26,
+  "nodes": 42,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 15,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 5,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Rules, 2006",
+  "file": "TAMIL NADU BUILDING AND OTHER CONSTRUCTION WORKERS REGULATION OF EMPLOYMENT AND CONDITIONS OF SERVICE RULES 2006.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-building-and-other-construction-workers-regulation-of-employment-and-conditions-of-service-rule",
+  "status": "ok",
+  "pages": 150,
+  "structure": "sections found",
+  "sections": 250,
+  "chapters": 25,
+  "schedules": 38,
+  "subsections": 138,
+  "nodes": 451,
+  "letters_pct": 99.986,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 135,
+   "ocr": 15,
+   "skipped": 0
+  },
+  "page_notes": [
+   "15 pages with a garbled text layer read by OCR: [114, 115, 116, 117, 121, 130, 135, 137, 138, 139, 140, 141, 142, 144, 149]",
+   "23 misread words corrected from the vocabulary of the documents that have a text layer (e.g. constructio -> construction (2); aerolein -> acrolein (1); dinitroteoluene -> dinitrotoluene (1); dipheny -> diphenyl (1); lamine -> amine (1); flucrine -> fluorine (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    5
+   ],
+   [
+    "cum",
+    1
+   ],
+   [
+    "ward",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+  "file": "66816677c6a42fc6a5af1ba4d3d4c757.pdf",
+  "kind": "Act",
+  "slug": "the-sexual-harassment-of-women-at-workplace-prevention-prohibition-and-redressal-act-2013",
+  "status": "ok",
+  "pages": 13,
+  "structure": "sections found",
+  "sections": 20,
+  "chapters": 6,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 27,
+  "letters_pct": 99.897,
+  "numbers_pct": 99.571,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 13,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    5
+   ],
+   [
+    "०",
+    1
+   ],
+   [
+    "chapteriv",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Factories (Welfare Officers) Rules, 1953",
+  "file": "tn-state-rules-tnstate-the-tamilnadu-factories-welfare-officers-rules-1953-10-03-1975-f5e032.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-factories-welfare-officers-rules-1953",
+  "status": "ok",
+  "pages": 12,
+  "structure": "sections found",
+  "sections": 17,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 7,
+  "nodes": 25,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 10,
+  "unmarked_notes": 6,
+  "without_text": 1,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 9,
+   "ocr": 3,
+   "skipped": 0
+  },
+  "page_notes": [
+   "3 pages with a garbled text layer read by OCR: [7, 8, 9]",
+   "6 misread words corrected from the vocabulary of the documents that have a text layer (e.g. kolkatta -> kolkata (2); phsychology -> psychology (1); honours -> honors (1); gradutate -> graduate (1); karanataka -> karnataka (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Fire Service Act, 1985",
+  "file": "The Tamil Nadu Fire Service Act 1985.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-fire-service-act-1985",
+  "status": "ok",
+  "pages": 12,
+  "structure": "sections found",
+  "sections": 10,
+  "chapters": 1,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 12,
+  "letters_pct": 99.972,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 1,
+   "ocr": 11,
+   "skipped": 0
+  },
+  "page_notes": [
+   "11 pages with a garbled text layer read by OCR: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]",
+   "68 misread words corrected from the vocabulary of the documents that have a text layer (e.g. offcers -> officers (2); firc -> fire (2); rised -> raised (2); republlc -> republic (1); tamilf -> tamil (1); lished -> listed (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Fire and Rescue Services Act, 2025",
+  "file": "The Tamil Nadu Fire and Rescue Services Act, 2025.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-fire-and-rescue-services-act-2025",
+  "status": "ok",
+  "pages": 27,
+  "structure": "sections found",
+  "sections": 68,
+  "chapters": 9,
+  "schedules": 0,
+  "subsections": 114,
+  "nodes": 191,
+  "letters_pct": 99.206,
+  "numbers_pct": 99.233,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 27,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    9
+   ],
+   [
+    "measures",
+    3
+   ],
+   [
+    "station",
+    2
+   ],
+   [
+    "fighting",
+    2
+   ],
+   [
+    "equipment",
+    2
+   ],
+   [
+    "powers",
+    2
+   ],
+   [
+    "operation",
+    2
+   ],
+   [
+    "objects",
+    2
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Public Health Act, 1939",
+  "file": "The Tamil Nadu Public Health Act, 1939.pdf",
+  "kind": "Act",
+  "slug": "the-tamil-nadu-public-health-act-1939",
+  "status": "ok",
+  "pages": 120,
+  "structure": "sections found",
+  "sections": 122,
+  "chapters": 4,
+  "schedules": 1,
+  "subsections": 48,
+  "nodes": 175,
+  "letters_pct": 98.935,
+  "numbers_pct": 99.331,
+  "notes": 2,
+  "unmarked_notes": 2,
+  "without_text": 1,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 76,
+   "ocr": 44,
+   "skipped": 0
+  },
+  "page_notes": [
+   "44 pages with a garbled text layer read by OCR: [2, 10, 12, 13, 16, 20, 22, 24, 26, 29, 33, 36, 38, 45, 55, 56, 58, 61, 64, 65, 66, 67, 68, 69, 70, 71, 72, 74, 75, 76, 78, 79, 81, 82, 85, 86, 88, 91, 93, 96] ...",
+   "215 misread words corrected from the vocabulary of the documents that have a text layer (e.g. realth -> health (2); tamit -> tamil (2); ublic -> public (2); tions -> lions (2); direc -> direct (2); preven -> prevent (2))"
+  ],
+  "top_missing": [
+   [
+    "nadu",
+    11
+   ],
+   [
+    "act",
+    8
+   ],
+   [
+    "and",
+    6
+   ],
+   [
+    "tamil",
+    5
+   ],
+   [
+    "of",
+    5
+   ],
+   [
+    "nadul",
+    5
+   ],
+   [
+    "public",
+    4
+   ],
+   [
+    "chapter",
+    4
+   ]
+  ],
+  "weak_pages": [
+   [
+    2,
+    93.1,
+    [
+     "section",
+     "short",
+     "3",
+     "chapter",
+     "board",
+     "4",
+     "constitution",
+     "5"
+    ]
+   ],
+   [
+    107,
+    89.5,
+    [
+     "726",
+     "public",
+     "ct",
+     "sub",
+     "fine",
+     "or",
+     "subject",
+     "may"
+    ]
+   ],
+   [
+    113,
+    93.3,
+    [
+     "clausc",
+     "imposed",
+     "3",
+     "utrthout",
+     "five",
+     "rupees",
+     "registration",
+     "fifty"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Electricity Act, 2003",
+  "file": "THE ELECTRICITY ACT, 2003.pdf",
+  "kind": "Act",
+  "slug": "the-electricity-act-2003",
+  "status": "ok",
+  "pages": 134,
+  "structure": "sections found",
+  "sections": 184,
+  "chapters": 18,
+  "schedules": 1,
+  "subsections": 372,
+  "nodes": 575,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 39,
+  "unmarked_notes": 8,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 134,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2010",
+  "file": "cea-regulation-elec-safety2010a.pdf",
+  "kind": "Regulations",
+  "slug": "the-central-electricity-authority-measures-relating-to-safety-and-electric-supply-regulations-2010",
+  "status": "ok",
+  "pages": 179,
+  "structure": "sections found",
+  "sections": 107,
+  "chapters": 2,
+  "schedules": 18,
+  "subsections": 129,
+  "nodes": 256,
+  "letters_pct": 99.996,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 179,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 179 pages read by OCR (scanned document)",
+   "327 misread words corrected from the vocabulary of the documents that have a text layer (e.g. lighming -> lighting (2); elecfricity -> electricity (2); relgulation -> regulation (2); extemal -> external (2); neighbourhood -> neighborhood (2); electicity -> electricity (2))"
+  ],
+  "top_missing": [
+   [
+    "plant",
+    2
+   ]
+  ],
+  "weak_pages": [
+   [
+    46,
+    91.8,
+    [
+     "94",
+     "medium",
+     "11",
+     "other",
+     "system",
+     "100",
+     "kv",
+     "200"
+    ]
+   ],
+   [
+    74,
+    96.0,
+    [
+     "iii",
+     "condenser",
+     "vacuum",
+     "ejectors",
+     "civpulating",
+     "pumps",
+     "iv",
+     "lubrication"
+    ]
+   ],
+   [
+    75,
+    95.5,
+    [
+     "feeders",
+     "screen",
+     "system",
+     "crushers",
+     "slag",
+     "1",
+     "handling",
+     "treatment"
+    ]
+   ],
+   [
+    78,
+    92.1,
+    [
+     "6",
+     "power",
+     "planning",
+     "xxvi",
+     "generation",
+     "12",
+     "cost",
+     "tariff"
+    ]
+   ],
+   [
+    80,
+    96.3,
+    [
+     "etc",
+     "performance",
+     "engines",
+     "basic",
+     "measurements",
+     "emissions",
+     "vi",
+     "auxiliaries"
+    ]
+   ],
+   [
+    82,
+    93.0,
+    [
+     "excitation",
+     "4",
+     "systems",
+     "alternator",
+     "ii",
+     "static",
+     "regulator",
+     "iii"
+    ]
+   ],
+   [
+    85,
+    94.8,
+    [
+     "unit",
+     "2",
+     "changeover",
+     "xiii",
+     "transformers",
+     "3",
+     "station",
+     "gear"
+    ]
+   ],
+   [
+    87,
+    95.5,
+    [
+     "2",
+     "burn",
+     "turbines",
+     "xxii",
+     "regulations",
+     "xxiii",
+     "power",
+     "6"
+    ]
+   ],
+   [
+    97,
+    95.3,
+    [
+     "actuators",
+     "2",
+     "operating",
+     "aspects",
+     "ix",
+     "instruments",
+     "4",
+     "theory"
+    ]
+   ],
+   [
+    103,
+    94.3,
+    [
+     "tracing",
+     "18",
+     "steam",
+     "condensate",
+     "ii",
+     "tools",
+     "6",
+     "fasteners"
+    ]
+   ],
+   [
+    112,
+    94.6,
+    [
+     "10",
+     "ventilation",
+     "ii",
+     "central",
+     "unit",
+     "iii",
+     "iv",
+     "lifts"
+    ]
+   ],
+   [
+    113,
+    95.4,
+    [
+     "control",
+     "4",
+     "training",
+     "3",
+     "inspection",
+     "15",
+     "of",
+     "use"
+    ]
+   ],
+   [
+    114,
+    92.4,
+    [
+     "maintenance",
+     "io",
+     "trickle",
+     "communication",
+     "8",
+     "systems",
+     "event",
+     "4"
+    ]
+   ],
+   [
+    119,
+    95.2,
+    [
+     "non",
+     "4",
+     "return",
+     "applications",
+     "iv",
+     "cutting",
+     "pipe",
+     "practice"
+    ]
+   ],
+   [
+    120,
+    90.8,
+    [
+     "oil",
+     "6",
+     "filtration",
+     "iv",
+     "circuit",
+     "3",
+     "breakers",
+     "la"
+    ]
+   ],
+   [
+    121,
+    93.0,
+    [
+     "gauges",
+     "vi",
+     "their",
+     "3",
+     "application",
+     "calibration",
+     "vii",
+     "resistance"
+    ]
+   ],
+   [
+    124,
+    95.6,
+    [
+     "4",
+     "codes",
+     "protection",
+     "xiii",
+     "room",
+     "io",
+     "necessity",
+     "board"
+    ]
+   ],
+   [
+    125,
+    91.4,
+    [
+     "equipment",
+     "4",
+     "indicating",
+     "analysers",
+     "xxiii",
+     "3",
+     "annunciation",
+     "xxv"
+    ]
+   ],
+   [
+    129,
+    96.4,
+    [
+     "voce",
+     "40",
+     "verbally",
+     "total"
+    ]
+   ],
+   [
+    153,
+    95.2,
+    [
+     "sealing",
+     "iv",
+     "computerised",
+     "measures",
+     "3",
+     "ii",
+     "detection",
+     "loads"
+    ]
+   ],
+   [
+    157,
+    95.8,
+    [
+     "regulation",
+     "is",
+     "0",
+     "12",
+     "overloading",
+     "give",
+     "not",
+     "13"
+    ]
+   ],
+   [
+    169,
+    95.9,
+    [
+     "operation",
+     "smooth",
+     "troublesome",
+     "with",
+     "fuse",
+     "amp",
+     "iii",
+     "blades"
+    ]
+   ],
+   [
+    171,
+    93.9,
+    [
+     "transformer",
+     "polarity",
+     "iii",
+     "bdv",
+     "oil",
+     "iv",
+     "ir",
+     "test"
+    ]
+   ]
+  ],
+  "weak_page_count": 23
+ },
+ {
+  "name": "The Motor Vehicles (Amendment) Act, 2019",
+  "file": "Motor Vehicles (Amendment) Act, 2019.pdf",
+  "kind": "Act",
+  "slug": "the-motor-vehicles-amendment-act-2019",
+  "status": "ok",
+  "pages": 45,
+  "structure": "sections found",
+  "sections": 84,
+  "chapters": 1,
+  "schedules": 1,
+  "subsections": 2,
+  "nodes": 88,
+  "letters_pct": 98.952,
+  "numbers_pct": 98.416,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 45,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "to",
+    12
+   ],
+   [
+    "the",
+    6
+   ],
+   [
+    "government",
+    6
+   ],
+   [
+    "of",
+    5
+   ],
+   [
+    "rules",
+    5
+   ],
+   [
+    "power",
+    5
+   ],
+   [
+    "by",
+    4
+   ],
+   [
+    "in",
+    4
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Legal Metrology (General) Rules, 2011",
+  "file": "Legal Metrology Genaral Rule 2011.pdf",
+  "kind": "Rules",
+  "slug": "the-legal-metrology-general-rules-2011",
+  "status": "ok",
+  "pages": 338,
+  "structure": "sections found",
+  "sections": 29,
+  "chapters": 2,
+  "schedules": 44,
+  "subsections": 71,
+  "nodes": 146,
+  "letters_pct": 99.979,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 338,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 655 pages read by OCR (scanned document)",
+   "Hindi version left out: pages 1-141 (the English version starts on page 142)",
+   "1333 misread words corrected from the vocabulary of the documents that have a text layer (e.g. designt -> design (2); necessari -> necessary (2); obtalned -> obtained (2); materiai -> material (2); centrat -> central (2); sampie -> sample (2))",
+   "pages 318-655 of the PDF"
+  ],
+  "top_missing": [
+   [
+    "automatic",
+    3
+   ],
+   [
+    "paragraph",
+    3
+   ],
+   [
+    "pre",
+    3
+   ],
+   [
+    "chapter",
+    2
+   ],
+   [
+    "setting",
+    2
+   ],
+   [
+    "invasive",
+    2
+   ],
+   [
+    "non",
+    1
+   ],
+   [
+    "unit",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    340,
+    94.7,
+    [
+     "hole",
+     "maker",
+     "shall",
+     "mark",
+     "the",
+     "pass",
+     "open",
+     "sunken"
+    ]
+   ],
+   [
+    364,
+    94.3,
+    [
+     "denomination",
+     "thereafter",
+     "mark",
+     "graduation",
+     "centimetres",
+     "legibly",
+     "international",
+     "centimetre"
+    ]
+   ],
+   [
+    516,
+    91.4,
+    [
+     "10",
+     "dis",
+     "ooo",
+     "15",
+     "continuous",
+     "with",
+     "qn",
+     "100"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Tamil Nadu Legal Metrology (Enforcement) Rules, 2011",
+  "file": "TAMIL NADU LEGAL METROLOGY (ENFORCEMENT) RULES 2011.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-legal-metrology-enforcement-rules-2011",
+  "status": "ok",
+  "pages": 39,
+  "structure": "sections found",
+  "sections": 26,
+  "chapters": 0,
+  "schedules": 19,
+  "subsections": 63,
+  "nodes": 109,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 39,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    24,
+    94.0,
+    [
+     "manufacturer",
+     "rs",
+     "year",
+     "ii",
+     "repairer",
+     "iii"
+    ]
+   ],
+   [
+    39,
+    95.6,
+    [
+     "3",
+     "offences",
+     "rs",
+     "standard",
+     "25",
+     "weight",
+     "numeration",
+     "27"
+    ]
+   ]
+  ],
+  "weak_page_count": 2
+ },
+ {
+  "name": "The Water (Prevention and Control of Pollution) Act, 1974",
+  "file": "the water prevention and control of pollution act 1974.pdf",
+  "kind": "Act",
+  "slug": "the-water-prevention-and-control-of-pollution-act-1974",
+  "status": "ok",
+  "pages": 30,
+  "structure": "sections found",
+  "sections": 68,
+  "chapters": 8,
+  "schedules": 0,
+  "subsections": 129,
+  "nodes": 205,
+  "letters_pct": 99.949,
+  "numbers_pct": 100.0,
+  "notes": 72,
+  "unmarked_notes": 8,
+  "without_text": 0,
+  "toc_expected": 68,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 30,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    8
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Air (Prevention and Control of Pollution) Act, 1981",
+  "file": "AirAct.pdf",
+  "kind": "Act",
+  "slug": "the-air-prevention-and-control-of-pollution-act-1981",
+  "status": "ok",
+  "pages": 103,
+  "structure": "sections found",
+  "sections": 57,
+  "chapters": 7,
+  "schedules": 25,
+  "subsections": 102,
+  "nodes": 191,
+  "letters_pct": 99.962,
+  "numbers_pct": 100.0,
+  "notes": 22,
+  "unmarked_notes": 8,
+  "without_text": 0,
+  "toc_expected": 57,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 97,
+   "ocr": 6,
+   "skipped": 0
+  },
+  "page_notes": [
+   "6 pages with a garbled text layer read by OCR: [49, 50, 52, 57, 58, 59]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. contigent -> contingent (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    7
+   ],
+   [
+    "manufacturing",
+    1
+   ],
+   [
+    "reclaiming",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Noise Pollution (Regulation and Control) Rules, 2000",
+  "file": "Noise Poolution (Control and Regulations) Rules 1999.pdf",
+  "kind": "Rules",
+  "slug": "the-noise-pollution-regulation-and-control-rules-2000",
+  "status": "ok",
+  "pages": 6,
+  "structure": "sections found",
+  "sections": 9,
+  "chapters": 0,
+  "schedules": 1,
+  "subsections": 12,
+  "nodes": 23,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 23,
+  "unmarked_notes": 13,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 6,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 6 pages read by OCR (scanned document)",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. inforce -> enforce (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Environmental Impact Assessment Notification, 2006",
+  "file": "EIA_Notification_2006.pdf",
+  "kind": "Notification",
+  "slug": "the-environmental-impact-assessment-notification-2006",
+  "status": "ok",
+  "pages": 72,
+  "structure": "sections found",
+  "sections": 9,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 10,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 18,
+   "skipped": 54
+  },
+  "page_notes": [
+   "all 72 pages read by OCR (scanned document)",
+   "Hindi version left out: pages 1-54 (the English version starts on page 55)",
+   "80 misread words corrected from the vocabulary of the documents that have a text layer (e.g. onstruction -> construction (2); nvironmental -> environmental (2); detai -> detail (2); environmentai -> environmental (2); hanges -> changes (1); ectors -> sectors (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    58,
+    84.4,
+    [
+     "3",
+     "of",
+     "ina",
+     "7",
+     "contaminaeoa",
+     "evad",
+     "from",
+     "utants"
+    ]
+   ],
+   [
+    67,
+    96.2,
+    [
+     "conclusion",
+     "overall",
+     "project",
+     "this",
+     "eia",
+     "explanation",
+     "been",
+     "report"
+    ]
+   ]
+  ],
+  "weak_page_count": 2
+ },
+ {
+  "name": "The Manufacture, Storage and Import of Hazardous Chemical (Amendment) Rules, 2000",
+  "file": "ind72611.pdf",
+  "kind": "Rules",
+  "slug": "the-manufacture-storage-and-import-of-hazardous-chemical-amendment-rules-2000",
+  "status": "ok",
+  "pages": 20,
+  "structure": "sections found",
+  "sections": 10,
+  "chapters": 1,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 12,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 20,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Manufacture, Storage and Import of Hazardous Chemical Rules, 1989",
+  "file": "MANUFACTURE, STORAGE AND IMPORT OF HAZARDOUS CHEMICAL RULES, 1989.pdf",
+  "kind": "Rules",
+  "slug": "the-manufacture-storage-and-import-of-hazardous-chemical-rules-1989",
+  "status": "ok",
+  "pages": 58,
+  "structure": "sections found",
+  "sections": 19,
+  "chapters": 0,
+  "schedules": 11,
+  "subsections": 44,
+  "nodes": 75,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 50,
+  "unmarked_notes": 26,
+  "without_text": 1,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 47,
+   "ocr": 11,
+   "skipped": 0
+  },
+  "page_notes": [
+   "11 pages with a garbled text layer read by OCR: [26, 29, 30, 31, 32, 33, 34, 35, 38, 39, 41]",
+   "6 misread words corrected from the vocabulary of the documents that have a text layer (e.g. backin -> backing (2); uantities -> quantities (1); sujphur -> sulphur (1); concenttation -> concentration (1); gyanyl -> guanyl (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    29,
+    94.3,
+    [
+     "cas",
+     "no",
+     "for",
+     "5",
+     "group",
+     "substances",
+     "aldicarb",
+     "oxide"
+    ]
+   ],
+   [
+    30,
+    96.8,
+    [
+     "cas",
+     "no",
+     "for",
+     "isoprophylthiomethyl",
+     "100",
+     "4",
+     "phosphorothiate",
+     "30"
+    ]
+   ],
+   [
+    31,
+    95.3,
+    [
+     "cas",
+     "no",
+     "for",
+     "it",
+     "sulphides",
+     "powers",
+     "69",
+     "5"
+    ]
+   ],
+   [
+    32,
+    82.5,
+    [
+     "cas",
+     "no",
+     "for",
+     "ih",
+     "100",
+     "8",
+     "triazole",
+     "98"
+    ]
+   ],
+   [
+    33,
+    77.3,
+    [
+     "cas",
+     "no",
+     "for",
+     "5",
+     "group",
+     "ethyne",
+     "2",
+     "126"
+    ]
+   ],
+   [
+    34,
+    79.1,
+    [
+     "cas",
+     "no",
+     "for",
+     "5",
+     "liquid",
+     "7",
+     "methyl",
+     "peroxide"
+    ]
+   ],
+   [
+    35,
+    87.1,
+    [
+     "5",
+     "169",
+     "trinitrophenol",
+     "50",
+     "1",
+     "170",
+     "trinitroresorcinol",
+     "172"
+    ]
+   ],
+   [
+    38,
+    96.5,
+    [
+     "under",
+     "environment",
+     "iii",
+     "production",
+     "1986",
+     "2",
+     "exports",
+     "import"
+    ]
+   ],
+   [
+    50,
+    96.2,
+    [
+     "pressure",
+     "odour",
+     "35",
+     "hg",
+     "vapour"
+    ]
+   ]
+  ],
+  "weak_page_count": 9
+ },
+ {
+  "name": "The Chemicals (Management and Safety) Rules, 2020",
+  "file": "Chemicals (Management and Safety ) Rules 2020.pdf",
+  "kind": "Rules",
+  "slug": "the-chemicals-management-and-safety-rules-2020",
+  "status": "ok",
+  "pages": 98,
+  "structure": "sections found",
+  "sections": 36,
+  "chapters": 2,
+  "schedules": 20,
+  "subsections": 26,
+  "nodes": 85,
+  "letters_pct": 99.989,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 98,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 98 pages read by OCR (scanned document)",
+   "37 misread words corrected from the vocabulary of the documents that have a text layer (e.g. lndustrial -> industrial (2); triethyl -> trimethyl (2); ethylenebis -> methylenebis (2); aiiy -> any (2); fluorobutyrie -> fluorobutyric (2); confidenti -> confident (2))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    2
+   ]
+  ],
+  "weak_pages": [
+   [
+    25,
+    94.0,
+    [
+     "9",
+     "potassium",
+     "carcinogenic",
+     "io",
+     "ammonium",
+     "dichromate",
+     "7789",
+     "branched"
+    ]
+   ],
+   [
+    26,
+    91.1,
+    [
+     "2",
+     "71868",
+     "5",
+     "morpholinopropan",
+     "one",
+     "29",
+     "4",
+     "119313"
+    ]
+   ],
+   [
+    27,
+    89.6,
+    [
+     "101",
+     "13560",
+     "9",
+     "octadeca",
+     "dione",
+     "61",
+     "compound",
+     "70225"
+    ]
+   ],
+   [
+    28,
+    91.2,
+    [
+     "oxa",
+     "15571",
+     "dote",
+     "87",
+     "uv",
+     "3846",
+     "7",
+     "320"
+    ]
+   ],
+   [
+    31,
+    86.1,
+    [
+     "2",
+     "2315",
+     "9",
+     "yl",
+     "ethanol",
+     "185",
+     "3",
+     "143860"
+    ]
+   ],
+   [
+    32,
+    95.5,
+    [
+     "dimethyl",
+     "110",
+     "4",
+     "ether",
+     "egdme",
+     "205",
+     "with",
+     "25214"
+    ]
+   ],
+   [
+    36,
+    87.0,
+    [
+     "5",
+     "62337",
+     "2",
+     "dihydroxynaphthalene",
+     "disulphonate",
+     "356",
+     "methylbenzenediazonium",
+     "63217"
+    ]
+   ],
+   [
+    41,
+    95.1,
+    [
+     "2",
+     "18974",
+     "dicyanoaurate",
+     "535",
+     "3",
+     "49784",
+     "1",
+     "cadmate"
+    ]
+   ],
+   [
+    42,
+    92.2,
+    [
+     "zinc",
+     "68332",
+     "0",
+     "sulfide",
+     "doped",
+     "571",
+     "butylbenzoate",
+     "68478"
+    ]
+   ],
+   [
+    43,
+    94.7,
+    [
+     "2",
+     "slimes",
+     "potassium",
+     "69190",
+     "4",
+     "hydroxyethyl",
+     "596",
+     "with"
+    ]
+   ],
+   [
+    44,
+    90.2,
+    [
+     "cadmium",
+     "92257",
+     "9",
+     "thallium",
+     "ppt",
+     "624",
+     "branched",
+     "92797"
+    ]
+   ],
+   [
+    45,
+    90.1,
+    [
+     "with",
+     "101357",
+     "00",
+     "cadmium",
+     "doped",
+     "654",
+     "sulfide",
+     "1"
+    ]
+   ],
+   [
+    46,
+    94.7,
+    [
+     "phenols",
+     "65996",
+     "2",
+     "distillates",
+     "residues",
+     "122384",
+     "78",
+     "coal"
+    ]
+   ],
+   [
+    47,
+    90.2,
+    [
+     "714",
+     "127087",
+     "87",
+     "4",
+     "ethoxylated",
+     "715",
+     "2",
+     "13673"
+    ]
+   ],
+   [
+    48,
+    93.8,
+    [
+     "750",
+     "propyl",
+     "4",
+     "final"
+    ]
+   ],
+   [
+    72,
+    94.7,
+    [
+     "atmospheric",
+     "60",
+     "600",
+     "pressurized",
+     "1000",
+     "50",
+     "300",
+     "paragraph"
+    ]
+   ],
+   [
+    75,
+    93.6,
+    [
+     "confidential",
+     "chemicals",
+     "no",
+     "nu",
+     "ethylsulphinylmethyl",
+     "100",
+     "8",
+     "phosphorothiate"
+    ]
+   ],
+   [
+    76,
+    96.7,
+    [
+     "confidential",
+     "chemicals",
+     "no",
+     "number",
+     "salts",
+     "47",
+     "juglone",
+     "100"
+    ]
+   ],
+   [
+    77,
+    93.1,
+    [
+     "confident",
+     "chemicals",
+     "no",
+     "number",
+     "kg",
+     "5836",
+     "7",
+     "triazenthiocarboxam"
+    ]
+   ],
+   [
+    78,
+    88.2,
+    [
+     "confidential",
+     "chemicals",
+     "no",
+     "number",
+     "2500",
+     "6484",
+     "2",
+     "ammonium"
+    ]
+   ],
+   [
+    80,
+    96.0,
+    [
+     "confidential",
+     "chemicals",
+     "no",
+     "number",
+     "lead",
+     "50",
+     "0",
+     "trinitroresorcinoxide"
+    ]
+   ],
+   [
+    87,
+    85.6,
+    [
+     "hazards",
+     "the",
+     "their",
+     "occurrence",
+     "frequency",
+     "assessment",
+     "known",
+     "accident"
+    ]
+   ],
+   [
+    88,
+    87.5,
+    [
+     "implementation",
+     "of",
+     "procedure",
+     "list",
+     "probability",
+     "hazardous",
+     "exposure",
+     "and"
+    ]
+   ],
+   [
+    92,
+    86.3,
+    [
+     "2",
+     "organizations",
+     "liaison",
+     "arrangements",
+     "them",
+     "3",
+     "information",
+     "likely"
+    ]
+   ]
+  ],
+  "weak_page_count": 24
+ },
+ {
+  "name": "The Chemical Accidents (Emergency Planning, Preparedness and Response) Rules, 1996",
+  "file": "ca(eppr)rules_1996_67ed75c566c31.pdf",
+  "kind": "Rules",
+  "slug": "the-chemical-accidents-emergency-planning-preparedness-and-response-rules-1996",
+  "status": "ok",
+  "pages": 44,
+  "structure": "sections found",
+  "sections": 13,
+  "chapters": 2,
+  "schedules": 7,
+  "subsections": 26,
+  "nodes": 49,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 1,
+  "unmarked_notes": 1,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 36,
+   "ocr": 8,
+   "skipped": 0
+  },
+  "page_notes": [
+   "8 pages with a garbled text layer read by OCR: [27, 29, 30, 31, 32, 33, 34, 35]",
+   "10 misread words corrected from the vocabulary of the documents that have a text layer (e.g. troxide -> trioxide (1); phospho -> phosphor (1); dioone -> dione (1); carbonul -> carbonyl (1); phoshamidon -> phosphamidon (1); pyrazoxom -> pyrazoxon (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Tamil Nadu Control of Industrial Major Accident Hazards Rules, 1994",
+  "file": "tn-state-rules-tnstate-the-tamil-nadu-control-of-industrial-major-accident-hazards-rules-1994-21-11-1995-32a9b2.pdf",
+  "kind": "Rules",
+  "slug": "the-tamil-nadu-control-of-industrial-major-accident-hazards-rules-1994",
+  "status": "ok",
+  "pages": 60,
+  "structure": "sections found",
+  "sections": 19,
+  "chapters": 0,
+  "schedules": 7,
+  "subsections": 18,
+  "nodes": 45,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 48,
+  "unmarked_notes": 13,
+  "without_text": 0,
+  "toc_expected": 19,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 55,
+   "ocr": 5,
+   "skipped": 0
+  },
+  "page_notes": [
+   "5 pages with a garbled text layer read by OCR: [35, 40, 41, 45, 51]",
+   "2 misread words corrected from the vocabulary of the documents that have a text layer (e.g. liquiefied -> liquefied (1); corresive -> corrosive (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    34,
+    96.5,
+    [
+     "200",
+     "2000",
+     "25",
+     "20",
+     "500",
+     "15",
+     "100",
+     "chloride"
+    ]
+   ],
+   [
+    38,
+    96.3,
+    [
+     "kg",
+     "494",
+     "86",
+     "6",
+     "542",
+     "786",
+     "9"
+    ]
+   ],
+   [
+    39,
+    95.5,
+    [
+     "dimefox",
+     "100",
+     "4",
+     "32",
+     "chloride",
+     "1",
+     "7",
+     "33"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Solid Waste Management Rules, 2016",
+  "file": "The Solid Waste Management Rules 2015.pdf",
+  "kind": "Rules",
+  "slug": "the-solid-waste-management-rules-2016",
+  "status": "ok",
+  "pages": 91,
+  "structure": "sections found",
+  "sections": 25,
+  "chapters": 0,
+  "schedules": 5,
+  "subsections": 40,
+  "nodes": 71,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 25,
+   "ocr": 2,
+   "skipped": 64
+  },
+  "page_notes": [
+   "Hindi pages left out: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91]",
+   "2 pages with a garbled text layer read by OCR: [63, 73]",
+   "6 misread words corrected from the vocabulary of the documents that have a text layer (e.g. demolitio -> demolition (1); ttach -> attach (1); onsent -> consent (1); greement -> agreement (1); uantity -> quantity (1); reatment -> treatment (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    63,
+    96.6,
+    [
+     "years",
+     "covered",
+     "demolition",
+     "2",
+     "wastes",
+     "7",
+     "more",
+     "population"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Solid Waste Management Rules, 2026",
+  "file": "Solid Waste Management Rules 2026.pdf",
+  "kind": "Rules",
+  "slug": "the-solid-waste-management-rules-2026",
+  "status": "ok",
+  "pages": 144,
+  "structure": "sections found",
+  "sections": 41,
+  "chapters": 5,
+  "schedules": 10,
+  "subsections": 177,
+  "nodes": 233,
+  "letters_pct": 99.986,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 72,
+   "ocr": 13,
+   "skipped": 59
+  },
+  "page_notes": [
+   "Hindi pages left out: 59 (1-59)",
+   "13 pages with a garbled text layer read by OCR: [119, 120, 127, 128, 129, 131, 134, 135, 136, 137, 138, 139, 141]",
+   "15 misread words corrected from the vocabulary of the documents that have a text layer (e.g. stora -> store (2); occasionall -> occasionally (2); liftin -> lifting (2); rocessed -> processed (2); ractices -> practices (2); eration -> ration (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    4
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Hazardous and Other Wastes (Management and Transboundary Movement) Rules, 2016",
+  "file": "HWM Rules (2).pdf",
+  "kind": "Rules",
+  "slug": "the-hazardous-and-other-wastes-management-and-transboundary-movement-rules-2016",
+  "status": "ok",
+  "pages": 68,
+  "structure": "sections found",
+  "sections": 24,
+  "chapters": 6,
+  "schedules": 25,
+  "subsections": 83,
+  "nodes": 138,
+  "letters_pct": 99.938,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 43,
+   "ocr": 25,
+   "skipped": 0
+  },
+  "page_notes": [
+   "25 pages with a garbled text layer read by OCR: [20, 21, 22, 26, 28, 29, 30, 31, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 60, 61, 63, 64]",
+   "52 misread words corrected from the vocabulary of the documents that have a text layer (e.g. followin -> following (2); processin -> processing (2); includin -> including (2); refinin -> refining (2); smeltin -> smelting (2); anides -> amides (2))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ],
+   [
+    "mercury",
+    2
+   ],
+   [
+    "switches",
+    2
+   ],
+   [
+    "legally",
+    1
+   ],
+   [
+    "enforceable",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    46,
+    96.7,
+    [
+     "and",
+     "document",
+     "to",
+     "repair",
+     "proof",
+     "testing",
+     "research",
+     "project"
+    ]
+   ],
+   [
+    68,
+    96.2,
+    [
+     "authority",
+     "certified",
+     "being",
+     "the",
+     "attached",
+     "made",
+     "3"
+    ]
+   ]
+  ],
+  "weak_page_count": 2
+ },
+ {
+  "name": "The Construction and Demolition Waste Management Rules, 2016",
+  "file": "Construction and Demolition Waste Management Rules, 2016.pdf",
+  "kind": "Rules",
+  "slug": "the-construction-and-demolition-waste-management-rules-2016",
+  "status": "ok",
+  "pages": 29,
+  "structure": "sections found",
+  "sections": 25,
+  "chapters": 7,
+  "schedules": 4,
+  "subsections": 102,
+  "nodes": 139,
+  "letters_pct": 99.947,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 16,
+   "ocr": 13,
+   "skipped": 0
+  },
+  "page_notes": [
+   "13 pages with a garbled text layer read by OCR: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]",
+   "10 misread words corrected from the vocabulary of the documents that have a text layer (e.g. uction -> action (2); managernent -> management (1); itory -> story (1); epartment -> department (1); havino -> having (1); minimised -> minimise (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ]
+  ],
+  "weak_pages": [
+   [
+    7,
+    96.4,
+    [
+     "collection",
+     "only",
+     "material",
+     "system",
+     "landfill",
+     "stone",
+     "having",
+     "gas"
+    ]
+   ],
+   [
+    8,
+    89.8,
+    [
+     "management",
+     "255",
+     "parameters",
+     "population",
+     "of",
+     "million",
+     "0",
+     "than"
+    ]
+   ]
+  ],
+  "weak_page_count": 2
+ },
+ {
+  "name": "The Construction and Demolition Waste Management Rules, 2025",
+  "file": "cd-waste-rules-2025.pdf",
+  "kind": "Rules",
+  "slug": "the-construction-and-demolition-waste-management-rules-2025",
+  "status": "ok",
+  "pages": 34,
+  "structure": "sections found",
+  "sections": 25,
+  "chapters": 7,
+  "schedules": 4,
+  "subsections": 106,
+  "nodes": 142,
+  "letters_pct": 99.915,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 27,
+   "ocr": 0,
+   "skipped": 7
+  },
+  "page_notes": [
+   "Hindi pages left out: 7 (1-7)"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Plastic Waste Management Rules, 2016 (as amended in 2018)",
+  "file": "plastic-waste-rules-2016-amended-2018.pdf",
+  "kind": "Rules",
+  "slug": "the-plastic-waste-management-rules-2016-as-amended-in-2018",
+  "status": "ok",
+  "pages": 20,
+  "structure": "sections found",
+  "sections": 17,
+  "chapters": 0,
+  "schedules": 7,
+  "subsections": 22,
+  "nodes": 47,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 1,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 14,
+   "ocr": 6,
+   "skipped": 0
+  },
+  "page_notes": [
+   "6 pages with a garbled text layer read by OCR: [13, 14, 15, 16, 19, 20]",
+   "28 misread words corrected from the vocabulary of the documents that have a text layer (e.g. roducts -> products (2); ction -> action (2); outpu -> output (1); anufacturing -> manufacturing (1); rocess -> process (1); roduct -> product (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Bio-Medical Waste Management Rules, 2016",
+  "file": "biomedical-waste-rules-2016.pdf",
+  "kind": "Rules",
+  "slug": "the-bio-medical-waste-management-rules-2016",
+  "status": "ok",
+  "pages": 37,
+  "structure": "sections found",
+  "sections": 18,
+  "chapters": 0,
+  "schedules": 9,
+  "subsections": 54,
+  "nodes": 82,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 31,
+   "ocr": 6,
+   "skipped": 0
+  },
+  "page_notes": [
+   "6 pages with a garbled text layer read by OCR: [13, 14, 23, 31, 34, 35]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. treatedo -> treated (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    13,
+    95.1,
+    [
+     "etc",
+     "chemical",
+     "chemicals",
+     "used",
+     "or",
+     "production",
+     "disinfectants",
+     "system"
+    ]
+   ],
+   [
+    14,
+    93.8,
+    [
+     "safe",
+     "biotechnology",
+     "or",
+     "other",
+     "contamers",
+     "laboratory",
+     "cultures",
+     "stocks"
+    ]
+   ],
+   [
+    34,
+    96.7,
+    [
+     "per",
+     "yellow",
+     "category",
+     "annum",
+     "basis",
+     "red",
+     "storage",
+     "size"
+    ]
+   ],
+   [
+    35,
+    95.2,
+    [
+     "facilities",
+     "iii",
+     "of",
+     "acit",
+     "treated",
+     "unit",
+     "kg",
+     "disposed"
+    ]
+   ]
+  ],
+  "weak_page_count": 4
+ },
+ {
+  "name": "The E-Waste (Management) Rules, 2022",
+  "file": "e-waste-rules-2022.pdf",
+  "kind": "Rules",
+  "slug": "the-e-waste-management-rules-2022",
+  "status": "ok",
+  "pages": 38,
+  "structure": "sections found",
+  "sections": 25,
+  "chapters": 8,
+  "schedules": 6,
+  "subsections": 70,
+  "nodes": 109,
+  "letters_pct": 99.935,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 24,
+   "ocr": 7,
+   "skipped": 7
+  },
+  "page_notes": [
+   "Hindi pages left out: 7 (1-7)",
+   "7 pages with a garbled text layer read by OCR: [31, 32, 33, 34, 35, 37, 38]",
+   "2 misread words corrected from the vocabulary of the documents that have a text layer (e.g. aglass -> glass (1); volce -> voice (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    5
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Battery Waste Management Rules, 2022",
+  "file": "battery-waste-rules-2022.pdf",
+  "kind": "Rules",
+  "slug": "the-battery-waste-management-rules-2022",
+  "status": "ok",
+  "pages": 51,
+  "structure": "sections found",
+  "sections": 15,
+  "chapters": 0,
+  "schedules": 9,
+  "subsections": 97,
+  "nodes": 122,
+  "letters_pct": 99.988,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 26,
+   "ocr": 10,
+   "skipped": 15
+  },
+  "page_notes": [
+   "Hindi pages left out: 15 (1-15)",
+   "10 pages with a garbled text layer read by OCR: [38, 40, 41, 42, 43, 44, 45, 46, 48, 50]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. liance -> lance (1))"
+  ],
+  "top_missing": [
+   [
+    "sub",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The End-of-Life Vehicles (Management) Rules, 2025",
+  "file": "end-of-life-vehicles-rules-2025.pdf",
+  "kind": "Rules",
+  "slug": "the-end-of-life-vehicles-management-rules-2025",
+  "status": "ok",
+  "pages": 37,
+  "structure": "sections found",
+  "sections": 17,
+  "chapters": 0,
+  "schedules": 9,
+  "subsections": 89,
+  "nodes": 116,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 31,
+   "ocr": 1,
+   "skipped": 5
+  },
+  "page_notes": [
+   "Hindi pages left out: 5 (1-5)",
+   "1 pages with a garbled text layer read by OCR: [36]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. licable -> liable (1))"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Environment Protection (Management of Waste Tyre) Rules, 2022 (Waste Tyre EPR)",
+  "file": "waste-tyre-epr-rules-2022.pdf",
+  "kind": "Rules",
+  "slug": "the-environment-protection-management-of-waste-tyre-rules-2022-waste-tyre-epr",
+  "status": "ok",
+  "pages": 16,
+  "structure": "sections found",
+  "sections": 13,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 41,
+  "nodes": 55,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 11,
+   "ocr": 0,
+   "skipped": 5
+  },
+  "page_notes": [
+   "Hindi pages left out: 5 (1-5)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Environment Protection (Used Oil Management) Rules, 2023 (Used Oil EPR)",
+  "file": "used-oil-epr-rules-2023.pdf",
+  "kind": "Rules",
+  "slug": "the-environment-protection-used-oil-management-rules-2023-used-oil-epr",
+  "status": "ok",
+  "pages": 19,
+  "structure": "sections found",
+  "sections": 19,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 38,
+  "nodes": 58,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 8,
+   "ocr": 0,
+   "skipped": 11
+  },
+  "page_notes": [
+   "Hindi pages left out: 11 (1-11)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Explosives Rules, 2008",
+  "file": "ExplosiveRules2008.pdf",
+  "kind": "Rules",
+  "slug": "the-explosives-rules-2008",
+  "status": "ok",
+  "pages": 163,
+  "structure": "sections found",
+  "sections": 140,
+  "chapters": 10,
+  "schedules": 0,
+  "subsections": 452,
+  "nodes": 602,
+  "letters_pct": 99.988,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 162,
+   "ocr": 1,
+   "skipped": 0
+  },
+  "page_notes": [
+   "1 pages with a garbled text layer read by OCR: [154]",
+   "3 misread words corrected from the vocabulary of the documents that have a text layer (e.g. woooen -> wooden (1); lineing -> lining (1); uning -> using (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    10
+   ]
+  ],
+  "weak_pages": [
+   [
+    45,
+    96.3,
+    [
+     "package",
+     "outer",
+     "mmes",
+     "es",
+     "being",
+     "4",
+     "5",
+     "inner"
+    ]
+   ],
+   [
+    49,
+    95.4,
+    [
+     "bo",
+     "balance",
+     "ii",
+     "bath",
+     "water",
+     "iii",
+     "heating",
+     "iv"
+    ]
+   ],
+   [
+    61,
+    96.5,
+    [
+     "8",
+     "chief",
+     "controller",
+     "le",
+     "special",
+     "10",
+     "11",
+     "2"
+    ]
+   ],
+   [
+    122,
+    96.6,
+    [
+     "time",
+     "40",
+     "100",
+     "20",
+     "50",
+     "500",
+     "2000",
+     "any"
+    ]
+   ],
+   [
+    125,
+    95.1,
+    [
+     "explosives",
+     "divisi",
+     "1",
+     "test",
+     "packages",
+     "6",
+     "if",
+     "number"
+    ]
+   ],
+   [
+    127,
+    94.6,
+    [
+     "name",
+     "11",
+     "returned",
+     "signature",
+     "firer",
+     "15",
+     "nu",
+     "1"
+    ]
+   ],
+   [
+    128,
+    93.1,
+    [
+     "of",
+     "state",
+     "no",
+     "road",
+     "van",
+     "9",
+     "number",
+     "whom"
+    ]
+   ],
+   [
+    130,
+    95.8,
+    [
+     "central",
+     "grante",
+     "government",
+     "da",
+     "and",
+     "licence",
+     "kind",
+     "date"
+    ]
+   ],
+   [
+    131,
+    93.4,
+    [
+     "which",
+     "imported",
+     "date",
+     "signature",
+     "imp",
+     "authorised",
+     "case",
+     "name"
+    ]
+   ],
+   [
+    159,
+    66.3,
+    [
+     "50",
+     "10",
+     "100",
+     "150",
+     "200",
+     "300",
+     "400",
+     "500"
+    ]
+   ],
+   [
+    160,
+    88.0,
+    [
+     "kilogrammes",
+     "table",
+     "50",
+     "or",
+     "proces",
+     "100",
+     "2",
+     "200"
+    ]
+   ],
+   [
+    161,
+    80.1,
+    [
+     "2",
+     "45000",
+     "30",
+     "50000",
+     "60000",
+     "70000",
+     "80000",
+     "90000"
+    ]
+   ],
+   [
+    162,
+    91.4,
+    [
+     "man",
+     "to",
+     "dwelling",
+     "limit",
+     "drying",
+     "fireworks",
+     "of",
+     "match"
+    ]
+   ]
+  ],
+  "weak_page_count": 13
+ },
+ {
+  "name": "The Petroleum Rules, 2001",
+  "file": "The Petroleum Rules 2001.pdf",
+  "kind": "Rules",
+  "slug": "the-petroleum-rules-2001",
+  "status": "ok",
+  "pages": 101,
+  "structure": "sections found",
+  "sections": 201,
+  "chapters": 11,
+  "schedules": 25,
+  "subsections": 315,
+  "nodes": 552,
+  "letters_pct": 99.987,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 100,
+   "ocr": 1,
+   "skipped": 0
+  },
+  "page_notes": [
+   "1 pages with a garbled text layer read by OCR: [14]",
+   "14 misread words corrected from the vocabulary of the documents that have a text layer (e.g. authoritv -> authority (2); agencv -> agency (1); breakihg -> breaking (1); ities -> cities (1); etroleum -> petroleum (1); breakino -> breaking (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Petroleum Act, 1934",
+  "file": "the Petroleum Act 1934.pdf",
+  "kind": "Act",
+  "slug": "the-petroleum-act-1934",
+  "status": "ok",
+  "pages": 63,
+  "structure": "sections found",
+  "sections": 32,
+  "chapters": 4,
+  "schedules": 25,
+  "subsections": 42,
+  "nodes": 104,
+  "letters_pct": 99.985,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 63,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    2
+   ],
+   [
+    "gas",
+    1
+   ],
+   [
+    "free",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Petroleum (Amendment) Rules, 2019",
+  "file": "4_GSR 384(E)-29.05.2019.pdf",
+  "kind": "Rules",
+  "slug": "the-petroleum-amendment-rules-2019",
+  "status": "ok",
+  "pages": 7,
+  "structure": "none found: whole text kept in one block",
+  "sections": 2,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 4,
+   "ocr": 0,
+   "skipped": 3
+  },
+  "page_notes": [
+   "Hindi pages left out: 3 (1-3)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Gas Cylinders Rules, 2016",
+  "file": "the Gas Cylinders Rules 2016.pdf",
+  "kind": "Rules",
+  "slug": "the-gas-cylinders-rules-2016",
+  "status": "ok",
+  "pages": 106,
+  "structure": "sections found",
+  "sections": 73,
+  "chapters": 9,
+  "schedules": 13,
+  "subsections": 170,
+  "nodes": 265,
+  "letters_pct": 99.947,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 45,
+   "ocr": 2,
+   "skipped": 59
+  },
+  "page_notes": [
+   "Hindi pages left out: 59 (1-59)",
+   "2 pages with a garbled text layer read by OCR: [91, 92]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. pproval -> approval (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    8
+   ],
+   [
+    "non",
+    2
+   ],
+   [
+    "low",
+    1
+   ],
+   [
+    "inspected",
+    1
+   ],
+   [
+    "austria",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Gas Cylinders (Third Amendment) Rules, 2018",
+  "file": "Gas_Cylinders_Third_Amendment_Rules_2018.pdf",
+  "kind": "Rules",
+  "slug": "the-gas-cylinders-third-amendment-rules-2018",
+  "status": "ok",
+  "pages": 3,
+  "structure": "none found: whole text kept in one block",
+  "sections": 2,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 2,
+   "ocr": 0,
+   "skipped": 1
+  },
+  "page_notes": [
+   "Hindi pages left out: 1 (1-1)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Gas Cylinders (Amendment) Rules, 2024 (draft)",
+  "file": "Gazette Notification GCR 2024 Draft Hydrogen.pdf",
+  "kind": "Rules",
+  "slug": "the-gas-cylinders-amendment-rules-2024-draft",
+  "status": "ok",
+  "pages": 39,
+  "structure": "sections found",
+  "sections": 49,
+  "chapters": 0,
+  "schedules": 1,
+  "subsections": 2,
+  "nodes": 53,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 1,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 20,
+   "ocr": 4,
+   "skipped": 15
+  },
+  "page_notes": [
+   "Hindi pages left out: 15 (1-15)",
+   "4 pages with a garbled text layer read by OCR: [34, 35, 36, 37]"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Gas Cylinders (Amendment) Rules, 2026 (draft)",
+  "file": "Draft GCR Third Amendment 2026.pdf",
+  "kind": "Rules",
+  "slug": "the-gas-cylinders-amendment-rules-2026-draft",
+  "status": "ok",
+  "pages": 7,
+  "structure": "none found: whole text kept in one block",
+  "sections": 2,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 3,
+   "ocr": 0,
+   "skipped": 4
+  },
+  "page_notes": [
+   "Hindi pages left out: 4 (1-4)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Gas Cylinders (Third Amendment) Rules, 2026",
+  "file": "0ff99366dd6f004557b1915d60c02c53.pdf",
+  "kind": "Rules",
+  "slug": "the-gas-cylinders-third-amendment-rules-2026",
+  "status": "ok",
+  "pages": 9,
+  "structure": "sections found",
+  "sections": 3,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 2,
+  "nodes": 6,
+  "letters_pct": 99.887,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 6,
+   "ocr": 0,
+   "skipped": 3
+  },
+  "page_notes": [
+   "Hindi pages left out: 3 (1-3)"
+  ],
+  "top_missing": [
+   [
+    "sub",
+    1
+   ],
+   [
+    "section",
+    1
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Ammonium Nitrate Rules, 2012",
+  "file": "Ammonium_Nitrate_Rules_2012_English_Version.pdf",
+  "kind": "Rules",
+  "slug": "the-ammonium-nitrate-rules-2012",
+  "status": "ok",
+  "pages": 91,
+  "structure": "sections found",
+  "sections": 35,
+  "chapters": 1,
+  "schedules": 24,
+  "subsections": 17,
+  "nodes": 78,
+  "letters_pct": 99.99,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 91,
+   "skipped": 0
+  },
+  "page_notes": [
+   "all 91 pages read by OCR (scanned document)",
+   "85 misread words corrected from the vocabulary of the documents that have a text layer (e.g. arnmonium -> ammonium (2); exiraordinary -> extraordinary (2); afety -> safety (2); ammoniun -> ammonium (2); quantit -> quantity (2); numbe -> number (2))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    1
+   ],
+   [
+    "our",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    39,
+    91.8,
+    [
+     "possess",
+     "chief",
+     "authorised",
+     "convert",
+     "versa",
+     "by",
+     "store",
+     "2"
+    ]
+   ],
+   [
+    40,
+    94.5,
+    [
+     "3",
+     "129",
+     "ammonium",
+     "4",
+     "or",
+     "nitrate",
+     "by",
+     "officer"
+    ]
+   ],
+   [
+    89,
+    96.6,
+    [
+     "bags",
+     "distinguishing",
+     "marks",
+     "on"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Calcium Carbide Rules, 1987",
+  "file": "calcium_carbide_rules_1987.pdf",
+  "kind": "Rules",
+  "slug": "the-calcium-carbide-rules-1987",
+  "status": "ok",
+  "pages": 23,
+  "structure": "sections found",
+  "sections": 48,
+  "chapters": 4,
+  "schedules": 7,
+  "subsections": 30,
+  "nodes": 89,
+  "letters_pct": 99.949,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 23,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    4
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Static and Mobile Pressure Vessels (Unfired) Rules, 2016",
+  "file": "SMPV RULES 2016.pdf",
+  "kind": "Rules",
+  "slug": "the-static-and-mobile-pressure-vessels-unfired-rules-2016",
+  "status": "ok",
+  "pages": 143,
+  "structure": "sections found",
+  "sections": 69,
+  "chapters": 8,
+  "schedules": 14,
+  "subsections": 154,
+  "nodes": 245,
+  "letters_pct": 99.97,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 62,
+   "ocr": 2,
+   "skipped": 79
+  },
+  "page_notes": [
+   "Hindi pages left out: 79 (1-79)",
+   "2 pages with a garbled text layer read by OCR: [93, 95]",
+   "1 misread words corrected from the vocabulary of the documents that have a text layer (e.g. unded -> under (1))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    8
+   ],
+   [
+    "destructive",
+    2
+   ]
+  ],
+  "weak_pages": [
+   [
+    93,
+    94.6,
+    [
+     "or",
+     "above",
+     "vessels",
+     "ground",
+     "with",
+     "covered",
+     "earth",
+     "mound"
+    ]
+   ],
+   [
+    94,
+    94.8,
+    [
+     "storage",
+     "property",
+     "sheds",
+     "filling",
+     "tank",
+     "truck",
+     "fire",
+     "water"
+    ]
+   ],
+   [
+    95,
+    89.4,
+    [
+     "15",
+     "associated",
+     "30",
+     "evacuation",
+     "loading",
+     "gantry",
+     "fire",
+     "5"
+    ]
+   ]
+  ],
+  "weak_page_count": 3
+ },
+ {
+  "name": "The Static and Mobile Pressure Vessels (Unfired) (Amendment) Rules, 2024",
+  "file": "SMPV Amendment Rules, 2024.pdf",
+  "kind": "Rules",
+  "slug": "the-static-and-mobile-pressure-vessels-unfired-amendment-rules-2024",
+  "status": "ok",
+  "pages": 55,
+  "structure": "sections found",
+  "sections": 36,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 4,
+  "nodes": 41,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 47,
+   "ocr": 1,
+   "skipped": 7
+  },
+  "page_notes": [
+   "Hindi pages left out: 7 (1-7)",
+   "1 pages with a garbled text layer read by OCR: [39]"
+  ],
+  "top_missing": [],
+  "weak_pages": [
+   [
+    39,
+    95.8,
+    [
+     "without",
+     "to",
+     "fence",
+     "3",
+     "firewall",
+     "meter",
+     "84",
+     "0"
+    ]
+   ]
+  ],
+  "weak_page_count": 1
+ },
+ {
+  "name": "The Boilers Act, 2025",
+  "file": "The_Boilers_Act,_2025 (1).pdf",
+  "kind": "Act",
+  "slug": "the-boilers-act-2025",
+  "status": "ok",
+  "pages": 18,
+  "structure": "sections found",
+  "sections": 35,
+  "chapters": 6,
+  "schedules": 0,
+  "subsections": 68,
+  "nodes": 109,
+  "letters_pct": 99.928,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 18,
+   "ocr": 0,
+   "skipped": 0
+  },
+  "page_notes": [],
+  "top_missing": [
+   [
+    "chapter",
+    6
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Indian Boiler Regulations (Indian Boilers Act, 1923)",
+  "file": "INDIAN-BOILER-REGULATION.pdf",
+  "kind": "Regulations",
+  "slug": "the-indian-boiler-regulations-indian-boilers-act-1923",
+  "status": "ok",
+  "pages": 323,
+  "structure": "sections found",
+  "sections": 362,
+  "chapters": 8,
+  "schedules": 45,
+  "subsections": 33,
+  "nodes": 449,
+  "letters_pct": 99.959,
+  "numbers_pct": 100.0,
+  "notes": 3,
+  "unmarked_notes": 3,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 0,
+   "ocr": 312,
+   "skipped": 11
+  },
+  "page_notes": [
+   "all 323 pages read by OCR (scanned document)",
+   "Hindi version left out: pages 1-11 (the English version starts on page 12)",
+   "422 misread words corrected from the vocabulary of the documents that have a text layer (e.g. dations -> nations (2); minirnum -> minimum (2); fettled -> settled (2); betwen -> between (2); ceeding -> feeding (2); thicknes -> thickness (2))"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    7
+   ],
+   [
+    "sub",
+    7
+   ],
+   [
+    "ment",
+    4
+   ],
+   [
+    "heat",
+    2
+   ],
+   [
+    "con",
+    2
+   ],
+   [
+    "treat",
+    2
+   ],
+   [
+    "non",
+    1
+   ],
+   [
+    "tion",
+    1
+   ]
+  ],
+  "weak_pages": [
+   [
+    49,
+    96.7,
+    [
+     "parallel",
+     "radius",
+     "length",
+     "between",
+     "breaking",
+     "load",
+     "deflection",
+     "support"
+    ]
+   ],
+   [
+    60,
+    96.2,
+    [
+     "exceed",
+     "not",
+     "fig",
+     "4",
+     "ing",
+     "100",
+     "inclined",
+     "exceeding"
+    ]
+   ],
+   [
+    79,
+    96.6,
+    [
+     "rivets",
+     "round",
+     "counter",
+     "countersunk",
+     "head",
+     "sunk"
+    ]
+   ],
+   [
+    117,
+    91.6,
+    [
+     "es",
+     "fn",
+     "the",
+     "fs",
+     "standpipe",
+     "metal",
+     "where",
+     "temperature"
+    ]
+   ],
+   [
+    139,
+    95.2,
+    [
+     "tensile",
+     "minimum",
+     "phosphorus",
+     "strength",
+     "mm",
+     "per",
+     "cent",
+     "nux"
+    ]
+   ],
+   [
+    141,
+    94.7,
+    [
+     "2600",
+     "including",
+     "5000",
+     "2880",
+     "8000",
+     "carbon",
+     "welded",
+     "12"
+    ]
+   ],
+   [
+    152,
+    94.1,
+    [
+     "end",
+     "see",
+     "square",
+     "ting",
+     "tolerarwe",
+     "ness",
+     "centre",
+     "face"
+    ]
+   ],
+   [
+    182,
+    96.9,
+    [
+     "tempera",
+     "yes",
+     "no",
+     "ture",
+     "header",
+     "attemperator",
+     "heater",
+     "coils"
+    ]
+   ],
+   [
+    183,
+    96.4,
+    [
+     "tempera",
+     "yes",
+     "ture",
+     "headers",
+     "final",
+     "heater",
+     "header",
+     "primary"
+    ]
+   ],
+   [
+    248,
+    96.8,
+    [
+     "breath",
+     "flate",
+     "plate",
+     "ing",
+     "margin",
+     "ment",
+     "curvature",
+     "breat"
+    ]
+   ],
+   [
+    249,
+    92.2,
+    [
+     "plate",
+     "breathing",
+     "margin",
+     "space",
+     "commencement",
+     "bar",
+     "curvature",
+     "stay"
+    ]
+   ],
+   [
+    255,
+    96.4,
+    [
+     "158",
+     "12",
+     "2",
+     "35",
+     "7",
+     "17",
+     "1",
+     "46"
+    ]
+   ],
+   [
+    278,
+    96.1,
+    [
+     "boiler",
+     "regula",
+     "tions",
+     "1950",
+     "in",
+     "intended",
+     "shop",
+     "ft"
+    ]
+   ]
+  ],
+  "weak_page_count": 13
+ },
+ {
+  "name": "The Boiler Attendants' Rules, 2025",
+  "file": "725cec5be61bfbeba77a86c211f31d08.pdf",
+  "kind": "Rules",
+  "slug": "the-boiler-attendants-rules-2025",
+  "status": "ok",
+  "pages": 36,
+  "structure": "sections found",
+  "sections": 49,
+  "chapters": 11,
+  "schedules": 3,
+  "subsections": 41,
+  "nodes": 104,
+  "letters_pct": 99.822,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 23,
+   "ocr": 2,
+   "skipped": 11
+  },
+  "page_notes": [
+   "Hindi pages left out: 11 (1-11)",
+   "2 pages with a garbled text layer read by OCR: [32, 33]"
+  ],
+  "top_missing": [
+   [
+    "chapter",
+    11
+   ]
+  ],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Boiler Attendants' (Amendment) Rules, 2026",
+  "file": "2abedeef6ca07e23fe319af738d250a4.pdf",
+  "kind": "Rules",
+  "slug": "the-boiler-attendants-amendment-rules-2026",
+  "status": "ok",
+  "pages": 2,
+  "structure": "none found: whole text kept in one block",
+  "sections": 2,
+  "chapters": 0,
+  "schedules": 0,
+  "subsections": 0,
+  "nodes": 1,
+  "letters_pct": 100.0,
+  "numbers_pct": 100.0,
+  "notes": 0,
+  "unmarked_notes": 0,
+  "without_text": 0,
+  "toc_expected": 0,
+  "tried_reading": false,
+  "page_sources": {
+   "layer": 1,
+   "ocr": 0,
+   "skipped": 1
+  },
+  "page_notes": [
+   "Hindi pages left out: 1 (1-1)"
+  ],
+  "top_missing": [],
+  "weak_pages": [],
+  "weak_page_count": 0
+ },
+ {
+  "name": "The Trade Unions Act, 1926 with the Central and State Trade Union Regulations (Justice P. S. Narayana's edition, 442 pages)",
+  "file": "The Trade Unions Act 1926 and Industrial Disputes Act 1947.pdf",
+  "kind": "Handbook",
+  "slug": "the-trade-unions-act-1926-with-the-central-and-state-trade-union-regulations-justice-p-s-narayana-s-edition-44",
+  "status": "ok",
+  "pages": 442,
+  "structure": "book",
+  "nodes": 682,
+  "sections": 503,
+  "chapters": 17,
+  "letters_pct": 99.124,
+  "numbers_pct": 92.838,
+  "page_notes": [
+   "the Act with commentary: 35 sections, 103 notes, 162 footnotes of pages",
+   "left out: pages 1-2 (cover and advertisements), 11-24 (the contents: the tree is the contents), 440-442 (library card and advertisements)",
+   "all 442 pages read by OCR (scanned document)",
+   "404 misread words corrected from the vocabulary of the documents that have a text layer (e.g. tution -> tuition (2); worla -> world (2); nadar -> nagar (2); srivastav -> srivastava (2); seamer -> seamen (2); mistry -> misery (2))"
+  ],
+  "top_missing": [
+   [
+    "sec",
+    129
+   ],
+   [
+    "unions",
+    112
+   ],
+   [
+    "syn",
+    107
+   ],
+   [
+    "trade",
+    104
+   ],
+   [
+    "act",
+    84
+   ],
+   [
+    "1926",
+    63
+   ],
+   [
+    "3",
+    54
+   ],
+   [
+    "2",
+    52
+   ]
+  ]
+ },
+ {
+  "name": "Handbook on Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+  "file": "f7f5e011caa80da3f2dae679e1103599.pdf",
+  "kind": "Handbook",
+  "slug": "handbook-on-sexual-harassment-of-women-at-workplace-prevention-prohibition-and-redressal-act-2013",
+  "status": "ok",
+  "pages": 58,
+  "structure": "book",
+  "nodes": 25,
+  "sections": 20,
+  "chapters": 5,
+  "letters_pct": 99.82,
+  "numbers_pct": 100.0,
+  "page_notes": [
+   "left out: page 1 (cover), page 4 (the contents: the tree is the contents), the Hindi pages and Hindi lines, the last page (cover)",
+   "43 pages with a garbled text layer read by OCR: [1, 2, 4, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 51, 52] ...",
+   "22 misread words corrected from the vocabulary of the documents that have a text layer (e.g. constitue -> constitute (2); commitee -> committee (2); suficient -> sufficient (2); rumour -> rumor (2); arguedl -> argued (1); ghosh -> ghost (1))"
+  ],
+  "top_missing": [
+   [
+    "non",
+    2
+   ],
+   [
+    "and",
+    1
+   ],
+   [
+    "to",
+    1
+   ],
+   [
+    "the",
+    1
+   ],
+   [
+    "is",
+    1
+   ],
+   [
+    "as",
+    1
+   ],
+   [
+    "obligations",
+    1
+   ],
+   [
+    "concerned",
+    1
+   ]
+  ]
+ },
+ {
+  "name": "Environmental - Pollution Control Law Hand Book",
+  "file": "Pollution Control Law Series 2021 (1).pdf",
+  "kind": "Handbook",
+  "slug": "environmental-pollution-control-law-hand-book",
+  "status": "ok",
+  "pages": 1270,
+  "structure": "book",
+  "nodes": 2487,
+  "sections": 1060,
+  "chapters": 38,
+  "letters_pct": 99.139,
+  "numbers_pct": 96.143,
+  "page_notes": [
+   "left out: page 1 (cover), pages 10-17 (the index of the book: the tree is the index)",
+   "167 pages with a garbled text layer read by OCR: [72, 97, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 123, 158, 162, 163, 166, 180, 222, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 241, 243, 244, 246, 247, 283, 285] ...",
+   "147 misread words corrected from the vocabulary of the documents that have a text layer (e.g. seema -> seems (2); girish -> irish (2); wagle -> eagle (2); dadar -> radar (2); depletin -> depleting (2); coni -> com (1))"
+  ],
+  "top_missing": [
+   [
+    "rules",
+    481
+   ],
+   [
+    "1986",
+    209
+   ],
+   [
+    "management",
+    198
+   ],
+   [
+    "protection",
+    194
+   ],
+   [
+    "2016",
+    185
+   ],
+   [
+    "environment",
+    151
+   ],
+   [
+    "prevention",
+    110
+   ],
+   [
+    "regulation",
+    109
+   ]
+  ]
+ },
+ {
+  "name": "IS 14489:2018 - Occupational Health and Safety Audit - Code of Practice (First Revision)",
+  "file": "IS14489_2018.pdf",
+  "kind": "Standard",
+  "slug": "is-14489-2018-occupational-health-and-safety-audit-code-of-practice-first-revision",
+  "status": "ok",
+  "pages": 28,
+  "structure": "book",
+  "nodes": 121,
+  "sections": 25,
+  "chapters": 11,
+  "letters_pct": 99.919,
+  "numbers_pct": 100.0,
+  "page_notes": [
+   "left out: page 1 (cover), pages 26-28 (the BIS pages: Bureau of Indian Standards notes and committee)"
+  ],
+  "top_missing": [
+   [
+    "indian",
+    1
+   ],
+   [
+    "standard",
+    1
+   ],
+   [
+    "first",
+    1
+   ],
+   [
+    "revision",
+    1
+   ],
+   [
+    "code",
+    1
+   ],
+   [
+    "practice",
+    1
+   ],
+   [
+    "construction",
+    1
+   ],
+   [
+    "ations",
+    1
+   ]
+  ]
+ }
+]
