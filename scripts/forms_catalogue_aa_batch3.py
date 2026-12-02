@@ -133,6 +133,41 @@ IS_14489 = ["Occupational health and safety (OH&S) management", "Physical hazard
             "Accident / incident reporting, investigation and analysis", "Emergency preparedness (on-site / off-site)", "Safety inspection"]
 
 
+# the sub-elements of Annex A and the records of Annex B of IS 14489:2018 (client file IS14489_2018.pdf, 2026-11-29, caption "Safety Audit")
+ANNEX_A = [
+    "A-1 OH&S policy", "A-1 OH&S organizational set-up", "A-1 Standard operating procedures (SOP)", "A-1 Safety manual", "A-1 Work permit system", "A-1 Plant design and layout",
+    "A-1 Plant modification procedure", "A-1 Management of emergencies (natural / man-made)", "A-1 Contractors' safety system", "A-1 Safety culture",
+    "A-1 Motivational and promotional measures for OH&S", "A-1 Medical management of accidents", "A-1 Product safety", "A-1 Employee selection and placement", "A-1 Change management",
+    "A-1 Statutory licences, approvals and records", "A-1 Hazard identification and job safety analysis", "A-1 Safety training",
+    "A-2 Housekeeping", "A-2 Machine and general area guarding", "A-2 Material handling", "A-2 Electrical safeguarding", "A-2 Safety in storage and warehousing",
+    "A-2 Hazard assessment of new equipment", "A-2 Hazards from radiation sources", "A-2 Control measures for specialised industrial hazards (work at height, work in confined space)",
+    "A-3 Transportation of hazardous substances", "A-3 Handling of hazardous substances", "A-3 Storage of hazardous substances", "A-3 Spill control measures",
+    "A-3 Material Safety Data Sheet (MSDS)", "A-3 Gas cylinders", "A-3 Labelling and colour coding", "A-3 Hazardous waste management",
+    "A-4 Organisational set-up for fire fighting", "A-4 Built-in safety in civil design and construction", "A-4 Built-in safety in electric circuits and equipment", "A-4 Explosive substances",
+    "A-4 Fire safety in handling flammable and explosive materials", "A-4 Fire detection and alarm system", "A-4 Passive and active fire protection system", "A-4 Fixed fire extinguishing system",
+    "A-4 Fire fighting equipment and facilities", "A-4 Fire fighting training", "A-4 Portable fire extinguishing system", "A-4 Fire drill", "A-4 Static electricity and lightning",
+    "A-5 Vibration, heat stress, non-ionizing radiations, ventilation, illumination and noise", "A-5 Work place monitoring for hazardous chemicals",
+    "A-5 First aid facilities and occupational health centre (OHC)", "A-5 Periodic medical examination", "A-5 Personal protective equipment and emergency equipment", "A-5 Occupational disease",
+    "A-6 Accident reporting", "A-6 Accident investigation", "A-6 Analysis of accidents", "A-6 Implementation of recommendations", "A-6 Reporting and investigation of near-miss incidents",
+    "A-7 Site specific details", "A-7 Duties and responsibilities of key personnel", "A-7 Declaration and termination of emergency", "A-7 Identification of emergencies and accident scenario",
+    "A-7 Communication facilities", "A-7 Updation of emergency plan", "A-7 Resources - evacuation / transport", "A-7 Training of plant personnel", "A-7 Mutual-aid programme", "A-7 Medical care",
+    "A-7 Periodic drills / exercises", "A-7 Public awareness programmes", "A-7 Emergency control centre",
+    "A-8 Inspection programme", "A-8 Safety Related Deficiency (SRD) report", "A-8 Safety inspection records", "A-8 Methodology and inspection team", "A-8 Compliance of recommendations",
+]
+ANNEX_B = [
+    "OH&S policy", "Safety organization chart", "Training records on safety, fire and first aid", "Record of plant safety inspections", "Accident investigation reports",
+    "Accidents, dangerous occurrences and near-miss incidents - statistics and analysis", "Record of tests and examinations of equipment and structures as per statutes",
+    "Standard Operating Procedures (SOP) for various operations", "Record of work permits", "Record of work environment monitoring (flammable, toxic and explosive substances)",
+    "Maintenance, testing and calibration records of fire detection and fire fighting equipment", "Medical records of employees", "Records of industrial hygiene surveys (noise, ventilation, illumination, dust)",
+    "Material Safety Data Sheets (MSDS)", "On-site emergency plans and record of mock drills", "Records of storage of hazardous solid waste and its disposal",
+    "Records of gaseous emissions and effluent discharges to the environment", "Housekeeping inspection records", "Minutes of safety committee meetings", "Statutory licences and approvals",
+    "Records of modifications carried out in plant or process", "Maintenance procedure and records", "Instrumentation and equipment calibration and testing records",
+    "Planned shutdown maintenance procedures", "In-service inspection manuals and records, including material handling", "OH&S budget", "Inspection books and other statutory records",
+    "Records of previous audits and safety analysis", "Procedures for safe transportation of hazardous substances", "Calibration records", "Records of break down of plants during manufacture",
+    "Records of waste material generated and their disposal", "SOP for disposal of waste materials", "Records of issue of PPE items to the personnel working in the process building", "Other",
+]
+
+
 def safety_audit():
     reset_keys()
     return form("Safety Audit Report", "Third party external safety audit report (IS 14489:2018 elements): preamble, executive summary with good practices and non-conformities, audit checklists, "
@@ -160,14 +195,14 @@ def safety_audit():
         table_sec("2.3 Electrical safety observations", table("electrical", "Electrical safety observations", [
             col("Location / equipment", "location"), col("Observation", "observation", width=34), col("Recommendation", "recommendation", width=30), colsel("Priority", PRIORITY, "priority"), colsel("Status", STATUS, "status")], min_rows=0, max_rows=80)),
         table_sec("Part 3 - Audit checklist", table("checklist", "Safety audit checklist (response of the auditee and finding of the auditor)", [
-            colsel("Element", IS_14489, "element", width=18), col("Clause / item no.", "item"), col("Requirement / question", "requirement", width=30), col("Response of the auditee", "response", width=18),
+            colsel("Element", IS_14489, "element", width=18), colsel("Sub-element (IS 14489 Annex A)", ANNEX_A, "sub_element", width=22), col("Clause / item no.", "item"), col("Requirement / question", "requirement", width=30), col("Response of the auditee", "response", width=18),
             colsel("Finding", COMPLIANCE3, "finding"), col("Remarks / recommendation", "remarks", width=22)], min_rows=1, max_rows=600)),
         table_sec("Regulatory compliance", table("regulatory", "Regulatory compliance", [
             col("Act / rule", "act", width=24), col("Requirement", "requirement", width=28), col("Licence / registration no.", "number"), coldate("Valid up to", "valid"), colsel("Status", COMPLIANCE3, "status"), col("Remarks", "remarks")], min_rows=1, max_rows=120)),
         table_sec("Annexure - attendance sheet (opening and closing meetings)", table("attendance", "Attendance sheet", [
             colsel("Meeting", ["Opening meeting", "Closing meeting"], "meeting"), col("Name", "name"), col("Designation", "designation"), col("Department", "department"), col("Signature", "signature")], min_rows=1, max_rows=80)),
         table_sec("Annexure - records examined during the audit", table("records", "Records examined", [
-            col("Record / document", "record", width=34), col("Reference / date", "reference"), colsel("Available", ["Yes", "No", "Partly"], "available"), col("Remarks", "remarks")], min_rows=1, max_rows=120)),
+            colsel("Type of record (IS 14489 Annex B)", ANNEX_B, "record_type", width=26), col("Record / document", "record", width=34), col("Reference / date", "reference"), colsel("Available", ["Yes", "No", "Partly"], "available"), col("Remarks", "remarks")], min_rows=1, max_rows=120)),
         table_sec("Audit team", table("audit_team", "Profile of the audit team", [col("Name", "name"), col("Role", "role"), col("Qualification and experience", "experience", width=40)], min_rows=0, max_rows=20)),
         sec("Attachments", upload("Photographs, test reports, records and the annexures", key="safety_files"), cols=1),
         signoff(),

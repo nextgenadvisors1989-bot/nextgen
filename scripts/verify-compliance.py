@@ -233,7 +233,8 @@ def main():
     acts = rows_of(body)
     check("act register is populated", len(acts) >= 9, f"{len(acts)} acts")
     names = {row["act_name"] for row in acts}
-    check("Factories Act, 1948 present", "Factories Act, 1948" in names)
+    _, found_factories = admin.request("GET", "/api/admin/compliance/acts?limit=100&search=Factories%20Act")   # the register holds the whole library: ask for it by name
+    check("Factories Act, 1948 present", any(row["act_name"] == "Factories Act, 1948" for row in rows_of(found_factories)))
     check("Tamil Nadu Shops and Establishments Act present",
           "Tamil Nadu Shops and Establishments Act, 1947" in names)
     stats = body.get("stats") or {}
@@ -244,7 +245,9 @@ def main():
     check("central acts do not claim a state",
           all(not row.get("state_name") for row in acts if row.get("jurisdiction") == "Central"),
           [row.get("act_name") for row in acts if row.get("jurisdiction") == "Central" and row.get("state_name")])
-    factories = next(row for row in acts if row["act_name"] == "Factories Act, 1948")
+    # the register now holds the client's whole library, so the first page of the list need not carry this Act
+    _, found = admin.request("GET", "/api/admin/compliance/acts?limit=100&search=Factories%20Act")
+    factories = next(row for row in rows_of(found) if row["act_name"] == "Factories Act, 1948")
 
     status, body = admin.request("GET", f"/api/admin/compliance/acts/{factories['id']}")
     check("GET act detail 200", status == 200, status)
@@ -252,7 +255,8 @@ def main():
     counts = detail_data.get("counts") or {}
     check("act detail carries rules", int(counts.get("rules", 0)) >= 5, counts)
     check("act detail carries regulations", int(counts.get("regulations", 0)) >= 1, counts)
-    esi = next((row for row in acts if row["act_name"].startswith("Employees' State Insurance Act")), None)
+    _, found_esi = admin.request("GET", "/api/admin/compliance/acts?limit=100&search=Employees%27%20State%20Insurance%20Act")
+    esi = next((row for row in rows_of(found_esi) if row["act_name"].startswith("Employees' State Insurance Act")), None)
     status, body = admin.request("GET", f"/api/admin/compliance/acts/{esi['id']}")
     esi_detail = payload(body)
     check("act detail carries the gazette notifications tied to the act",

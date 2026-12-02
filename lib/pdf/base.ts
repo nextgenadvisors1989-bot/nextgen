@@ -455,12 +455,14 @@ export function spacer(doc: Doc, height = 8): void {
  */
 export function stampFooters(
   doc: Doc,
-  render: (page: { index: number; total: number; y: number; width: number }) => { left?: string; center?: string; right?: string }
+  render: (page: { index: number; total: number; y: number; width: number }) => { left?: string; center?: string; right?: string },
+  options: { skipFirst?: boolean } = {}
 ): void {
   const range = doc.bufferedPageRange();
   const total = range.count;
 
   for (let index = 0; index < total; index += 1) {
+    if (index === 0 && options.skipFirst) continue;   // a designed front page carries its own footer
     doc.switchToPage(range.start + index);
     const footerY = doc.page.height - MARGIN - 6;
     const CONTENT_WIDTH = doc.page.width - MARGIN * 2;

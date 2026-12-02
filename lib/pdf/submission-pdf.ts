@@ -17,6 +17,7 @@ import {
   COLORS, MARGIN, CONTENT_WIDTH, createPdf, letterhead, sectionHeading, keyValues, table,
   signatureBlock, stampFooters, setFont, paragraph, spacer, renderPdf, ensureSpace, nextPage, type Doc,
 } from '@/lib/pdf/base';
+import { WATER_AUDIT_FORM_NAME, buildFrontPage, drawFrontPage } from '@/lib/pdf/water-audit-front-page';
 import type { FormStructure, TableRowMap, ValueMap } from '@/services/dynamic-form-rules';
 
 export interface SubmissionPdfInput {
@@ -278,22 +279,30 @@ export async function generateSubmissionPdf(input: SubmissionPdfInput): Promise<
 
   const submissionNumber = String(submission.submission_number ?? '');
   const version = Number(submission.version ?? 1);
+  // the Water Audit Report opens with the client's one-page dashboard (landscape) instead of the plain cover
+  const frontPage = report && String(form.name ?? '') === WATER_AUDIT_FORM_NAME
+    ? buildFrontPage({ structure, values, tableRows, files: input.files, fallbackCompany: String(submission.company_name ?? company.name) })
+    : null;
   const doc = createPdf({
     title: `${form.name ?? 'Submission'} — ${submissionNumber}`,
     subject: String(submission.title ?? form.name ?? ''),
     author: company.name,
-  });
+  }, { landscape: Boolean(frontPage) });
+  const newPage = () => (frontPage
+    ? doc.addPage({ size: 'A4', layout: 'portrait', margins: { top: MARGIN, bottom: MARGIN + 12, left: MARGIN, right: MARGIN } })
+    : doc.addPage());
 
   let contentsPage = -1;
   const blocks = buildDocumentBlocks({ structure, values, tableRows, files: input.files, report });
   const entries: { title: string; page: number }[] = [];
   if (report) {
-    drawCover(doc, reportCoverOf({ formName: String(form.name ?? 'Report'), structure, values, files: input.files, fallbackOrganisation: company.name }));
-    doc.addPage();
+    if (frontPage) drawFrontPage(doc, frontPage);
+    else drawCover(doc, reportCoverOf({ formName: String(form.name ?? 'Report'), structure, values, files: input.files, fallbackOrganisation: company.name }));
+    newPage();
     contentsPage = doc.bufferedPageRange().count - 1;
     const reserved = contentsPagesFor(blocks.filter((block) => block.kind === 'section').length);
-    for (let i = 1; i < reserved; i += 1) doc.addPage();
-    doc.addPage();
+    for (let i = 1; i < reserved; i += 1) newPage();
+    newPage();
     keyValues(doc, [
       { label: 'Submission No.', value: submissionNumber },
       { label: 'Employer', value: String(submission.company_name ?? '—') },
@@ -381,7 +390,7 @@ export async function generateSubmissionPdf(input: SubmissionPdfInput): Promise<
     left: report ? String(form.name ?? '').toUpperCase().slice(0, 48) : `${submissionNumber} · v${version}`,
     center: company.name,
     right: `Page ${index} of ${total}`,
-  }));
+  }), { skipFirst: Boolean(frontPage) });
 
   return renderPdf(doc);
 }

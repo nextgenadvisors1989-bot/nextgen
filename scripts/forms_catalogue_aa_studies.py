@@ -43,11 +43,14 @@ def water_audit_report():
             rich("Executive summary (overview of the water distribution system and water usage, major sources, consumption areas, waste water treatment facilities, water saving opportunities and the recommendations)", key="summary"),
             num("Total water withdrawal in the latest year (KL)", key="total_withdrawal"), num("Total water consumption in the latest year (KL)", key="total_consumption"),
             num("Water recycled / reused (KL)", key="recycled"), formula("Share recycled / reused (%)", "IF(total_consumption == 0, 0, ROUND(recycled / total_consumption * 100, 2))", key="recycled_share"),
-            num("Water saving potential identified (KL per year)", key="saving_potential"), cols=2),
+            num("Water saving potential identified (KL per year)", key="saving_potential"),
+            num("Cost of water (Rs per KL)", key="water_cost", help="Used on the front page to value the savings of the recommendations (saving in KL x cost per KL) when a recommendation has no value of its own."), cols=2),
         sec("1. Introduction",
             rich("1.1 About the industry / project (location, products, capacity, process)", key="industry_profile"),
             text("Location (village, block, district, state)", key="location", w=12), text("Latitude and longitude", key="latlong"), text("Nearest water body / river", key="water_body"),
             upload("Fig 1 - Process flow chart", key="fig_process"), upload("Location map and layout of the site", key="fig_location"), cols=2),
+        table_sec("Process flow of the plant (front page)", table("process_steps", "Steps of the process in order (for example Yarn, Knitting, Dyeing, Finishing, Packing)", [
+            col("Step of the process", "step", width=40)], min_rows=0, max_rows=6, description="Printed as the process flow on the front page of the report.")),
         sec("2. Scope of work",
             multi("The scope of the audit covers", ["Water sources and their metering", "Water supply and distribution network", "Water balance (inflow and outflow)", "Area-wise and use-wise consumption",
                                                       "Pump performance evaluation", "Raw water and waste water treatment", "Rain water harvesting and artificial recharge", "Water conservation opportunities",
@@ -64,7 +67,7 @@ def water_audit_report():
             colformula("Total consumption (KL)", "domestic + industrial + dust", "consumption", total=True)], min_rows=3, max_rows=60, totals=True)),
         table_sec("4.2 Water sources", table("sources", "Water sources and their metering status", [
             col("Source of water", "source", width=22), colsel("Type", ["Ground water (bore well / tube well)", "Open well", "Mine water / pit", "Surface water / river", "Municipal supply", "Tanker", "Rain water", "Treated waste water", "Other"], "kind"),
-            col("Location", "location"), kl("Capacity / yield (KLD)", "capacity"), colsel("Metered", ["Yes", "No", "Partly"], "metered"), col("Permission / NOC", "permission")], min_rows=1)),
+            col("Location", "location"), kl("Capacity / yield (KLD)", "capacity"), kl("Water used (KLD)", "used", total=True), colsel("Metered", ["Yes", "No", "Partly"], "metered"), col("Permission / NOC", "permission")], min_rows=1, totals=True)),
         table_sec("Mine pits and reservoirs", table("reservoirs", "Details of pits, reservoirs and storage tanks", [
             col("Pit / reservoir / tank", "name", width=22), kl("Length (m)", "length"), kl("Width (m)", "width"), kl("Depth (m)", "depth"), colformula("Capacity (m3)", "length * width * depth", "capacity", total=True),
             col("Use", "use", width=22)], min_rows=0)),
@@ -86,7 +89,8 @@ def water_audit_report():
             col("Financial year", "year"), kl("Production (tonnes)", "production", total=True), kl("Water consumption (KL)", "water", total=True),
             colformula("Specific consumption (KL per tonne)", "IF(production == 0, 0, ROUND(water / production, 3))", "specific")], min_rows=1, max_rows=20, totals=True)),
         table_sec("4.6 Recommendations on water usage", table("water_recommendations", "Recommendations", [
-            col("Recommendation", "recommendation", width=40), kl("Saving potential (KL per year)", "saving", total=True), kl("Investment (Rs)", "cost", total=True), colsel("Priority", PRIORITY, "priority"),
+            col("Recommendation", "recommendation", width=40), kl("Saving potential (KL per year)", "saving", total=True), kl("Value of the saving (Rs per year)", "saving_value", total=True),
+            kl("Investment (Rs)", "cost", total=True), colformula("Payback (months)", "IF(saving_value == 0, 0, ROUND(cost / saving_value * 12, 1))", "payback"), colsel("Priority", PRIORITY, "priority"),
             col("Responsible", "owner")], min_rows=1, totals=True)),
         table_sec("4.7 Pump performance evaluation", table("pumps", "Rated and measured parameters of the pumps", [
             col("Location / pump", "pump", width=16), col("Make / model", "model"), kl("Rated flow (m3/h)", "rated_flow"), kl("Rated head (m)", "rated_head"), kl("Rated power (kW)", "rated_power"),
@@ -97,6 +101,10 @@ def water_audit_report():
             rich("5.1 Raw / fresh water treatment (WTP, RO plant, treatment steps, capacity, reject)", key="raw_treatment"),
             rich("5.2 Waste water treatment and disposal (ETP, STP, capacity, treated water reuse, discharge)", key="waste_treatment"),
             upload("Fig 5 - ETP design / layout", key="fig_etp"), cols=1),
+        table_sec("5.3 Treatment units and reuse of the treated water", table("treatment_units", "Treatment systems (ETP, STP, RO plant ...)", [
+            col("Unit", "unit", width=34), kl("Capacity (KLD)", "capacity", total=True), kl("Water treated (KLD)", "treated", total=True)], min_rows=0, max_rows=12, totals=True),
+            table("reuse", "Reuse and recycling of the treated water", [col("Use of the treated water (process, gardening, cooling tower make-up ...)", "use", width=50), kl("Quantity (KLD)", "quantity", total=True)],
+                  min_rows=0, max_rows=12, totals=True)),
         table_sec("Cost of treatment", table("treatment_cost", "Average cost of treatment", [
             col("Item", "item", width=34), kl("Quantity treated (KL)", "quantity", total=True), kl("Cost (Rs)", "cost", total=True),
             colformula("Cost per KL (Rs)", "IF(quantity == 0, 0, ROUND(cost / quantity, 2))", "per_kl")], min_rows=1, max_rows=30, totals=True)),

@@ -131,6 +131,34 @@ def retire(name):
         print(f"  - {name}: replaced by the integrated form")
 
 
+REFRESH = {sys.argv[i + 1] for i, a in enumerate(sys.argv[:-1]) if a == "--refresh"}   # python install-aa-forms.py --refresh "Water Audit Report": rebuild that form (only when it has no submissions)
+
+
+def attach_ids(structure, current):
+    """Gives the sections, fields, tables and columns of the new structure the ids of the ones the form already has (same title / key), so the form is updated in place: what is
+    new is added, what is gone is removed, and the rest keeps its id (a form is never written twice under the same keys)."""
+    old_sections = {str(sec.get("title")): sec for sec in (current.get("sections") or [])}
+    for sec in structure["sections"]:
+        old = old_sections.get(str(sec.get("title")))
+        if not old:
+            continue
+        sec["id"] = old["id"]
+        old_fields = {str(f["field_key"]): f for f in (old.get("fields") or [])}
+        for field in sec.get("fields") or []:
+            if str(field.get("field_key")) in old_fields:
+                field["id"] = old_fields[str(field["field_key"])]["id"]
+        old_tables = {str(t["table_key"]): t for t in (old.get("tables") or [])}
+        for table in sec.get("tables") or []:
+            ot = old_tables.get(str(table.get("table_key")))
+            if not ot:
+                continue
+            table["id"] = ot["id"]
+            old_columns = {str(c["column_key"]): c for c in (ot.get("columns") or [])}
+            for column in table.get("columns") or []:
+                if str(column.get("column_key")) in old_columns:
+                    column["id"] = old_columns[str(column["column_key"])]["id"]
+
+
 def install(name, builder, module_type, category):
     module_id = find_module(name)
     structure = builder()
@@ -149,9 +177,14 @@ def install(name, builder, module_type, category):
             print(f"  ! {name}: the module has no form")
             return None
         if section_count(form_id) > 0:
-            note = " (it has submissions, so it was not rebuilt)" if submissions else ""
-            print(f"  = {name}: already installed{note}")
-            return module_id, form_id
+            if (name in REFRESH or "--refresh-all" in sys.argv) and submissions == 0:
+                detail = admin.call("GET", f"/api/admin/dynamic-forms/{form_id}", what=f"read {name}") or {}
+                attach_ids(structure, (detail.get("data", detail).get("structure") or {}))
+                print(f"  ~ {name}: updated from the catalogue (--refresh)")
+            else:
+                note = " (it has submissions, so it was not rebuilt)" if submissions else ""
+                print(f"  = {name}: already installed{note}")
+                return module_id, form_id
     if not admin.call("PUT", f"/api/admin/dynamic-forms/{form_id}", structure, what=f"structure {name}"):
         return None
     admin.call("POST", f"/api/admin/dynamic-forms/{form_id}/publish", {}, what=f"publish form {name}")

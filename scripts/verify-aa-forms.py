@@ -154,7 +154,7 @@ check("an auditor can open a published form that no audit entry offers, whatever
 
 # a filled submission
 print("\n== filled submission")
-sub = q1("SELECT s.id FROM dynamic_form_submissions s JOIN dynamic_form_submission_values v ON v.submission_id = s.id GROUP BY s.id ORDER BY COUNT(*) DESC LIMIT 1")
+sub = q1("SELECT s.id FROM dynamic_form_submissions s JOIN dynamic_form_submission_values v ON v.submission_id = s.id WHERE s.deleted_at IS NULL GROUP BY s.id ORDER BY COUNT(*) DESC LIMIT 1")
 check("a filled submission exists to test with", bool(sub))
 if sub:
     st, pdf = admin.send("GET", f"/api/pdf/submission/{sub}", raw=True)
